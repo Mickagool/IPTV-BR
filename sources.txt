@@ -753,3 +753,19 @@ https://raw.githubusercontent.com/0uand/iptv-mundial/main/vod/desenhos.m3u
 https://raw.githubusercontent.com/josemtocco/runtimetv/main/lista_confirmada.m3u
 #@ LISTA | cine_tvplus | TV Plus • seleção de filmes e séries
 https://raw.githubusercontent.com/josemtocco/TV-Plus/main/lista_ssiptv.m3u
+
+# Reservas públicas de cinema da Runtime para indisponibilidade dos catálogos
+#@ TV | 03 • Filmes ao vivo | Runtime Ação | cine_runtime | Runtime Ação
+https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
+#@ TV | 03 • Filmes ao vivo | Runtime TV e Filmes | cine_runtime | Runtime
+https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8
+#@ TV | 03 • Filmes ao vivo | Runtime Comédia | cine_runtime | Runtime Comédia
+https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8
+#@ TV | 03 • Filmes ao vivo | Runtime Crime | cine_runtime | Runtime Crime
+https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8
+#@ TV | 03 • Filmes ao vivo | Runtime Família | cine_runtime | Runtime Familia
+https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8
+#@ TV | 03 • Filmes ao vivo | Runtime Romance | cine_runtime | Runtime Romance
+https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8
+#@ TV | 03 • Filmes ao vivo | CinEspanto | cine_runtime | CinEspanto
+https://run-th-br.otteravision.com/run/th_br/th_br_720.m3u8

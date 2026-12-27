@@ -39,6 +39,10 @@ class CinemaTest(unittest.TestCase):
         self.assertEqual(both.count('#EXTINF:'),2)
         self.assertEqual(c.extend_main(both,[v]),both)
         self.assertEqual(c.extend_main(both,[]),both)
+        custom='#EXTINF:-1,Novo\nhttps://a.org/novo.m3u8\n'
+        self.assertIn(custom,c.extend_main(both+custom,[v]))
+        self.assertTrue(m.accept(both,old))
+        self.assertFalse(m.accept(old,both))
 
     def test_variante(self):
         master=['#EXTM3U','#EXT-X-STREAM-INF:BANDWIDTH=500,RESOLUTION=854x480','480.m3u8',

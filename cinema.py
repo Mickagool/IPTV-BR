@@ -207,11 +207,14 @@ def checked(rows):
 
 
 MARK = '# Seleção automática com amostra de mídia'
+END = '# Fim da seleção automática'
 
 
 def extend_main(old, rows):
     # O arquivo legado tem nomes, reservas e metadados definidos pelo usuário.
-    legacy = old.partition(MARK+'\n')[0]
+    prefix, marker, rest = old.partition(MARK+'\n')
+    _, end, suffix = rest.partition(END+'\n')
+    legacy = prefix+suffix if marker and end else old
     urls = {line for line in legacy.splitlines() if line.startswith(('https://','http://'))}
     titles = {media.norm(media.attr(line,'tvg-name') or line.split(',',1)[-1])
               for line in legacy.splitlines() if line.startswith('#EXTINF:')}
@@ -224,4 +227,4 @@ def extend_main(old, rows):
         urls.add(x['url'])
     if not additions:return old
     body = media.render(additions,start=legacy.count('#EXTINF:')+1).split('\n',1)[1]
-    return legacy.rstrip('\n')+'\n'+MARK+'\n'+body
+    return legacy.rstrip('\n')+'\n'+MARK+'\n'+body+END+'\n'

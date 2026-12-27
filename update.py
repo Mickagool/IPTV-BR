@@ -32,6 +32,8 @@ opener = build_opener(Redirect())
 def fetch(url,limit=280000,interval=None):
     url=safe(url)
     h={'User-Agent':UA,'Accept-Encoding':'identity'}
+    if urlsplit(url).hostname=='api.github.com':
+        h['Accept']='application/vnd.github.raw+json'
     if interval: h['Range']='bytes='+interval
     with limits[urlsplit(url).hostname]:
         try:
@@ -251,7 +253,15 @@ def catalog_entries(data,base):
 def load_catalog(pair):
     label,url=pair
     try:
-        b,base,_=fetch(url,80_000_001)
+        try:
+            b,base,_=fetch(url,80_000_001)
+        except HTTPError as err:
+            # Segunda rota oficial para o mesmo arquivo público e a mesma revisão.
+            match=re.fullmatch(r'https://raw[.]githubusercontent[.]com/([a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+)/(?:refs/heads/)?(main|master)/([a-zA-Z0-9_.%/-]+)',url)
+            if not match or err.code!=404 or '..' in match[3]:raise
+            mirror=f'https://api.github.com/repos/{match[1]}/contents/{match[3]}?ref={match[2]}'
+            b,_,_=fetch(mirror,80_000_001)
+            base=url
         if len(b)>80_000_000:raise ValueError('catálogo grande demais')
         read=catalog_details if label.startswith(('vod_', 'cine_')) else catalog_entries
         rows=list(read(b.decode('utf-8-sig','replace'),base))
@@ -400,12 +410,11 @@ def write_safe(path,data):
     tmp.write_text(data,encoding='utf-8')
     os.replace(tmp,path)
 
-def accept(rows,old):
-    count=old.count('#EXTINF:')
-    live_before=len(re.findall(r'^#EXTINF:-1[ ,]',old,re.M))
-    live_now=sum(not r.get('vod') for r in rows)
-    # Uma falha geral de rede não deve apagar o arquivo usado na TV.
-    return bool(rows) and len(rows)>=count*.75 and live_now>=live_before*.75
+def accept(new,old):
+    def live_count(playlist):
+        return len(re.findall(r'^#EXTINF:-1[ ,]',playlist,re.M))
+    # Verifica a lista que de fato será publicada, incluindo os canais preservados.
+    return bool(new) and new.count('#EXTINF:')>=old.count('#EXTINF:')*.75 and live_count(new)>=live_count(old)*.75
 
 def confirmed(a,b):
     if not (a.get('ok') and b.get('ok')):return False
@@ -484,7 +493,9 @@ def main():
         priority.extend(cinema.rotation(group,slot,20))
     if not o.limit and any(x['src']=='tvca' for x in items):
         priority.extend(discover_vod(priority))
-    choices=list({x['url']:x for x in reversed(priority)}.values())[::-1]
+    by_url={}
+    for x in priority:by_url.setdefault(x['url'],x)
+    choices=list(by_url.values())
     if o.limit:choices=choices[:max(1,o.limit)]
     rows=check_set(choices,min(max(o.workers,1),16))
     print(f'Seleção sem duplicatas • {len(rows)}')
@@ -498,14 +509,16 @@ def main():
         print(f'testados.m3u • {len(verified)} com áudio e vídeo, {sum(v["height"]>=720 for v in verified)} em HD ou superior')
     dest=ROOT/'playlist.m3u'
     old=dest.read_text(encoding='utf-8-sig') if dest.exists() else ''
-    if accept(rows,old) and not old:
+    if not old:
         write_safe(dest,render(rows))
     elif old:
         # Não substituir a programação inteira por uma amostra rotativa.
         fixed_rows=[v for v in rows if v['src'] in fixed or v['src'].startswith('cine_')]
         merged=cinema.extend_main(old,fixed_rows+verified)
-        if merged.count('#EXTINF:')>=old.count('#EXTINF:')*.75:
+        if accept(merged,old):
             write_safe(dest,merged)
+        else:
+            print('Queda grande na disponibilidade. Grade anterior preservada.')
     print('Atualizado',dest.name)
 
 if __name__=='__main__':main()

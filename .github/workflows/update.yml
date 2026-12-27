@@ -16,7 +16,8 @@ permissions:
   contents: write
 concurrency:
   group: atualizar-iptv
-  cancel-in-progress: false
+  # Um novo código torna obsoleta a atualização da revisão anterior.
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   atualizar:
