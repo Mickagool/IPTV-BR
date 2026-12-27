@@ -699,3 +699,12 @@ https://tv.meuted.io/iptvlegal.m3u
 
 #@ LISTA | rw1986 | RW1986 IPTV
 https://github.com/RW1986/IPTV/raw/main/lineup.m3u8
+
+#@ LISTA | extra_movies | Filmes domínio público
+https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/movies.m3u
+
+#@ LISTA | extra_series | Séries domínio público
+https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/series.m3u
+
+#@ LISTA | extra_series_pt | Séries clássicas PT
+https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/main/catalog/pt/series_classicas_de_tv_dominio_publico.m3u8
