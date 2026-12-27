@@ -12,8 +12,13 @@ ROOT = Path(__file__).resolve().parent
 UA = "CaelTV/3.1 (verificacao de midia publica)"
 def safe(u):
     p = urlsplit(u)
-    if (p.scheme != 'https' or not p.hostname or (p.port not in (None,443) and (p.hostname,p.port) not in {("acesso.ecast.site",3675),("stream.ichibantv.com",3764),("stream.ichibansys.com",3764),("streaming.procergs.com.br",8443),("stream.amsolution.net.br",8443)})
-        or p.username is not None or p.password is not None or len(u)>2900
+    # URLs internas de sublistas da Pluto podem ser bem maiores que o link inicial.
+    # Nunca gravar essas URLs temporárias nos arquivos da TV.
+    pluto=(p.hostname or '').endswith('.pluto.tv') or p.hostname=='pluto-br-ssiptv.bepigaucho.workers.dev'
+    if len(u)>(16384 if pluto else 2900):raise ValueError('URL de mídia longa demais')
+    if p.scheme != 'https':raise ValueError('mídia sem HTTPS')
+    if (not p.hostname or (p.port not in (None,443) and (p.hostname,p.port) not in {("acesso.ecast.site",3675),("stream.ichibantv.com",3764),("stream.ichibansys.com",3764),("streaming.procergs.com.br",8443),("stream.amsolution.net.br",8443)})
+        or p.username is not None or p.password is not None
         or not re.fullmatch(r'[a-z0-9.-]+[.][a-z]{2,40}',p.hostname)
         or re.search(r'[\x00-\x20\\|]',u) or p.hostname.endswith(('.local','.internal','.localhost'))):
         raise ValueError('endereço recusado')
@@ -437,9 +442,11 @@ def check_set(items,workers):
     streams=[x for x in items if not x.get('vod')]
     with concurrent.futures.ThreadPoolExecutor(workers) as pool:
         first=list(pool.map(test,streams))
+        print(f'Primeira rodada de TV concluída • {len(streams)} canais e reservas')
         last=time.monotonic()
         good1=[x for x,a in zip(streams,first) if a['ok']]
         movies=list(pool.map(recheck_movie,videos))
+        print(f'Rodada de VOD concluída • {len(movies)} vídeos')
         if good1:
             time.sleep(max(0,16-(time.monotonic()-last)))
         second={x['url']:x for x in pool.map(test,good1)}
@@ -489,8 +496,11 @@ def main():
         if v['src'] not in fixed:external[v['src']].append(v)
     priority.extend(cinema.live_candidates(catalogs))
     priority.extend(cinema.sample(index,slot))
-    for group in external.values():
-        priority.extend(cinema.rotation(group,slot,20))
+    # O envio de código prioriza os catálogos brasileiros e a grade fixa.
+    # A busca mais demorada nos acervos secundários roda também a cada seis horas.
+    if os.environ.get('GITHUB_EVENT_NAME')!='push':
+        for group in external.values():
+            priority.extend(cinema.rotation(group,slot,20))
     if not o.limit and any(x['src']=='tvca' for x in items):
         priority.extend(discover_vod(priority))
     by_url={}
@@ -504,6 +514,7 @@ def main():
     cinema.save_indexes(ROOT,index)
     if not rows:raise SystemExit('Sem amostras válidas. Listas anteriores preservadas.')
     verified=cinema.checked(rows)
+    cinema.save_hd(ROOT,index,choices,verified,datetime.datetime.now(datetime.timezone.utc).date())
     if verified:
         write_safe(ROOT/'testados.m3u',render(verified))
         print(f'testados.m3u • {len(verified)} com áudio e vídeo, {sum(v["height"]>=720 for v in verified)} em HD ou superior')

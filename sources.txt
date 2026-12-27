@@ -709,11 +709,12 @@ https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/series.m3u
 #@ LISTA | extra_series_pt | Séries clássicas PT
 https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/main/catalog/pt/series_classicas_de_tv_dominio_publico.m3u8
 
+# O projeto mudou de conta. As URLs antigas de biskyt.github.io passaram a retornar erro.
 #@ LISTA | extra_movies_legal | LegalFree filmes
-https://biskyt.github.io/legalFreeIPTVplaylist/movies.m3u
+https://theitguyglobal.github.io/legalFreeIPTVplaylist/movies.m3u
 
 #@ LISTA | extra_series_legal | LegalFree séries
-https://biskyt.github.io/legalFreeIPTVplaylist/series.m3u
+https://theitguyglobal.github.io/legalFreeIPTVplaylist/series.m3u
 
 #@ LISTA | extra_movies_nexus | Nexus filmes
 https://dearbulut.github.io/iptv/playlists/vod/movies.m3u

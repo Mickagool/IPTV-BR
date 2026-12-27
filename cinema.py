@@ -1,6 +1,6 @@
 """Gera índices de VOD. A lista principal recebe só vídeos com amostra válida."""
 from collections import defaultdict
-from itertools import zip_longest
+from datetime import date
 import re
 from urllib.parse import urlsplit
 import update as media
@@ -13,8 +13,37 @@ GENRES = {'Acao':'Ação', 'Animacao':'Animação', 'Comedia':'Comédia', 'Docum
 EP = re.compile(r'\b(?:S(\d{1,3})\s*)?E(\d{1,4})\b', re.I)
 PRIORITY = ('Novidades Na Pluto','Em Destaque','Top 10 Filmes','Filmes Nacionais',
             'Cine Anime','Cine Ação','Cine Suspense','Cine Terror','Ficção Científica')
-EXCLUDE = {'Música Sertaneja','Mais MTV','Séries Drama','Coleção Patati Patatá'}
+EXCLUDE = {'Música Sertaneja','Mais MTV','Séries Drama','Coleção Patati Patatá','Júnior','Canal UOL'}
 ARCHIVE = ('vod_classicos','vod_mundo_filmes','vod_mundo_series','vod_mundo_animacao')
+
+
+# Evita separar o mesmo gênero em várias seções só porque a origem mudou.
+GENRE_GROUPS = {
+    '06 • Ação': ('Ação','Cine Ação','Estrelas de Ação','Adrenalina Pura TV'),
+    '07 • Suspense': ('Suspense','Cine Suspense'),
+    '08 • Terror': ('Cine Terror','Terror','Cine Terror Trash','Clássicos do Terror'),
+    '09 • Ficção científica': ('Ficção Científica','Sci-Fi & Fantasy','Ficção científica e fantasia'),
+    '10 • Aventura': ('Aventura','Filmes Aventura'),
+    '11 • Comédia': ('Comédia','Cine Comédia'),
+    '12 • Crime e investigação': ('Crime','Cine Crime','Investigação'),
+    '13 • Drama': ('Drama','Cine Drama'),
+    '14 • Animação e família': ('Cine Família','Família','Infantil','Cineminha','Animação'),
+    '15 • Romance': ('Cine Romance','Cine Comédia Romântica','Romance'),
+    '16 • Faroeste': ('Cine Bang Bang','Faroeste'),
+    '17 • Guerra e história': ('Dramas de Guerra','Guerra','História'),
+    '18 • Documentários': ('Documentários','Documentário','Smithsonian','Natureza','Mundo Animal','Esportes'),
+    '19 • Clássicos': ('Cine Clássicos','Era de Ouro do Cinema','Charlie Chaplin'),
+}
+BY_GENRE = {genre:key for key,genres in GENRE_GROUPS.items() for genre in genres}
+CLASSICS = {
+    'ACAO & AVENTURA':'Aventura e ação', 'AVENTURA & ACAO':'Aventura e ação',
+    'ANIMACAO & FICCAO HD':'Animação e ficção', 'ANIMACAO CLASSICA':'Animação',
+    'AVENTURA CLASSICA':'Aventura', 'CLASSICOS':'Clássicos',
+    'CLASSICOS & COMEDIA':'Comédia', 'COMEDIA':'Comédia', 'COMEDIA CLASSICA':'Comédia',
+    'DOCUMENTARIOS':'Documentário', 'DRAMA CLASSICO':'Drama', 'FAROESTE CLASSICO':'Faroeste',
+    'FICCAO CLASSICA':'Ficção científica', 'INVESTIGACAO':'Investigação',
+    'MISTERIO CLASSICO':'Mistério', 'TERROR & SUSPENSE':'Terror e suspense',
+}
 
 
 def accepted(src, url):
@@ -58,17 +87,21 @@ def make(src, entries):
             elif src in RUNTIME[:2]:
                 group = '01 • Seleção Runtime'
             else:
-                group = 'Runtime • '+GENRES.get(genre,genre)
+                genre = GENRES.get(genre,genre)
+                group = BY_GENRE.get(genre,'Runtime • '+genre)
         elif src == PLUTO:
             if group in EXCLUDE:continue
             group = {'Novidades Na Pluto':'02 • Novidades na Pluto', 'Em Destaque':'03 • Destaques da Pluto',
                      'Top 10 Filmes':'03 • Destaques da Pluto', 'Filmes Nacionais':'04 • Filmes nacionais',
-                     'Cine Anime':'05 • Filmes de anime'}.get(group,'Pluto • '+group)
+                     'Cine Anime':'05 • Filmes de anime'}.get(group,BY_GENRE.get(group,'Pluto • '+group))
         elif src in ARCHIVE:
-            series = src in ('vod_mundo_series','vod_mundo_animacao') or media.norm(group).startswith('series')
+            if 'cinejornais' in group.lower() or 'Game Shows e Variedades' in group:continue
+            episodic = bool(re.search(r'\bS\d+\s*E\d+\b',name,re.I))
+            series = episodic or src in ('vod_mundo_series','vod_mundo_animacao') or media.norm(group).startswith('series')
             genre = re.split(r'\s+(?:\||-)\s+',group)[-1]
             if src == 'vod_mundo_animacao':genre = 'Animação'
-            group = 'Acervo • '+(genre.capitalize() if genre.isupper() else genre)
+            if src=='vod_mundo_filmes' and episodic:genre = 'Ficção científica'
+            group = 'Acervo • '+CLASSICS.get(genre,genre)
             name = re.sub(r'(\(\d{4}\))(?: \1)+$',r'\1',name)
         else:
             continue
@@ -123,7 +156,7 @@ def build(root, feeds, items):
     for v in items:
         if v['group'].startswith(('13 •','14 •','15 •')) and v['vod']:
             series = v['group'].startswith('15 •')
-            group = ('Séries • '+v['name'].split(' • ')[0]) if series else 'Cinema brasileiro • '+v['group'].split(' • ')[-1]
+            group = ('Séries • '+v['name'].split(' • ')[0]) if series else v['group'].split(' • ')[-1]
             all_items.append(dict(v,series=series,group=group))
     return sorted(unique(all_items),key=natural)
 
@@ -133,8 +166,9 @@ def render(items):
     for i,x in enumerate(items,1):
         name = media.text_field(x['name'])
         kind = 'series' if x['series'] else 'movie'
-        info = f'#EXTINF:{x["duration"]} content-type="video" tvg-type="{kind}" tvg-chno="{i}"'
+        info = f'#EXTINF:{x["duration"]} content-type="video" tvg-type="{kind}" tvg-chno="{i}" tvg-name="{name}"'
         info += f' group-title="{media.text_field(x["group"])}" x-source="{x["src"]}"'
+        if x.get('verified'):info+=f' tvg-quality="{x["height"]}p" x-checked="{x["verified"]}"'
         if x.get('logo'):info += f' tvg-logo="{x["logo"]}"'
         ep = EP.search(name) if x['series'] else None
         if ep and ep[1]:
@@ -181,11 +215,10 @@ def sample(items,slot):
         elif v['src'] == PLUTO:bucket = 'pluto'
         else:bucket = 'movies'
         pools[bucket].append(v)
-    episodes = defaultdict(list)
-    for x in pools['episodes']:episodes[x['group']].append(x)
-    balanced = [x for row in zip_longest(*episodes.values()) for x in row if x]
-    return list(unique(pools['movies'][:5]+pools['pluto'][:5]+balanced[:20]+
-                       rotation(balanced,slot,45)+rotation(pools['movies'],slot,35)+
+    # Mantém sequências completas de séries curtas e gira blocos contíguos nas demais.
+    blocks = [v for v in pools['episodes'] if v['group'] in ('Séries • Double Dragon','Séries • Blue Ridge: A Série')]
+    return list(unique(pools['movies'][:5]+pools['pluto'][:5]+blocks+
+                       rotation(pools['episodes'],slot,45)+rotation(pools['movies'],slot,35)+
                        rotation(pools['pluto'],slot,32)+rotation(pools['archive'],slot,12)))
 
 
@@ -195,8 +228,11 @@ def checked(rows):
     for v in rows:
         if not v.get('height') or not v.get('audio') or not v.get('frames'):continue
         if v.get('vod'):
-            if not v['src'].startswith('vod_'):continue
-            kind = 'Séries' if v['series'] else 'Filmes'
+            if v['src'].startswith('vod_'):
+                kind = 'Séries' if v['series'] else 'Filmes'
+            elif v['src'].startswith(('extra_movies','extra_series')):
+                kind = 'Séries' if v['src'].startswith('extra_series') else 'Filmes'
+            else:continue
         elif v['group'].startswith(('03 • Filmes','04 • Séries','04 • Filmes','05 • Séries')):
             kind = 'Séries ao vivo' if 'Séries' in v['group'] else 'Filmes ao vivo'
         else:
@@ -204,6 +240,38 @@ def checked(rows):
         tier = '01 • Full HD ou superior' if v['height']>=1080 else '02 • HD' if v['height']>=720 else '03 • SD'
         out.append(dict(v,group=f'{tier} • {kind}'))
     return sorted(out,key=natural)
+
+
+HD_FILES = ('filmes-hd.m3u','series-hd.m3u')
+
+
+def save_hd(root,index,attempts,verified,today):
+    """Guarda apenas VOD do índice com amostra HD nos últimos 14 dias."""
+    current = {v['url']:v for v in index}
+    checked_urls = {v['url'] for v in attempts}
+    keep = {}
+    for filename in HD_FILES:
+        path = root/filename
+        if not path.exists():continue
+        for _,url,_,meta in media.catalog_details(path.read_text(encoding='utf-8-sig'),''):
+            if url in checked_urls or url not in current:continue
+            try:
+                when=date.fromisoformat(media.attr(meta,'x-checked'))
+                height=int(media.attr(meta,'tvg-quality').removesuffix('p'))
+            except ValueError:continue
+            if 0 <= (today-when).days < 14 and height >= 720:
+                keep[url]=dict(current[url],height=height,verified=when.isoformat())
+    for v in verified:
+        url=v['url']
+        if url in current and v.get('vod') and v.get('height',0)>=720 and v.get('audio') and v.get('frames'):
+            keep[url]=dict(current[url],height=v['height'],verified=today.isoformat())
+    for i,filename in enumerate(HD_FILES):
+        out=sorted((v for v in keep.values() if v['series']==bool(i)),key=natural)
+        if out:
+            media.write_safe(root/filename,render(out))
+            print(f'{filename} • {len(out)} títulos e episódios com amostra HD')
+        elif (root/filename).exists():
+            print(f'{filename} • sem novas confirmações, conservando a última seleção datada')
 
 
 MARK = '# Seleção automática com amostra de mídia'

@@ -57,6 +57,49 @@ class CinemaTest(unittest.TestCase):
             with self.assertRaises(ValueError):m.part('https://x.org/',manifest,2000)
             self.assertTrue(m.part('https://x.org/',manifest,2000,allow_vod=True)[0])
 
+    def test_limites_dos_catalogos(self):
+        url='https://archive.org/download/exemplo/filme.mp4'
+        rows=[('Boletim',url,'Movies | Memória (cinejornais e registros históricos)','#EXTINF:-1,Boletim'),
+              ('Piloto S01E01',url,'Movies | Cinema aberto','#EXTINF:-1,Piloto S01E01')]
+        selected=list(c.make('vod_mundo_filmes',rows))
+        self.assertEqual(len(selected),1)
+        self.assertTrue(selected[0]['series'])
+        self.assertIn('tvg-episode="1"',c.render(selected))
+
+    def test_titulo_com_virgula(self):
+        url='https://archive.org/download/teste/teste.mp4'
+        title='Exemplo, parte 2'
+        row=next(c.make('vod_mundo_filmes',[(title,url,'Movies | Drama','#EXTINF:-1,Exemplo, parte 2')]))
+        name,new_url,group,meta=next(m.catalog_details(c.render([row]),''))
+        self.assertEqual((name,new_url,group),(title,url,'Acervo • Drama'))
+        self.assertEqual(m.attr(meta,'tvg-name'),title)
+
+    def test_hd_validade_e_falha(self):
+        with TemporaryDirectory() as d:
+            root=Path(d)
+            index=list(c.make('vod_runtime_br',[self.episode(n) for n in (1,2,3,4)]))
+            passed=[dict(x,height=h,audio='aac',frames=3) for x,h in zip(index,[720,1080,480,720])]
+            c.save_hd(root,index,index,passed,c.date(2026,1,1))
+            path=root/'series-hd.m3u'
+            self.assertEqual(path.read_text().count('#EXTINF:'),3)
+            self.assertNotIn('E03',path.read_text())
+            c.save_hd(root,index,index[:1],[],c.date(2026,1,2))
+            self.assertEqual(path.read_text().count('#EXTINF:'),2)
+            self.assertNotIn('E01',path.read_text())
+            c.save_hd(root,index,index[:1],passed[:1],c.date(2026,1,15))
+            self.assertEqual(path.read_text().count('#EXTINF:'),1)
+            self.assertIn('x-checked="2026-01-15"',path.read_text())
+
+    def test_sublink_hls_longo(self):
+        domain = 'pluto-br-ssiptv.bepigaucho.workers.dev'
+        path = '/hls?u='+'A'*3500
+        with patch.object(m.socket,'getaddrinfo',return_value=[(0,0,0,'',('8.8.8.8',443))]):
+            self.assertTrue(m.safe('https://'+domain+path))
+            for host in ('x.org','a.pluto.tv.fake.org','127.0.0.1'):
+                with self.assertRaises(ValueError):m.safe('https://'+host+path)
+            with self.assertRaises(ValueError):m.safe('http://'+domain+path)
+            with self.assertRaises(ValueError):m.safe('https://'+domain+path*6)
+
     def test_so_midia_amostrada(self):
         episode=next(c.make('vod_runtime_br',[self.episode(4)]))
         self.assertFalse(c.checked([dict(episode,ok=True)]))

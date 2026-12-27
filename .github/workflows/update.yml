@@ -42,7 +42,9 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- playlist.m3u filmes.m3u series.m3u
-          if test -f testados.m3u; then git add -- testados.m3u; fi
+          for lista in testados.m3u filmes-hd.m3u series-hd.m3u; do
+            if test -f "$lista"; then git add -- "$lista"; fi
+          done
           if ! git diff --cached --quiet; then
             git commit -m 'Atualizar seleção brasileira'
             git push origin HEAD:main
