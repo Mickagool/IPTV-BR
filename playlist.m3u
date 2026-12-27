@@ -451,3 +451,86 @@ https://imagem.camara.gov.br/internet/midias/Tv/2025/01/Document%C3%A1rio%20_%20
 https://imagem.camara.gov.br/internet/midias/TV/2014/04/tvcadocumentario20140419_indio_cidadao.mp4
 #EXTINF:1450 tvg-name="Índios: 500 anos de Resistência" tvg-chno="226" group-title="16 • VOD • Documentários",Índios: 500 anos de Resistência
 https://imagem.camara.gov.br/internet/midias/TV/2005/04/tvcadocumentario20050419_indio_500anos_resistencia.mp4
+#EXTINF:-1 tvg-name="Ramys (Iptv-Brasil-2027) - Canais" tvg-chno="1" group-title="1 • Brasil • Listas",Ramys (Iptv-Brasil-2027) - Canais
+https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/master/Canais.m3u8
+#EXTINF:-1 tvg-name="Ramys (Iptv-Brasil-2027) - Só Canais" tvg-chno="2" group-title="1 • Brasil • Listas",Ramys (Iptv-Brasil-2027) - Só Canais
+https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/master/Só-Canais.m3u8
+#EXTINF:-1 tvg-name="Ramys (Iptv-Brasil-2027) - Canais BR 01" tvg-chno="3" group-title="1 • Brasil • Listas",Ramys (Iptv-Brasil-2027) - Canais BR 01
+https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/master/CanaisBR01.m3u8
+#EXTINF:-1 tvg-name="Ramys (Iptv-Brasil-2027) - Canais BR 02" tvg-chno="4" group-title="1 • Brasil • Listas",Ramys (Iptv-Brasil-2027) - Canais BR 02
+https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/master/CanaisBR02.m3u8
+#EXTINF:-1 tvg-name="Ramys (Iptv-Brasil-2027) - Canais BR 03" tvg-chno="5" group-title="1 • Brasil • Listas",Ramys (Iptv-Brasil-2027) - Canais BR 03
+https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/master/CanaisBR03.m3u8
+#EXTINF:-1 tvg-name="Ramys (Iptv-Brasil-2027) - Canais BR 04" tvg-chno="6" group-title="1 • Brasil • Listas",Ramys (Iptv-Brasil-2027) - Canais BR 04
+https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/master/CanaisBR04.m3u8
+#EXTINF:-1 tvg-name="Ramys (Iptv-Brasil-2027) - Filmes e Séries" tvg-chno="7" group-title="1 • Brasil • Listas",Ramys (Iptv-Brasil-2027) - Filmes e Séries
+https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/master/Filmes-Series.m3u8
+#EXTINF:-1 tvg-name="IPTV-com (iptv-com/iptv) - Brasil Full" tvg-chno="8" group-title="1 • Brasil • Listas",IPTV-com (iptv-com/iptv) - Brasil Full
+https://raw.githubusercontent.com/iptv-com/iptv/main/lists/brazil.m3u
+#EXTINF:-1 tvg-name="FTA-IPTV-Brasil (joaoguidugli/FTA-IPTV-Brasil)" tvg-chno="9" group-title="1 • Brasil • Listas",FTA-IPTV-Brasil (joaoguidugli/FTA-IPTV-Brasil)
+https://raw.githubusercontent.com/joaoguidugli/FTA-IPTV-Brasil/master/playlist.m3u8
+#EXTINF:-1 tvg-name="mariosanthos (mariosanthos/IPTV)" tvg-chno="10" group-title="1 • Brasil • Listas",mariosanthos (mariosanthos/IPTV)
+https://raw.githubusercontent.com/mariosanthos/IPTV/main/lista%20m3u
+#EXTINF:-1 tvg-name="BrasilChannel (Canais Full)" tvg-chno="11" group-title="2 • Brasil • Gists",BrasilChannel (Canais Full)
+https://gist.githubusercontent.com/BrasilChannel/77d80bf7b68011726d2a34ca9c6ad219/raw
+#EXTINF:-1 tvg-name="sempreconceito (CANAISJOABE.M3U)" tvg-chno="12" group-title="2 • Brasil • Gists",sempreconceito (CANAISJOABE.M3U)
+https://gist.githubusercontent.com/sempreconceito/267043c96ac39ed5b1b9f3680b91974a/raw/CANAISJOABE.M3U
+#EXTINF:-1 tvg-name="tricolorpaulista (Cinema.m3u)" tvg-chno="13" group-title="2 • Brasil • Gists",tricolorpaulista (Cinema.m3u)
+https://gist.githubusercontent.com/tricolorpaulista/aab8e2f3e7d146752ac81870f26f4722/raw/Cinema.m3u
+#EXTINF:-1 tvg-name="carlosmarineli (PLAYLIST)" tvg-chno="14" group-title="2 • Brasil • Gists",carlosmarineli (PLAYLIST)
+https://gist.githubusercontent.com/carlosmarineli/c626b982f47cede0ad12f3e5b6e9ed75/raw/PLAYLIST
+#EXTINF:-1 tvg-name="TheIndius (DuleySeries.m3u)" tvg-chno="15" group-title="2 • Brasil • Gists",TheIndius (DuleySeries.m3u)
+https://gist.githubusercontent.com/theindius/1659e0832e1dab60a0f12ee73c0451de/raw/DuleySeries.m3u
+#EXTINF:-1 tvg-name="digotv (digotvseries.m3u)" tvg-chno="16" group-title="2 • Brasil • Gists",digotv (digotvseries.m3u)
+https://gist.githubusercontent.com/digotv/d6f5510b59a3ae941c0256a23a234b51/raw/digotvseries.m3u
+#EXTINF:-1 tvg-name="WellisonFreitas (listavip.m3u)" tvg-chno="17" group-title="2 • Brasil • Gists",WellisonFreitas (listavip.m3u)
+https://gist.githubusercontent.com/WellisonFreitas/2837881f9d27b1d68844a3a3959108a5/raw/listavip.m3u
+#EXTINF:-1 tvg-name="rafaeldias93 (Lista Rafael Dias.m3u)" tvg-chno="18" group-title="2 • Brasil • Gists",rafaeldias93 (Lista Rafael Dias.m3u)
+https://gist.githubusercontent.com/rafaeldias93/581126caee90475a43b3cf237b3b365c/raw/Lista%20Rafael%20Dias.m3u
+#EXTINF:-1 tvg-name="ronaytv (minhatv1.m3u)" tvg-chno="19" group-title="2 • Brasil • Gists",ronaytv (minhatv1.m3u)
+https://gist.githubusercontent.com/ronays/24109570c596333749380409b6c58acf/raw/minhatv1.m3u
+#EXTINF:-1 tvg-name="IPTV-org (Global)" tvg-chno="20" group-title="3 • Global • Agregadores",IPTV-org (Global)
+https://iptv-org.github.io/iptv/index.m3u
+#EXTINF:-1 tvg-name="IPTV-org (Brasil)" tvg-chno="21" group-title="3 • Global • Agregadores",IPTV-org (Brasil)
+https://iptv-org.github.io/iptv/countries/br.m3u
+#EXTINF:-1 tvg-name="IPTV-org (Português)" tvg-chno="22" group-title="3 • Global • Agregadores",IPTV-org (Português)
+https://iptv-org.github.io/iptv/languages/por.m3u
+#EXTINF:-1 tvg-name="Free-TV (Global)" tvg-chno="23" group-title="3 • Global • Agregadores",Free-TV (Global)
+https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+#EXTINF:-1 tvg-name="BuddyChewChew - Pluto TV (BR)" tvg-chno="24" group-title="4 • FAST • Pluto/Samsung/Plex",BuddyChewChew - Pluto TV (BR)
+https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_br.m3u
+#EXTINF:-1 tvg-name="BuddyChewChew - Pluto TV (Global)" tvg-chno="25" group-title="4 • FAST • Pluto/Samsung/Plex",BuddyChewChew - Pluto TV (Global)
+https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_all.m3u
+#EXTINF:-1 tvg-name="BuddyChewChew - Samsung TV Plus (Global)" tvg-chno="26" group-title="4 • FAST • Pluto/Samsung/Plex",BuddyChewChew - Samsung TV Plus (Global)
+https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u
+#EXTINF:-1 tvg-name="BuddyChewChew - Plex TV (Global)" tvg-chno="27" group-title="4 • FAST • Pluto/Samsung/Plex",BuddyChewChew - Plex TV (Global)
+https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u
+#EXTINF:-1 tvg-name="BuddyChewChew - Roku Channel" tvg-chno="28" group-title="4 • FAST • Pluto/Samsung/Plex",BuddyChewChew - Roku Channel
+https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u
+#EXTINF:-1 tvg-name="BuddyChewChew - Tubi TV" tvg-chno="29" group-title="4 • FAST • Pluto/Samsung/Plex",BuddyChewChew - Tubi TV
+https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u
+#EXTINF:-1 tvg-name="OwnerPlugins - Pluto TV BR (Ao Vivo)" tvg-chno="30" group-title="4 • FAST • Pluto/Samsung/Plex",OwnerPlugins - Pluto TV BR (Ao Vivo)
+https://raw.githubusercontent.com/OwnerPlugins/pluto-tv-m3u/main/pluto-live-BR.m3u
+#EXTINF:-1 tvg-name="OwnerPlugins - Pluto TV BR (VOD)" tvg-chno="31" group-title="4 • FAST • Pluto/Samsung/Plex",OwnerPlugins - Pluto TV BR (VOD)
+https://raw.githubusercontent.com/OwnerPlugins/pluto-tv-m3u/main/pluto-vod-BR.m3u
+#EXTINF:-1 tvg-name="Matt Huisman - Pluto TV (All)" tvg-chno="32" group-title="4 • FAST • Pluto/Samsung/Plex",Matt Huisman - Pluto TV (All)
+https://i.mjh.nz/PlutoTV/all.m3u8
+#EXTINF:-1 tvg-name="Matt Huisman - Samsung TV Plus (All)" tvg-chno="33" group-title="4 • FAST • Pluto/Samsung/Plex",Matt Huisman - Samsung TV Plus (All)
+https://i.mjh.nz/SamsungTVPlus/all.m3u8
+#EXTINF:-1 tvg-name="Matt Huisman - Plex TV (All)" tvg-chno="34" group-title="4 • FAST • Pluto/Samsung/Plex",Matt Huisman - Plex TV (All)
+https://i.mjh.nz/Plex/all.m3u8
+#EXTINF:-1 tvg-name="Matt Huisman - Roku (All)" tvg-chno="35" group-title="4 • FAST • Pluto/Samsung/Plex",Matt Huisman - Roku (All)
+https://i.mjh.nz/Roku/all.m3u8
+#EXTINF:-1 tvg-name="jromero88 - Country" tvg-chno="36" group-title="5 • VOD • Filmes e Séries",jromero88 - Country
+https://raw.githubusercontent.com/jromero88/iptv/master/index.country.m3u
+#EXTINF:-1 tvg-name="jromero88 - Content" tvg-chno="37" group-title="5 • VOD • Filmes e Séries",jromero88 - Content
+https://raw.githubusercontent.com/jromero88/iptv/master/index.content.m3u
+#EXTINF:-1 tvg-name="jromero88 - VOD" tvg-chno="38" group-title="5 • VOD • Filmes e Séries",jromero88 - VOD
+https://raw.githubusercontent.com/jromero88/iptv/master/VOD.m3u
+#EXTINF:-1 tvg-name="matjava - Séries em Alta" tvg-chno="39" group-title="5 • VOD • Filmes e Séries",matjava - Séries em Alta
+https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/trending-series.m3u
+#EXTINF:-1 tvg-name="matjava - Filmes Populares IMDB" tvg-chno="40" group-title="5 • VOD • Filmes e Séries",matjava - Filmes Populares IMDB
+https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/top-movies.m3u
+#EXTINF:-1 tvg-name="matjava - Filmes de Ação" tvg-chno="41" group-title="5 • VOD • Filmes e Séries",matjava - Filmes de Ação
+https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/action-movies.m3u
+
