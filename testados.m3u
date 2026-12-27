@@ -1,673 +1,489 @@
 #EXTM3U
-#EXTINF:349 tvg-name="Africa Before Dark (1928) (1928)" tvg-chno="1" group-title="01 • Full HD ou superior • Filmes" tvg-quality="1080p" content-type="video",Africa Before Dark (1928) (1928)
-https://archive.org/download/africa-before-dark-1928/Africa%20Before%20Dark%20%281928%29.mp4
-#EXTINF:5302 tvg-name="Against a Crooked Sky (1975) (1975)" tvg-chno="2" group-title="01 • Full HD ou superior • Filmes" tvg-quality="1080p" content-type="video",Against a Crooked Sky (1975) (1975)
+#EXTINF:5302 tvg-name="Against a Crooked Sky (1975) (1975)" tvg-chno="1" group-title="01 • Full HD ou superior • Filmes" tvg-quality="1080p" content-type="video",Against a Crooked Sky (1975) (1975)
 https://archive.org/download/against-a-crooked-sky-1975/Against%20a%20Crooked%20Sky%20%281975%29.ia.mp4
-#EXTINF:-1 tvg-name="Adrenalina Pura TV" tvg-chno="3" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Adrenalina Pura TV
+#EXTINF:-1 tvg-name="Adrenalina Pura TV" tvg-chno="2" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Adrenalina Pura TV
 https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Adrenalina Pura TV Halloween" tvg-chno="4" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Adrenalina Pura TV Halloween
-https://amg00740-sofa-amg00740c15-tcl-us-8747.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Bora Filmes" tvg-chno="5" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Bora Filmes
-https://origin-fast.b-cdn.net/BORAFILMES_FAST/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
-#EXTINF:-1 tvg-name="Cindie" tvg-chno="6" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Cindie
+#EXTINF:-1 tvg-name="Cindie" tvg-chno="3" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Cindie
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/b1226ff17e924e59803c486e434e96d4/playlist.m3u8
-#EXTINF:-1 tvg-name="Entretendo" tvg-chno="7" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Entretendo
-https://origin-fast.b-cdn.net/ENTRETENDO_FAST/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
-#EXTINF:-1 tvg-name="Film Action" tvg-chno="8" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Action
-https://origin-fast.b-cdn.net/FILM_ACTION/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
-#EXTINF:-1 tvg-name="Filmelier TV" tvg-chno="9" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Filmelier TV
+#EXTINF:-1 tvg-name="Filmelier TV" tvg-chno="4" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Filmelier TV
 https://amg00740-sofa-amg00740c8-tcl-us-7180.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Filmelier TV • Esperança" tvg-chno="10" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Filmelier TV • Esperança
+#EXTINF:-1 tvg-name="Filmelier TV • Esperança" tvg-chno="5" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Filmelier TV • Esperança
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/d8c82ef3962a4866bbff81317936d8cf/playlist.m3u8
-#EXTINF:-1 tvg-name="Filmelier TV • Paixão" tvg-chno="11" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Filmelier TV • Paixão
+#EXTINF:-1 tvg-name="Filmelier TV • Paixão" tvg-chno="6" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Filmelier TV • Paixão
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/a7ca4eafcd6d46528c96254bc06836f5/playlist.m3u8
-#EXTINF:-1 tvg-name="Filmelier TV • Vida Real" tvg-chno="12" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Filmelier TV • Vida Real
+#EXTINF:-1 tvg-name="Filmelier TV • Vida Real" tvg-chno="7" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Filmelier TV • Vida Real
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/565cfbea4dd84fe9af37cf67e9036de7/playlist.m3u8
-#EXTINF:-1 tvg-name="Film Emotion" tvg-chno="13" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Emotion
-https://origin-fast.b-cdn.net/FILM_EMOTION/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
-#EXTINF:-1 tvg-name="Film Family" tvg-chno="14" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Family
-https://origin-fast.b-cdn.net/FILM_FAMILY/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
-#EXTINF:-1 tvg-name="Film Plus" tvg-chno="15" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Plus
-https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/aab19982787e483a8350a1ba06826cab/playlist.m3u8
-#EXTINF:-1 tvg-name="Film Plus • Ação" tvg-chno="16" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Plus • Ação
+#EXTINF:-1 tvg-name="Film Plus • Ação" tvg-chno="8" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Plus • Ação
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3454e59a9e684ebfa9efc1a3feb15bb7/playlist.m3u8
-#EXTINF:-1 tvg-name="Film Plus • Curtas" tvg-chno="17" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Plus • Curtas
+#EXTINF:-1 tvg-name="Film Plus • Curtas" tvg-chno="9" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Plus • Curtas
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/fc0d4c63094142a2afe9600b98fda7b2/playlist.m3u8
-#EXTINF:-1 tvg-name="Film Plus • Emoção" tvg-chno="18" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Plus • Emoção
+#EXTINF:-1 tvg-name="Film Plus • Emoção" tvg-chno="10" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Plus • Emoção
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/c2483f88d9b34e3abbea1544f72ddb16/playlist.m3u8
-#EXTINF:-1 tvg-name="Film Plus • Família" tvg-chno="19" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Plus • Família
+#EXTINF:-1 tvg-name="Film Plus • Família" tvg-chno="11" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Plus • Família
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ad9587541ca94b08aefe8b63f11537fa/playlist.m3u8
-#EXTINF:-1 tvg-name="Film Plus Family SSAI" tvg-chno="20" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Film Plus Family SSAI
-https://ssai.nxtv.com.br/c/film-family/v00000001000000001231a4c94614e203/playlist.m3u8?app_id=1&app_name=soplay&user_Id=1078638
-#EXTINF:-1 tvg-name="GLN TV" tvg-chno="21" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",GLN TV
-https://stmv2.srvsh.com.br/gerson8874/gerson8874/playlist.m3u8
-#EXTINF:-1 tvg-name="Medo TV" tvg-chno="22" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Medo TV
+#EXTINF:-1 tvg-name="Medo TV" tvg-chno="12" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Medo TV
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa9ee9e90f4e11dd42ea/bunnycontent_main.m3u8
-#EXTINF:-1 tvg-name="MovieSphere Brasil" tvg-chno="23" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",MovieSphere Brasil
+#EXTINF:-1 tvg-name="MovieSphere Brasil" tvg-chno="13" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",MovieSphere Brasil
 https://amg00353-amg00353c29-tcl-us-6383.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="MOVIESPHERE BRAZIL" tvg-chno="24" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",MOVIESPHERE BRAZIL
-https://amg00353-amg00353c29-plex-us-3205.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00353-lionsgatetvfast-moviespherebrazil-plexus/playlist.m3u8
-#EXTINF:-1 tvg-name="REDE SBC" tvg-chno="25" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",REDE SBC
-https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
-#EXTINF:-1 tvg-name="Romance Channel" tvg-chno="26" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Romance Channel
+#EXTINF:-1 tvg-name="Romance Channel" tvg-chno="14" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Romance Channel
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3f5318807c544310b8a422251ea1afaa/playlist.m3u8
-#EXTINF:-1 tvg-name="SBC Studios" tvg-chno="27" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",SBC Studios
-https://video01.brascast.com/tv411747/tv411747/playlist.m3u8
-#EXTINF:-1 tvg-name="SEVEN TV" tvg-chno="28" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",SEVEN TV
-https://stmv1.srvif.com/seventv/seventv/playlist.m3u8
-#EXTINF:-1 tvg-name="Spark TV • Luz e Amor" tvg-chno="29" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Spark TV • Luz e Amor
+#EXTINF:-1 tvg-name="Spark TV • Luz e Amor" tvg-chno="15" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Spark TV • Luz e Amor
 https://17aaa99d12174024acbe552cc2f26b17.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/TCL-br_SparkTVLuzyAmor/playlist.m3u8?ads.wurl_channel=1042&ads.wurl_name=SparkTVLuzyAmor&ads.coppa=0&ads.video_id=66ebc0dcd4f4b36851a814b9
-#EXTINF:-1 tvg-name="todas em espanhol" tvg-chno="30" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",todas em espanhol
-https://amc-amcespanol-1-us.plex.wurl.tv/4300.m3u8
-#EXTINF:-1 tvg-name="TV DIFUSÃO" tvg-chno="31" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",TV DIFUSÃO
-https://tvdsite.redesuatv.com.br/tvdsite/tvdsite.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Megacine" tvg-chno="32" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",TV Megacine
-https://cnn.hostlagarto.com/megacinetv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="TV NBN" tvg-chno="33" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",TV NBN
-https://cdn.live.br1.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
-#EXTINF:-1 tvg-name="TV SANTA" tvg-chno="34" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",TV SANTA
-https://video04.logicahost.com.br/tvsanta/tvsanta/playlist.m3u8
-#EXTINF:-1 tvg-name="Western Bound" tvg-chno="35" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Western Bound
-https://origin-fast.b-cdn.net/WESTERN_BOUND/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
-#EXTINF:-1 tvg-name="Amor de Aluguel" tvg-chno="36" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Amor de Aluguel
+#EXTINF:-1 tvg-name="Western Bound • Faroeste" tvg-chno="16" group-title="01 • Full HD ou superior • Filmes ao vivo" tvg-quality="1080p",Western Bound • Faroeste
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16614
+#EXTINF:-1 tvg-name="Amor de Aluguel" tvg-chno="17" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Amor de Aluguel
 https://amg00740-amg00740c38-amgplt0728.playout.now3.amagi.tv/SofaDigital/Amor_de_Aluguel_by_Noverama_TV/playlist.m3u8
-#EXTINF:-1 tvg-name="Assombrações" tvg-chno="37" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Assombrações
+#EXTINF:-1 tvg-name="Assombrações" tvg-chno="18" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Assombrações
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68773ba2e9e90f4e11b35d9d/bunnycontent_main.m3u8
-#EXTINF:-1 tvg-name="CSI Nova York" tvg-chno="38" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",CSI Nova York
-https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/6aaff44baba16f4fd4fd83b1/bunnycontent_main.m3u8
-#EXTINF:-1 tvg-name="Heartland" tvg-chno="39" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Heartland
+#EXTINF:-1 tvg-name="Heartland" tvg-chno="19" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Heartland
 https://amg00353-amg00353c61-samsung-br-8766.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Jesus" tvg-chno="40" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Jesus
+#EXTINF:-1 tvg-name="Jesus" tvg-chno="20" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Jesus
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/693bd7bc2df9f443e2855c2d/bunnycontent_main.m3u8
-#EXTINF:-1 tvg-name="Malhação Fast" tvg-chno="41" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Malhação Fast
+#EXTINF:-1 tvg-name="Malhação Fast" tvg-chno="21" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Malhação Fast
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f46d6f4717bc41758662e8c6700c1d68/playlist.m3u8
-#EXTINF:-1 tvg-name="Os Arquivos do FBI" tvg-chno="42" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Os Arquivos do FBI
+#EXTINF:-1 tvg-name="Os Arquivos do FBI" tvg-chno="22" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Os Arquivos do FBI
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68773c30e9e90f4e11b35d9e/bunnycontent_main.m3u8
-#EXTINF:-1 tvg-name="Rookie Blue" tvg-chno="43" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Rookie Blue
+#EXTINF:-1 tvg-name="Rookie Blue" tvg-chno="23" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Rookie Blue
 https://amg00353-amg00353c63-samsung-br-8947.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Sobrevivi" tvg-chno="44" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Sobrevivi
+#EXTINF:-1 tvg-name="Sobrevivi" tvg-chno="24" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Sobrevivi
 https://amg00627-banijay-amg00627c52-tcl-br-10603.playouts.now.amagi.tv/playlist/amg00627-banijayfast-ishouldntbealivebr-tclbr/playlist.m3u8
-#EXTINF:-1 tvg-name="The Chosen" tvg-chno="45" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",The Chosen
+#EXTINF:-1 tvg-name="The Chosen" tvg-chno="25" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",The Chosen
 https://amg00353-amg00353c84-samsung-br-11495.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Tlnovelas Latin America" tvg-chno="46" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Tlnovelas Latin America
-https://streaming.onnethn.com/TELENOVELAS/index.m3u8
-#EXTINF:-1 tvg-name="Todo Novelas ao vivo" tvg-chno="47" group-title="01 • Full HD ou superior • Séries ao vivo" tvg-quality="1080p",Todo Novelas ao vivo
-https://dtsszjrztq9ti.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/c72f0932-db44-4e2b-b586-b6d42ee8063a/3.m3u8
-#EXTINF:6948 tvg-name="A Aranha Negra" tvg-chno="48" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_black_spider_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Aranha Negra
+#EXTINF:6948 tvg-name="A Aranha Negra" tvg-chno="26" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_black_spider_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Aranha Negra
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_9y4pr2z6/flavorIds/1_esj4ny4f,1_y0dn8ymf,1_r2nbbstf/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5372 tvg-name="A Bela e a Fera (2009)" tvg-chno="49" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/beauty_and_the_beast_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Bela e a Fera (2009)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_lmutr2mm/flavorIds/1_vnbrigw4,1_ffp81i5d,1_w21v3ri5/format/applehttp/protocol/https/a.m3u8
-#EXTINF:7165 tvg-name="A Disputa (2021)" tvg-chno="50" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_match_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Disputa (2021)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_6uclb34h/flavorIds/1_adrkskv2,1_euin0d5h,1_fyh92pvv/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5570 tvg-name="Against All Hope (1982) (1982)" tvg-chno="51" group-title="02 • HD • Filmes" tvg-quality="720p" content-type="video",Against All Hope (1982) (1982)
+#EXTINF:5470 tvg-name="Adorável Professora (2024)" tvg-chno="27" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_english_teacher_thumbnail_16x9_widescreen_bpor_v2.jpg" content-type="video",Adorável Professora (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_9x38xha0/flavorIds/1_4v32v42c,1_qyv0ljs7,1_3vtpkrya,1_qeiz2e0r/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6761 tvg-name="A Família (2024)" tvg-chno="28" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_family_thumbnail_16x9_widescreen_br.jpg" content-type="video",A Família (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_rdbyqlyk/flavorIds/1_tc7g5efs,1_d0w1qnop,1_8nfainee,1_29i9sy7m/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5570 tvg-name="Against All Hope (1982) (1982)" tvg-chno="29" group-title="02 • HD • Filmes" tvg-quality="720p" content-type="video",Against All Hope (1982) (1982)
 https://archive.org/download/against-all-hope-1982/Against%20All%20Hope%20%281982%29.mp4
-#EXTINF:6489 tvg-name="A Garota dos Seus Sonhos" tvg-chno="52" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/met_a_girl_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Garota dos Seus Sonhos
+#EXTINF:6489 tvg-name="A Garota dos Seus Sonhos" tvg-chno="30" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/met_a_girl_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Garota dos Seus Sonhos
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_l5cgcsxg/flavorIds/1_qijgwerw,1_k1uhy0rs,1_7qc4tvwv/format/applehttp/protocol/https/a.m3u8
-#EXTINF:6844 tvg-name="A Geração do Mal" tvg-chno="53" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/generation_of_evil_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Geração do Mal
+#EXTINF:6844 tvg-name="A Geração do Mal" tvg-chno="31" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/generation_of_evil_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Geração do Mal
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_1v8s4i8m/flavorIds/1_b3jzgf7e,1_f9jgikde,1_ujv9vdgs/format/applehttp/protocol/https/a.m3u8
-#EXTINF:6015 tvg-name="A Jovem Bruxa" tvg-chno="54" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/wildwitch_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Jovem Bruxa
+#EXTINF:5455 tvg-name="A História de Wim de A a Z (2024)" tvg-chno="32" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/monkey_business_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A História de Wim de A a Z (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_6uieg9hw/flavorIds/1_mtnn1hrc,1_b5ok82fs,1_j9cfwshz,1_3whikvnm/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6015 tvg-name="A Jovem Bruxa" tvg-chno="33" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/wildwitch_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Jovem Bruxa
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_hc1gza3z/flavorIds/1_9zgmfia2,1_fgqti0tu,1_5jp4848s/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5080 tvg-name="Amor em Wolf Creek (2022)" tvg-chno="55" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/love_in_wolf_creek_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor em Wolf Creek (2022)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_tz37pgoj/flavorIds/1_tyjmivuf,1_tb3ke75i,1_6of0unfx/format/applehttp/protocol/https/a.m3u8
-#EXTINF:4788 tvg-name="Arlo: o porquinho travesso (2024)" tvg-chno="56" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/arlo_the_burping_pig_thumbnail_16x9_widescreen_br.jpg" content-type="video",Arlo: o porquinho travesso (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_9lxkiquf/flavorIds/1_9jgvmo1m,1_58dywfob,1_rggsm7jr,1_7dracbky/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2375 tvg-name="As Origens do Universo" tvg-chno="57" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/origins_of_the_universe_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Origens do Universo
+#EXTINF:5719 tvg-name="All American Bikini Car Wash (2024)" tvg-chno="34" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/all_american_bikini_car_wash_thumbnail_16x9_widescreen_bpor_v2.jpg" content-type="video",All American Bikini Car Wash (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_y6n95bu2/flavorIds/1_4m8g7tug,1_3mym48wd,1_4j269nbz,1_0m56soiq/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5536 tvg-name="Armadas e Perigosas (2017)" tvg-chno="35" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/bad_grandmas_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Armadas e Perigosas (2017)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_zhcio5kz/flavorIds/1_it81kbq0,1_9xvnvcmb,1_9t03vl04/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2375 tvg-name="As Origens do Universo" tvg-chno="36" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/origins_of_the_universe_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Origens do Universo
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_2d1xpgw9/flavorIds/1_89gh9ocg,1_uqg76v8p,1_xnmwwhje/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5226 tvg-name="A Última Jornada (2019)" tvg-chno="58" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_last_boy_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Última Jornada (2019)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_h0fsx1sf/flavorIds/1_57xugx0h,1_abeyhtuu,1_csa1j63n/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5886 tvg-name="Billy Stone e o Medalhão Mágico (2024)" tvg-chno="59" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/lost_medallion_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Billy Stone e o Medalhão Mágico (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_jpa8riy5/flavorIds/1_gw83df5l,1_5fog992c,1_vcjhj3uw/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5676 tvg-name="Com Amor Van Gogh (2017)" tvg-chno="60" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/loving_vincent_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Com Amor Van Gogh (2017)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ypkzjmv2/flavorIds/1_v2x5ojtk,1_zny3r8kv,1_rtm18pje/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5014 tvg-name="D.O.A. (1949)" tvg-chno="61" group-title="02 • HD • Filmes" tvg-quality="720p" content-type="video",D.O.A. (1949)
+#EXTINF:3111 tvg-name="A Última Peça (2024)" tvg-chno="37" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/ultima_peca_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Última Peça (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_53qm5jq3/flavorIds/1_71c24aj9,1_jxxitri3,1_xlznpkjp,1_h70crk2e/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6563 tvg-name="Colossal (2024)" tvg-chno="38" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/colossal_thumbnail_16x9_widescreen_br.jpg" content-type="video",Colossal (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_f7egozxa/flavorIds/1_xp36eryl,1_dcwyrli6,1_35jil20i/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5597 tvg-name="Como Arruinar o Natal (2024)" tvg-chno="39" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/how_to_ruin_the_holidays_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Como Arruinar o Natal (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_2jbi1jgr/flavorIds/1_gcnk0848,1_gxz3a2sg,1_guesttgv/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5135 tvg-name="Como Treinar o Seu Marido (2024)" tvg-chno="40" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/how_to_train_your_husband_thumbnail_16x9_widescreen_bpor_v2.jpg" content-type="video",Como Treinar o Seu Marido (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_w521hlfz/flavorIds/1_lb00tffe,1_14gi7155,1_k7ofwrmv,1_lm6dfcht/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5374 tvg-name="Delivery Macabro (2019)" tvg-chno="41" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/satanic_panic_thumbnail_16x9_widescreen_bport_v2.jpg" content-type="video",Delivery Macabro (2019)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_8ze8vw22/flavorIds/1_g0haoaji,1_tjv9z5ht,1_2e96397s/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5858 tvg-name="Desejos da Tarde (2013)" tvg-chno="42" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/afternoon_delight_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Desejos da Tarde (2013)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_0eny2ohb/flavorIds/1_odpixhce,1_a3o1ywc7,1_s4gmnics/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5014 tvg-name="D.O.A. (1949)" tvg-chno="43" group-title="02 • HD • Filmes" tvg-quality="720p" content-type="video",D.O.A. (1949)
 https://archive.org/download/7.3-d.-o.-a.-1949/7.3%20D.O.A.%C2%A0%281949%29%C2%A0.ia.mp4
-#EXTINF:4951 tvg-name="Dummie A Múmia e a Tumba de Achnetut (2024)" tvg-chno="62" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/dummie_the_mummy_thumbnail_16x9_widescreen_br.jpg" content-type="video",Dummie A Múmia e a Tumba de Achnetut (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_i1z0ryv5/flavorIds/1_ui2218dt,1_hi192vee,1_2llv1zeg,1_fc6pdurp/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5594 tvg-name="El Dorado (2025)" tvg-chno="63" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/el_dorado_thumbnail_16x9_widescreen_ush_0.jpg" content-type="video",El Dorado (2025)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_0wmchlqe/flavorIds/1_qjm2nk9f,1_5kbetqrm,1_9lei3tiz,1_tvycssln/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5594 tvg-name="El Dorado: Em Busca do Templo Perdido (2025)" tvg-chno="64" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/el_dorado_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",El Dorado: Em Busca do Templo Perdido (2025)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_his51uhv/flavorIds/1_xpnthce4,1_96z32gao,1_0wkfuh7a,1_qekt3siv/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5736 tvg-name="Em Retirada (2017)" tvg-chno="65" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/walking_out_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Em Retirada (2017)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_6lgq1zry/flavorIds/1_2ur5r6nl,1_omto6bbn,1_p1abfdy4/format/applehttp/protocol/https/a.m3u8
-#EXTINF:6156 tvg-name="Enviado do Céu (2016)" tvg-chno="66" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/fishes_n_loaves_heaven_sent_thumbnail_16x9_widescreen_br.jpg" content-type="video",Enviado do Céu (2016)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ksmmog83/flavorIds/1_lm1lll8o,1_joidr90r,1_1tt1gh25/format/applehttp/protocol/https/a.m3u8
-#EXTINF:4416 tvg-name="Espião Por Acaso (2024)" tvg-chno="67" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/master_spy_thumbnail_16x9_widescreen_br_v2.jpg" content-type="video",Espião Por Acaso (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_t6eezmfj/flavorIds/1_nzp8cqig,1_212qeera,1_ssa97o9x,1_5uebnb20/format/applehttp/protocol/https/a.m3u8
-#EXTINF:4914 tvg-name="Lembranças de uma Infância (2024)" tvg-chno="68" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/yosemite_thumbnail_16x9_widescreen_br.jpg" content-type="video",Lembranças de uma Infância (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_xp2oc0ip/flavorIds/1_ofxh5i8l,1_vzzqplxb,1_a9nk0cna,1_obe5nt24/format/applehttp/protocol/https/a.m3u8
-#EXTINF:6675 tvg-name="Mergulho Profundo (2024)" tvg-chno="69" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/mergulho_profundo_thumbnail_16x9_widescreen.jpg" content-type="video",Mergulho Profundo (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_9299x0ym/flavorIds/1_s8goy25q,1_d1m100rg,1_ghbealiz,1_v3auub8p/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5558 tvg-name="Meu Amigo Pé Grande (2024)" tvg-chno="70" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/bigfoot_thumbnail_16x9_widescreen_br.jpg" content-type="video",Meu Amigo Pé Grande (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_eyazcb5y/flavorIds/1_tiw3h7j4,1_hsek60kk,1_u22c7y6n,1_3b7bkpit/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5018 tvg-name="Natal em Wolf Creek (2022)" tvg-chno="71" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/christmas_in_wolf_creek_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Natal em Wolf Creek (2022)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_rm1zwwbp/flavorIds/1_2kd1dxxr,1_u9uk2zz4,1_ky1ggdbq/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5434 tvg-name="Natal entre os Pinheiros (2021)" tvg-chno="72" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/christmas_in_the_pines_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Natal entre os Pinheiros (2021)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_mm94sf3n/flavorIds/1_dnouhgtl,1_wmxujsgv,1_jatximst/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5171 tvg-name="Natal na Natureza Selvagem (2021)" tvg-chno="73" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/christmas_in_the_wilds_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Natal na Natureza Selvagem (2021)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_15mxdeqv/flavorIds/1_9dihin76,1_dh5ihvso,1_6mgi7rjm/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5238 tvg-name="Natal nas Montanhas Rochosas (2020)" tvg-chno="74" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/christmas_in_the_rockies_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Natal nas Montanhas Rochosas (2020)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_r2h2dxgh/flavorIds/1_nyll6zad,1_pjy13duj,1_e88ly8dr/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5649 tvg-name="North Hollywood (2021)" tvg-chno="75" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/north_hollywood_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",North Hollywood (2021)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_jfsy0itj/flavorIds/1_7k3miejd,1_lob4z53v,1_42aemuio/format/applehttp/protocol/https/a.m3u8
-#EXTINF:4246 tvg-name="O Pequeno Bulldog (2024)" tvg-chno="76" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/baby_bulldog_thumbnail_16x9_widescreen_br.jpg" content-type="video",O Pequeno Bulldog (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_pgeew3yj/flavorIds/1_pm4vpybo,1_v06nj0sa,1_vvwuy0d1,1_gqb0adhf/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5902 tvg-name="O Silêncio da Montanha (2014)" tvg-chno="77" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/silent_mountain_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Silêncio da Montanha (2014)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_wneq36nu/flavorIds/1_3k01fb4a,1_fajvtqo4,1_brtr41o1/format/applehttp/protocol/https/a.m3u8
-#EXTINF:6896 tvg-name="Quem Quer Ser Um Milionário? (2024)" tvg-chno="78" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/quem_quer_ser_um_millonario_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Quem Quer Ser Um Milionário? (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_36p3mxcn/flavorIds/1_dxzzdy3v,1_b2yzqmta,1_r57kv2sf,1_0u44trub/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5717 tvg-name="Ragnarok (2024)" tvg-chno="79" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/ragnorak_thumbnail_16x9_widescreen.jpg" content-type="video",Ragnarok (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_kk39l4co/flavorIds/1_72g4n6mq,1_cecm8x97,1_mdq0eosg,1_ey8gx335/format/applehttp/protocol/https/a.m3u8
-#EXTINF:4991 tvg-name="The Curse Of Frankenstein 1957 (1957)" tvg-chno="80" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://archive.org/services/img/the-curse-of-frankenstein-1957_202406" content-type="video",The Curse Of Frankenstein 1957 (1957)
-https://archive.org/download/the-curse-of-frankenstein-1957_202406/The%20Curse%20Of%20Frankenstein%201957.ia.mp4
-#EXTINF:5529 tvg-name="The Philadelphia Experiment (2012)" tvg-chno="81" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_philadelphia_experiment_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",The Philadelphia Experiment (2012)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_0bm40u7j/flavorIds/1_xwwkbx6o,1_4shm9ijx,1_hfh8l8uc/format/applehttp/protocol/https/a.m3u8
-#EXTINF:4213 tvg-name="Thoth: o Deus do Tempo (2024)" tvg-chno="82" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/thoth_the_book_of_time_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Thoth: o Deus do Tempo (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_eqo3cbt5/flavorIds/1_huvuuwhq,1_5wg6avol,1_0uldvxpl/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5395 tvg-name="Viagem ao Centro da Terra (2005)" tvg-chno="83" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/descent_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Viagem ao Centro da Terra (2005)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_mybo0xx8/flavorIds/1_br8lggby,1_r1at0qpo,1_bvj2gnwy/format/applehttp/protocol/https/a.m3u8
-#EXTINF:4340 tvg-name="Vimana: Mistérios nos Céus da Antiga Índia (2024)" tvg-chno="84" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/vimana_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Vimana: Mistérios nos Céus da Antiga Índia (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_rs4smk7t/flavorIds/1_pmcd2tyn,1_63r1rr4i,1_7z5ha0a6/format/applehttp/protocol/https/a.m3u8
-#EXTINF:5380 tvg-name="Zodíaco: Sinais de Destruição (2014)" tvg-chno="85" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/zodiac_signs_of_the_apocalypse_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Zodíaco: Sinais de Destruição (2014)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_7clef7il/flavorIds/1_dms1vvqs,1_nily5ek9,1_cf7l6eyv/format/applehttp/protocol/https/a.m3u8
-#EXTINF:-1 tvg-name="Booh!" tvg-chno="86" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Booh!
+#EXTINF:5611 tvg-name="Encontro Selvagem (2024)" tvg-chno="44" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/dirty_weekend_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Encontro Selvagem (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_qduvlnqr/flavorIds/1_2q2tl4di,1_5ebaimuu,1_ikzv3ad0/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5818 tvg-name="Enquanto Somos Jovens (2024)" tvg-chno="45" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/while_were_young_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Enquanto Somos Jovens (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_dzbzf9ix/flavorIds/1_dbisoj3e,1_ofy8lqyf,1_guovyyos/format/applehttp/protocol/https/a.m3u8
+#EXTINF:4805 tvg-name="Fall Girls (2024)" tvg-chno="46" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/fall_girls_thumbnail_16x9_widescreen_br.jpg" content-type="video",Fall Girls (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_z0f8ieum/flavorIds/1_iv59p56n,1_ab29rdkw,1_30ol7ptz,1_q4v4axnw/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5333 tvg-name="Festival Sangrento (2024)" tvg-chno="47" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blood_fest_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Festival Sangrento (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_h8rzy006/flavorIds/1_oftx1yp9,1_xuzlv68p,1_58bbrczs/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5108 tvg-name="Forasteiros Malditos (2019)" tvg-chno="48" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/two_heads_creek_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Forasteiros Malditos (2019)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_g179zjt8/flavorIds/1_la7mrkh5,1_wheis9x4,1_jnr63imj/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5797 tvg-name="Grandes Momentos (2012)" tvg-chno="49" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/save_the_date_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Grandes Momentos (2012)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_c2ehiewg/flavorIds/1_722h0kp1,1_fsiyc5yr,1_u43an5i0/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5627 tvg-name="Inferno Sangrento (2020)" tvg-chno="50" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/bloody_hell_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Inferno Sangrento (2020)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_mf31cpup/flavorIds/1_75jhz86l,1_l37bytbc,1_kcy9td8l/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5325 tvg-name="Magal e Os Formigas (2024)" tvg-chno="51" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/magal_and_the_ants_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Magal e Os Formigas (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_rfsy2w50/flavorIds/1_x80p68kt,1_4es9midb,1_n1z7gzje,1_lmmqoovq/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5540 tvg-name="Muita Calma Nessa Hora (2024)" tvg-chno="52" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/muita_calma_nessa_hora_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Muita Calma Nessa Hora (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_slbkw13j/flavorIds/1_rsmxknh1,1_j7rnv7dl,1_rzq8nnym,1_4ybu8tt5/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5597 tvg-name="Mundo adulto (2024)" tvg-chno="53" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/adult_world_thumbnail_16x9_widescreen_br.jpg" content-type="video",Mundo adulto (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_0okosdbh/flavorIds/1_iee8tdt0,1_762niv04,1_3m7vyvhi,1_1ozqz5qm/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5546 tvg-name="Natal na Costa (2017)" tvg-chno="54" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/christmas_on_the_coast_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Natal na Costa (2017)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_u6wdjflz/flavorIds/1_tcv80t3l,1_9ueb0vkq,1_mzi7pixm/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5248 tvg-name="Ninguém Ama Ninguém Por Mais de Dois Anos (2024)" tvg-chno="55" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/ninguem_ama_ninguem_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Ninguém Ama Ninguém Por Mais de Dois Anos (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_yxnb22gx/flavorIds/1_hzv7iiit,1_6ikw3mq2,1_pf1ka3ju,1_ulxf51zc/format/applehttp/protocol/https/a.m3u8
+#EXTINF:4777 tvg-name="#Número da Sorte (2024)" tvg-chno="56" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/lucky_number_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",#Número da Sorte (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_w6a0gr3f/flavorIds/1_pfd64brn,1_8wrc0aqw,1_bi0ksblu/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5552 tvg-name="O Diário de Tati (2024)" tvg-chno="57" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/diario_de_tati_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Diário de Tati (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_gspalfbm/flavorIds/1_usb93u9a,1_fcpox95k,1_31hqp15d,1_x9xkyqdv/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5799 tvg-name="O Estranho Thomas (2014)" tvg-chno="58" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/odd_thomas_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Estranho Thomas (2014)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_w4inipt1/flavorIds/1_b1yreqkx,1_t5h8olur,1_yc6lvv9g/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5511 tvg-name="O livro (2024)" tvg-chno="59" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/reach_me_thumbnail_16x9_widescreen_br.jpg" content-type="video",O livro (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_v12vbl9g/flavorIds/1_jmjnzvkx,1_dsrg1vf6,1_mtu7qzwp,1_i1ycpiua/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5885 tvg-name="Ó Paí Ó (2024)" tvg-chno="60" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/pai_o_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Ó Paí Ó (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_qlm06bo4/flavorIds/1_vozachlp,1_xyac31zg,1_g3x7gngh,1_jtgek43l/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5568 tvg-name="O Que Fazer? (2024)" tvg-chno="61" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/angriest_man_in_brooklyn_thumbnail_16x9_widescreen_br.jpg" content-type="video",O Que Fazer? (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_dv7ejoqx/flavorIds/1_nzs67f19,1_elryr5pi,1_2kuu82gc,1_6zsqjke2/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6036 tvg-name="Saint Frances (2025)" tvg-chno="62" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/saint_frances_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Saint Frances (2025)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_tcn0a4bb/flavorIds/1_bfbt602g,1_ivp0zmdk,1_1xqfhlo6/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6113 tvg-name="Salvando o General Yang (2013)" tvg-chno="63" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/saving_general_yang_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Salvando o General Yang (2013)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_c65868sz/flavorIds/1_1p6amk9p,1_2lv2onyj,1_2zsso8c3/format/applehttp/protocol/https/a.m3u8
+#EXTINF:4493 tvg-name="Super Tufão (2020)" tvg-chno="64" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/super_typhoon_thumbnail_16x9_widescreen_br.jpg" content-type="video",Super Tufão (2020)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_n22n0oqj/flavorIds/1_qzku2bll,1_bqp9lvs1,1_1cmr8mg6/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5607 tvg-name="The Fly (1958)" tvg-chno="65" group-title="02 • HD • Filmes" tvg-quality="816p" tvg-logo="https://archive.org/services/img/the.-fly.-1958" content-type="video",The Fly (1958)
+https://archive.org/download/the.-fly.-1958/The%20Fly%20%281958%29/The.Fly.1958.ia.mp4
+#EXTINF:5000 tvg-name="The Gorgon (1964)" tvg-chno="66" group-title="02 • HD • Filmes" tvg-quality="770p" tvg-logo="https://archive.org/services/img/the.-gorgon.-1964" content-type="video",The Gorgon (1964)
+https://archive.org/download/the.-gorgon.-1964/The%20Gorgon%20%281964%29/mp4/The.Gorgon.1964.mp4
+#EXTINF:7589 tvg-name="Vale dos Deuses (2020)" tvg-chno="67" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/valley_of_the_gods_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Vale dos Deuses (2020)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_dn1mytc9/flavorIds/1_xi2i4hbm,1_bmduwxfk,1_y7tkf1x7/format/applehttp/protocol/https/a.m3u8
+#EXTINF:-1 tvg-name="Booh!" tvg-chno="68" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Booh!
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ae48d90078af4f5e960904810501e546/playlist.m3u8
-#EXTINF:-1 tvg-name="CANAL BSTV" tvg-chno="87" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",CANAL BSTV
-https://br5093.streamingdevideo.com.br/bstv/bstv/playlist.m3u8
-#EXTINF:-1 tvg-name="Cine Família" tvg-chno="88" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Cine Família
+#EXTINF:-1 tvg-name="Cine Família" tvg-chno="69" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Cine Família
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ebdd098e1daf4002a64bb6e5014cd704/playlist.m3u8
-#EXTINF:-1 tvg-name="CinEspanto" tvg-chno="89" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",CinEspanto
+#EXTINF:-1 tvg-name="CinEspanto" tvg-chno="70" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",CinEspanto
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/cda1dd579f4c4beea6fc1c6a0064d807/playlist.m3u8
-#EXTINF:-1 tvg-name="COMEDY CLUB" tvg-chno="90" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",COMEDY CLUB
-https://video11.logicahost.com.br/comedyclub/comedyclub/playlist.m3u8
-#EXTINF:-1 tvg-name="Crime e Investigação" tvg-chno="91" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Crime e Investigação
-https://d3rciv7av2te5a.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/master.m3u8?ads.xumo_channelId=88889430
-#EXTINF:-1 tvg-name="Grjngo • Faroeste" tvg-chno="92" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Grjngo • Faroeste
+#EXTINF:-1 tvg-name="Grjngo • Faroeste" tvg-chno="71" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Grjngo • Faroeste
 https://cc-4dvoxbmwicuqr.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-name="MIAMI VICE E CONVIDADOS" tvg-chno="93" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",MIAMI VICE E CONVIDADOS
-https://video05.logicahost.com.br/miamivice/miamivice/playlist.m3u8
-#EXTINF:-1 tvg-name="MyTime Movie Network" tvg-chno="94" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",MyTime Movie Network
+#EXTINF:-1 tvg-name="MyTime Movie Network" tvg-chno="72" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",MyTime Movie Network
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="NetMovies" tvg-chno="95" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",NetMovies
+#EXTINF:-1 tvg-name="NetMovies" tvg-chno="73" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",NetMovies
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalcon/RestreamLive/v1/6a731cc3056f7bc47781e9fc/main.m3u8
-#EXTINF:-1 tvg-name="NOVA QTV" tvg-chno="96" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",NOVA QTV
-https://stmv7.samcast.com.br/armando4403/armando4403/playlist.m3u8
-#EXTINF:-1 tvg-name="NOW 80'S" tvg-chno="97" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",NOW 80'S
-https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 tvg-name="OS DETETIVES" tvg-chno="98" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",OS DETETIVES
-https://video11.logicahost.com.br/detetives/detetives/playlist.m3u8
-#EXTINF:-1 tvg-name="Rede Mundo TV – SP" tvg-chno="99" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Rede Mundo TV – SP
-https://video03.logicahost.com.br/redemundotvsat/redemundotvsat/playlist.m3u8
-#EXTINF:-1 tvg-name="Runtime Ação" tvg-chno="100" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime Ação
+#EXTINF:-1 tvg-name="Runtime Ação" tvg-chno="74" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime Ação
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13876&avod=1&coppa=0&td=6&custom_targeting=html5&custom_4=lg_channels_br&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_os=html5&gender=not_specified&yob=0&livestream=1&custom_param_1=tv&custom_param_4=lg_channels&custom_param_5=html5
-#EXTINF:-1 tvg-name="Runtime Comédia" tvg-chno="101" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime Comédia
+#EXTINF:-1 tvg-name="Runtime Comédia" tvg-chno="75" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime Comédia
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/151f0cac9fb245cfa39b660fecf14382/playlist.m3u8
-#EXTINF:-1 tvg-name="Runtime Crime" tvg-chno="102" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime Crime
+#EXTINF:-1 tvg-name="Runtime Crime" tvg-chno="76" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime Crime
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/5b99b8c4aa6d4fbc8937eb7d01463c5b/playlist.m3u8
-#EXTINF:-1 tvg-name="Runtime Família" tvg-chno="103" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime Família
+#EXTINF:-1 tvg-name="Runtime Família" tvg-chno="77" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime Família
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3ada6fb1fe464ae5aa5b8b60ae285c73/playlist.m3u8
-#EXTINF:-1 tvg-name="Runtime Romance" tvg-chno="104" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime Romance
+#EXTINF:-1 tvg-name="Runtime Romance" tvg-chno="78" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime Romance
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/daf56ed11a104537888487ebcc17c256/playlist.m3u8
-#EXTINF:-1 tvg-name="Runtime TV e Filmes" tvg-chno="105" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime TV e Filmes
+#EXTINF:-1 tvg-name="Runtime TV e Filmes" tvg-chno="79" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Runtime TV e Filmes
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/29fb432077d0470ebec2c65100b3fe16/playlist.m3u8
-#EXTINF:-1 tvg-name="Sony One Cinema" tvg-chno="106" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Sony One Cinema
+#EXTINF:-1 tvg-name="Sony One Cinema" tvg-chno="80" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Sony One Cinema
 https://030a58d4abe245219e65752f7f51ad25.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-br_SonyOneCinema/playlist.m3u8
-#EXTINF:-1 tvg-name="SoPlay Movies" tvg-chno="107" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",SoPlay Movies
-https://origin-fast.b-cdn.net/SOPLAY_MOVIES/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
-#EXTINF:-1 tvg-name="SoPlay Policial" tvg-chno="108" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",SoPlay Policial
-https://origin-fast.b-cdn.net/SOPLAY_POLICIAL/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
-#EXTINF:-1 tvg-name="SoPlay Western" tvg-chno="109" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",SoPlay Western
-https://origin-fast.b-cdn.net/SOPLAY_WESTERN/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
-#EXTINF:-1 tvg-name="TV3 Curitiba" tvg-chno="110" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",TV3 Curitiba
-https://cdn.mbcbrasil.tv.br/tv3_web/index.m3u8?cookieCheck=1
-#EXTINF:-1 tvg-name="TV Carioca Internacional" tvg-chno="111" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",TV Carioca Internacional
-https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/main_stream.m3u8
-#EXTINF:-1 tvg-name="TV CNB AMERICAN" tvg-chno="112" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",TV CNB AMERICAN
-https://5cf4a2c2512a2.streamlock.net/tvcnbamerican/tvcnbamerican/playlist.m3u8
-#EXTINF:-1 tvg-name="TV CNB ORLANDO" tvg-chno="113" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",TV CNB ORLANDO
-https://5cf4a2c2512a2.streamlock.net/tvcnb/tvcnb/playlist.m3u8
-#EXTINF:-1 tvg-name="TVC Pará" tvg-chno="114" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",TVC Pará
-https://srt01.logicahost.com.br/tvcbelem/index.m3u8
-#EXTINF:-1 tvg-name="TV Estrela do Mar" tvg-chno="115" group-title="02 • HD • Filmes ao vivo" tvg-quality="800p",TV Estrela do Mar
-https://video01.brascast.com/c2436014/c2436014/playlist.m3u8
-#EXTINF:-1 tvg-name="TV One" tvg-chno="116" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",TV One
-https://video02.logicahost.com.br/tvone/tvone/main_stream.m3u8
-#EXTINF:-1 tvg-name="TV Sonata" tvg-chno="117" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",TV Sonata
-https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
-#EXTINF:-1 tvg-name="Vambora Channel" tvg-chno="118" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Vambora Channel
-https://video07.logicahost.com.br/vamborachannel/vamborachannel/chunklist_w1663846919.m3u8
-#EXTINF:-1 tvg-name="VIA MORENA" tvg-chno="119" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",VIA MORENA
-https://video01.logicahost.com.br/viamorena01/viamorena01/playlist.m3u8
-#EXTINF:-1 tvg-name="Vivax" tvg-chno="120" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Vivax
-https://cdn-tiva-video11-logicahost-com-br.soultv.com.br/redevivaxtv/redevivaxtv/playlist.m3u8
-#EXTINF:-1 tvg-name="Xumo Filmes Grátis" tvg-chno="121" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Xumo Filmes Grátis
+#EXTINF:-1 tvg-name="Xumo Filmes Grátis" tvg-chno="81" group-title="02 • HD • Filmes ao vivo" tvg-quality="720p",Xumo Filmes Grátis
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992307&ads.xumo_streamId=99992307&ads.channelId=99992307&ads.inventory_router_id=377&ads.csid=lgchannels_br_xumofreemoviesbrazil_ssai&ads.channelName=XumoFreeMoviesBrazil&ads.xumo_contentName=XumoFreeMoviesBrazil&ads.xumo_contentId=5&ads.xumo_providerName=XumoFreeMoviesBrazil&ads.xumo_providerId=5&ads.content_category=IAB1-7&ads.content_genre=Entertainment,Drama,GD&ads.content_language=en&ads.content_rating=tv-ma&ads.coppa=0&ads._fw_content_genre=Entertainment,Drama,GD&aws.brightLineAdSignalingEnabled=true
-#EXTINF:1296 tvg-name="América Artesanal S01E01 - Carteiras de Couro Guitarras e Sapatos" tvg-chno="122" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E01 - Carteiras de Couro Guitarras e Sapatos
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_07u2qepe/flavorIds/1_b6cehd5s,1_dqh9g7wu,1_1gum5yeu/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E02 - Óculos Bicicletas e Livros" tvg-chno="123" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E02 - Óculos Bicicletas e Livros
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_oywzoqaa/flavorIds/1_c6paufff,1_8brzcokq,1_za14kc8j/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E03 - Relógios Cadeiras e Ferraria" tvg-chno="124" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E03 - Relógios Cadeiras e Ferraria
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_gf49ywye/flavorIds/1_6a28ubsq,1_1xvpbuah,1_lba5iqmy/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E04 - Cutelaria Marcenaria e Bolsas de Couro" tvg-chno="125" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E04 - Cutelaria Marcenaria e Bolsas de Couro
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_geue4omk/flavorIds/1_giiep79l,1_2bpsjucy,1_7bfeugr1/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E05 - Canetas de Madeira Botas de Couro e Portas" tvg-chno="126" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E05 - Canetas de Madeira Botas de Couro e Portas
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_dyxfn2bl/flavorIds/1_0s2dnun8,1_y059i6w0,1_v3osaa05/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E06 - Fabricante de Colchas Rifles e Entalhador de Pedras" tvg-chno="127" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E06 - Fabricante de Colchas Rifles e Entalhador de Pedras
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_nybhpau9/flavorIds/1_33qvbo72,1_llu01qr0,1_wt7feuph/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E07 - Cerâmica Sgraffito Mesas de Madeira e Luminárias Steampunk" tvg-chno="128" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E07 - Cerâmica Sgraffito Mesas de Madeira e Luminárias Steampunk
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_af2f6xk1/flavorIds/1_gf3zktq2,1_874u155u,1_4evb733s/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E08 - Tapetes de Vime Óculos de Sol e Mesas de Bilhar" tvg-chno="129" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E08 - Tapetes de Vime Óculos de Sol e Mesas de Bilhar
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_7nnkyckj/flavorIds/1_zqo1crcu,1_txfyetbs,1_i6ihwuc4/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E09 - Vitrais Bolas de Beisebol Bolas de Futebol e Caixas de Joias" tvg-chno="130" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E09 - Vitrais Bolas de Beisebol Bolas de Futebol e Caixas de Joias
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_iitllu2d/flavorIds/1_l6dbw7wc,1_hb3srx0f,1_lngzhask/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E10 - Chapelaria Arcos Longos e Pranchas de Surfe" tvg-chno="131" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E10 - Chapelaria Arcos Longos e Pranchas de Surfe
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_sxe3r95l/flavorIds/1_d8eybw5r,1_6odcnly3,1_1cn0yx01/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E11 - Jeans Denim Marchetaria de Madeira e Estruturas de Cama de Metal" tvg-chno="132" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E11 - Jeans Denim Marchetaria de Madeira e Estruturas de Cama de Metal
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_dt43jotd/flavorIds/1_v8eory52,1_u7l4dyru,1_xdjnh5dc/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E12 - Talheres de Prata Aviários e Varas de Pesca Com Mosca" tvg-chno="133" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E12 - Talheres de Prata Aviários e Varas de Pesca Com Mosca
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ik6w3ttz/flavorIds/1_gzs9l6is,1_qc0nte00,1_t52rdd75/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="América Artesanal S01E13 - Móveis para Exterior Flautas e Papel Artesanal" tvg-chno="134" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E13 - Móveis para Exterior Flautas e Papel Artesanal
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_yhwcmnjv/flavorIds/1_egpqkt53,1_8jpv8mcy,1_sbwfc6tp/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2561 tvg-name="América Artesanal S01E14 - Favoritos do Papai" tvg-chno="135" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E14 - Favoritos do Papai
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_9944cm1m/flavorIds/1_jkmguhwq,1_cpyw063m,1_wn2nh9by/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2752 tvg-name="Amor Secreto S01E132" tvg-chno="136" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E132
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_km7cqiot/flavorIds/1_0ze6ijyy,1_1rz0uv4p,1_iqc3eojl/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2657 tvg-name="Amor Secreto S01E133" tvg-chno="137" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E133
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_dvm37wz6/flavorIds/1_8zlkhoj4,1_ra5f4z4o,1_g4xvbffi/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2445 tvg-name="Amor Secreto S01E134" tvg-chno="138" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E134
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_0vqazqh7/flavorIds/1_2e45fljl,1_1iixsi7k,1_1iozyb0f/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2616 tvg-name="Amor Secreto S01E135" tvg-chno="139" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E135
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_r0ydolwr/flavorIds/1_ikz8m0zi,1_ge34hylj,1_58o81f3v/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2649 tvg-name="Amor Secreto S01E136" tvg-chno="140" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E136
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_q2qoscjq/flavorIds/1_t9izi9t0,1_6xo2vu4h,1_ji9meeqe/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2634 tvg-name="Amor Secreto S01E137" tvg-chno="141" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E137
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_obhmqmzm/flavorIds/1_qbvm36om,1_pp31gzys,1_5vdvs1uh/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2693 tvg-name="Amor Secreto S01E138" tvg-chno="142" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E138
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_6v8oii9e/flavorIds/1_p8asufdh,1_0e51wgpk,1_17z8n75w/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2692 tvg-name="Amor Secreto S01E139" tvg-chno="143" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E139
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_nv88wxhl/flavorIds/1_gl4t1y5q,1_bzun7jmd,1_5g0l6z40/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2676 tvg-name="Amor Secreto S01E140" tvg-chno="144" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E140
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_txx6fsug/flavorIds/1_127c7kzh,1_vyp95g1o,1_ozmzxa6x/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2690 tvg-name="Amor Secreto S01E141" tvg-chno="145" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E141
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_nfov87tg/flavorIds/1_07rwmoao,1_gayrbhcl,1_1o442shz/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2623 tvg-name="Amor Secreto S01E142" tvg-chno="146" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E142
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_cubx3grv/flavorIds/1_og63pmcw,1_6a6gqukq,1_molcuvb1/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2710 tvg-name="Amor Secreto S01E143" tvg-chno="147" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E143
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_1elc4wn1/flavorIds/1_jgn6s2q7,1_xngjtc4a,1_nwyim3lo/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2672 tvg-name="Amor Secreto S01E144" tvg-chno="148" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E144
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_4le534v6/flavorIds/1_ean40oa4,1_u0wu03db,1_el6jli55/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2633 tvg-name="Amor Secreto S01E145" tvg-chno="149" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E145
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_v46xnz72/flavorIds/1_slnfc6ot,1_ui02k1lb,1_lfr0f14q/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2627 tvg-name="Amor Secreto S01E146" tvg-chno="150" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E146
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_vzk8dpgj/flavorIds/1_cevyhzmt,1_4xrb52cy,1_6761ezix/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2599 tvg-name="Amor Secreto S01E147" tvg-chno="151" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E147
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_2tnaoeh7/flavorIds/1_1usun887,1_6u4z4c9j,1_qv5fgdv6/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2888 tvg-name="Amor Secreto S01E148" tvg-chno="152" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E148
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_oced3idi/flavorIds/1_nhqd821v,1_nla6d99h,1_rz9bm52f/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2634 tvg-name="Amor Secreto S01E149" tvg-chno="153" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E149
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_vc4chmk9/flavorIds/1_jre4klka,1_lsr4rx76,1_kgu6rppx/format/applehttp/protocol/https/a.m3u8
-#EXTINF:3475 tvg-name="Amor Secreto S01E150" tvg-chno="154" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E150
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_5ezflxdv/flavorIds/1_hdj1lude,1_1a6ia0x6,1_ms2n6asf/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="As Grandes Histórias de Jim Bridger S01E01 - Eles Me Mataram" tvg-chno="155" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E01 - Eles Me Mataram
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_8epgq3ty/flavorIds/1_ujf540se,1_0vf99ww4,1_h22nh9wv/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="As Grandes Histórias de Jim Bridger S01E02 - Irmãos de Armas" tvg-chno="156" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E02 - Irmãos de Armas
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_txik3bn6/flavorIds/1_lxaolxok,1_3isojlvk,1_8gg9ruxt/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="As Grandes Histórias de Jim Bridger S01E03 - O Espírita da Verdade" tvg-chno="157" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E03 - O Espírita da Verdade
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_37dku88t/flavorIds/1_exmm8igf,1_6qssown0,1_fz61qf89/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="As Grandes Histórias de Jim Bridger S01E04 - A Disputa Dos Fósseis" tvg-chno="158" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E04 - A Disputa Dos Fósseis
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ujav07f6/flavorIds/1_8p4ljftd,1_hyhuewtd,1_zg9zq0h5/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="As Grandes Histórias de Jim Bridger S01E05 - Ouro de Tolo" tvg-chno="159" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E05 - Ouro de Tolo
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_191qafax/flavorIds/1_34zybwfj,1_1s5niunp,1_0lgx8qia/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1295 tvg-name="As Grandes Histórias de Jim Bridger S01E06 - Um Príncipe na Pradaria" tvg-chno="160" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E06 - Um Príncipe na Pradaria
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_qyv04y0z/flavorIds/1_282zhyjx,1_96kv3aes,1_1wxpifze/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1295 tvg-name="As Grandes Histórias de Jim Bridger S01E07 - A Escolha de Molly" tvg-chno="161" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E07 - A Escolha de Molly
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_828vpqj0/flavorIds/1_ruj2ino2,1_11yiwpwo,1_z8swt5p0/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1295 tvg-name="As Grandes Histórias de Jim Bridger S01E08 - A Cura da Raiz-de-Cascavel" tvg-chno="162" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E08 - A Cura da Raiz-de-Cascavel
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_fqhr6uae/flavorIds/1_ff7wnl44,1_xy8c1230,1_nm0k8c8n/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1295 tvg-name="As Grandes Histórias de Jim Bridger S01E09 - O Lutador" tvg-chno="163" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E09 - O Lutador
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_i6l0iwvj/flavorIds/1_00gplrt7,1_bigg3phv,1_7p7ehc9k/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1296 tvg-name="As Grandes Histórias de Jim Bridger S01E10 - Um Fragmento de Vidro" tvg-chno="164" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E10 - Um Fragmento de Vidro
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_whq2hfv8/flavorIds/1_43c79f95,1_l5ec6t41,1_0i852jf8/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2735 tvg-name="Blue Ridge: A Série S01E01 - Piloto" tvg-chno="165" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E01 - Piloto
+#EXTINF:2735 tvg-name="Blue Ridge: A Série S01E01 - Piloto" tvg-chno="82" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E01 - Piloto
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_3kxg7sep/flavorIds/1_3b0ltraw,1_kiz7g7so,1_8jijxha9/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2701 tvg-name="Blue Ridge: A Série S01E02 - A Lenda de Oak Miller" tvg-chno="166" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E02 - A Lenda de Oak Miller
+#EXTINF:2701 tvg-name="Blue Ridge: A Série S01E02 - A Lenda de Oak Miller" tvg-chno="83" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E02 - A Lenda de Oak Miller
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_hgwnwz9w/flavorIds/1_mek0e22w,1_vbet0ekg,1_i03ul8ki/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2728 tvg-name="Blue Ridge: A Série S01E03 - O Vilão e o Herói" tvg-chno="167" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E03 - O Vilão e o Herói
+#EXTINF:2728 tvg-name="Blue Ridge: A Série S01E03 - O Vilão e o Herói" tvg-chno="84" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E03 - O Vilão e o Herói
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_xqadlije/flavorIds/1_j57nt6xp,1_9tmlwwng,1_ofzcsolq/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2728 tvg-name="Blue Ridge: A Série S01E04 - Valsa Apalaquiana" tvg-chno="168" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E04 - Valsa Apalaquiana
+#EXTINF:2728 tvg-name="Blue Ridge: A Série S01E04 - Valsa Apalaquiana" tvg-chno="85" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E04 - Valsa Apalaquiana
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_2cmxbrtj/flavorIds/1_6i25nkcq,1_i5j9on4l,1_e3uuqi3x/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2701 tvg-name="Blue Ridge: A Série S01E05 - Apropriação de Terras" tvg-chno="169" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E05 - Apropriação de Terras
+#EXTINF:2701 tvg-name="Blue Ridge: A Série S01E05 - Apropriação de Terras" tvg-chno="86" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E05 - Apropriação de Terras
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_70n8c2d8/flavorIds/1_16y5t4zo,1_81cl0e2f,1_3mrwm09g/format/applehttp/protocol/https/a.m3u8
-#EXTINF:2729 tvg-name="Blue Ridge: A Série S01E06 - Aprisionado" tvg-chno="170" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E06 - Aprisionado
+#EXTINF:2729 tvg-name="Blue Ridge: A Série S01E06 - Aprisionado" tvg-chno="87" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E06 - Aprisionado
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_1k4mg0bo/flavorIds/1_n1tw1rbn,1_4h9s2itq,1_9ftrkziu/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1319 tvg-name="Double Dragon S01E01 - A Queda da Sombra" tvg-chno="171" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E01 - A Queda da Sombra
+#EXTINF:1431 tvg-name="Buscando Buskers - Carolina Zingler" tvg-chno="88" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/buscando_buskers_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Buscando Buskers - Carolina Zingler
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_xyt380k6/flavorIds/1_9ccpccrm,1_z09jx1yk,1_xubcr28e/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1377 tvg-name="Buscando Buskers - Diego Goldas" tvg-chno="89" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/buscando_buskers_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Buscando Buskers - Diego Goldas
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_86s7ra42/flavorIds/1_d9jf2gaz,1_r0zp2n1b,1_dq5pc5z6/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1419 tvg-name="Buscando Buskers - Emerson Pinzindin" tvg-chno="90" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/buscando_buskers_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Buscando Buskers - Emerson Pinzindin
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_s3955tv6/flavorIds/1_3h2lxi3d,1_r1gqmocd,1_4um2kxi1/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1410 tvg-name="Buscando Buskers - Lucia Zorzi" tvg-chno="91" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/buscando_buskers_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Buscando Buskers - Lucia Zorzi
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_nerfimmy/flavorIds/1_br445qf9,1_i4kuw7e9,1_2mmenspw/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1556 tvg-name="Buscando Buskers - Picanha de Chernobill" tvg-chno="92" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/buscando_buskers_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Buscando Buskers - Picanha de Chernobill
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ouyj0sxw/flavorIds/1_8thow5o1,1_1q0gla2e,1_zfdubthy/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1373 tvg-name="Buscando Buskers - Thiago Branduliz" tvg-chno="93" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/buscando_buskers_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Buscando Buskers - Thiago Branduliz
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_3i2dnslr/flavorIds/1_eu110xnv,1_8ir6kkxw,1_jkhyrve0/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E01 - Georgia" tvg-chno="94" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E01 - Georgia
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_6scjiftr/flavorIds/1_agctccb8,1_dnnlfaqx,1_qlhux5h7/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E02 - Florida" tvg-chno="95" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E02 - Florida
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_b2cver48/flavorIds/1_qud0f7ww,1_tcgy1jvt,1_4fsplk6f/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E03 - Arizona" tvg-chno="96" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E03 - Arizona
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_hu3f4o3b/flavorIds/1_e5ow90xf,1_12ot6l88,1_12z6ldag/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E04 - Illinois" tvg-chno="97" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E04 - Illinois
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_vopy53ft/flavorIds/1_fbxgswvb,1_kjx2dq5e,1_dbr0tv41/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E05 - Wisconsin" tvg-chno="98" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E05 - Wisconsin
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_y2pb5p5c/flavorIds/1_ppvetwqn,1_ittxhiip,1_aiugbz3y/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E06 - Maine" tvg-chno="99" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E06 - Maine
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_b6qoxu6a/flavorIds/1_eamo1wrq,1_2o0g9xnh,1_n2f8ekmz/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E07 - Massachusetts" tvg-chno="100" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E07 - Massachusetts
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_xyttwg7z/flavorIds/1_s4pkcmyl,1_ca0jlztl,1_ni7qt64u/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E08 - Texas" tvg-chno="101" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E08 - Texas
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_njqvfluf/flavorIds/1_jejmqql5,1_nxz6u51m,1_4ww53ift/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E09 - Louisiana" tvg-chno="102" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E09 - Louisiana
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_urhgje9d/flavorIds/1_z7jmxvyy,1_umh23dnm,1_7c29zsrx/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E10 - Nebraska" tvg-chno="103" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E10 - Nebraska
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ips4f45q/flavorIds/1_ngj1mwmz,1_o1t3v821,1_bw338cft/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E11 - Colorado" tvg-chno="104" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E11 - Colorado
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_shmcnkr2/flavorIds/1_xdbdifx5,1_37n4c9vr,1_72qpu5dl/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E12 - California" tvg-chno="105" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E12 - California
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_d4r54kea/flavorIds/1_nlo9ntbx,1_1b0jbzk1,1_mibdlvfp/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1319 tvg-name="Double Dragon S01E01 - A Queda da Sombra" tvg-chno="106" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E01 - A Queda da Sombra
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_jvydfez5/flavorIds/1_1tsqo6vw,1_25eijq2d,1_lzg0svb1/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1316 tvg-name="Double Dragon S01E02 - A Lenda Continua" tvg-chno="172" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E02 - A Lenda Continua
+#EXTINF:1316 tvg-name="Double Dragon S01E02 - A Lenda Continua" tvg-chno="107" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E02 - A Lenda Continua
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_0d2z37p4/flavorIds/1_m9gki7ox,1_p7y6nz6q,1_a23ncyz7/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1315 tvg-name="Double Dragon S01E03 - A Mestra do Chi" tvg-chno="173" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E03 - A Mestra do Chi
+#EXTINF:1315 tvg-name="Double Dragon S01E03 - A Mestra do Chi" tvg-chno="108" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E03 - A Mestra do Chi
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_njalhr20/flavorIds/1_8ex0m08d,1_yh3dw4p5,1_6z6a2vz1/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1314 tvg-name="Double Dragon S01E04 - O Preço do Esquecimento" tvg-chno="174" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E04 - O Preço do Esquecimento
+#EXTINF:1314 tvg-name="Double Dragon S01E04 - O Preço do Esquecimento" tvg-chno="109" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E04 - O Preço do Esquecimento
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_hszkuwrl/flavorIds/1_3x4gov3i,1_x72b19rm,1_pj2b280x/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1316 tvg-name="Double Dragon S01E05 - Rio de Lágrimas" tvg-chno="175" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E05 - Rio de Lágrimas
+#EXTINF:1316 tvg-name="Double Dragon S01E05 - Rio de Lágrimas" tvg-chno="110" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E05 - Rio de Lágrimas
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_vg8nxqfb/flavorIds/1_lncs2gfw,1_21rhm3bv,1_gvt97neo/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1314 tvg-name="Double Dragon S01E06 - No Limite" tvg-chno="176" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E06 - No Limite
+#EXTINF:1314 tvg-name="Double Dragon S01E06 - No Limite" tvg-chno="111" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E06 - No Limite
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_xpz12frd/flavorIds/1_0s5ayop4,1_51aa7rt8,1_k26ef5vl/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1317 tvg-name="Double Dragon S01E07 - Renascimento" tvg-chno="177" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E07 - Renascimento
+#EXTINF:1317 tvg-name="Double Dragon S01E07 - Renascimento" tvg-chno="112" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E07 - Renascimento
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ws17o19m/flavorIds/1_w8r6rh97,1_0o9576mj,1_kl03un00/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1316 tvg-name="Double Dragon S01E08 - O Dia do Juízo" tvg-chno="178" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E08 - O Dia do Juízo
+#EXTINF:1316 tvg-name="Double Dragon S01E08 - O Dia do Juízo" tvg-chno="113" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E08 - O Dia do Juízo
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_hmfikjnn/flavorIds/1_szcwezyo,1_bwa77ix2,1_l1jq2twx/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1318 tvg-name="Double Dragon S01E09 - Caçada aos Dragões" tvg-chno="179" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E09 - Caçada aos Dragões
+#EXTINF:1318 tvg-name="Double Dragon S01E09 - Caçada aos Dragões" tvg-chno="114" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E09 - Caçada aos Dragões
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_4mak9c6c/flavorIds/1_pye2hewn,1_93j9zdiv,1_peckrudr/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1318 tvg-name="Double Dragon S01E10 - Chamado às Armas" tvg-chno="180" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E10 - Chamado às Armas
+#EXTINF:1318 tvg-name="Double Dragon S01E10 - Chamado às Armas" tvg-chno="115" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E10 - Chamado às Armas
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_76ilt31m/flavorIds/1_aq2x4nf5,1_8w7lazo2,1_pwsiirw1/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1319 tvg-name="Double Dragon S01E11 - No Coração do Conflito" tvg-chno="181" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E11 - No Coração do Conflito
+#EXTINF:1319 tvg-name="Double Dragon S01E11 - No Coração do Conflito" tvg-chno="116" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E11 - No Coração do Conflito
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_z031887s/flavorIds/1_3rx3j40r,1_k6wa9jbp,1_27co3fe7/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1316 tvg-name="Double Dragon S01E12 - O Abismo" tvg-chno="182" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E12 - O Abismo
+#EXTINF:1316 tvg-name="Double Dragon S01E12 - O Abismo" tvg-chno="117" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E12 - O Abismo
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_j3elxq4o/flavorIds/1_pw23i898,1_ndx3a3im,1_ic399jty/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1318 tvg-name="Double Dragon S01E13 - O Olho do Dragão" tvg-chno="183" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E13 - O Olho do Dragão
+#EXTINF:1318 tvg-name="Double Dragon S01E13 - O Olho do Dragão" tvg-chno="118" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E13 - O Olho do Dragão
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_32svmqin/flavorIds/1_6rzq4hdx,1_c9d4vx3s,1_aktu35eg/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1314 tvg-name="Double Dragon S02E01 - A Sombra de Khan" tvg-chno="184" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E01 - A Sombra de Khan
+#EXTINF:1314 tvg-name="Double Dragon S02E01 - A Sombra de Khan" tvg-chno="119" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E01 - A Sombra de Khan
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_izpkvbfv/flavorIds/1_7dkbzv9j,1_si89qbo7,1_o4gg0wdj/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1314 tvg-name="Double Dragon S02E02 - Sombra da Garra" tvg-chno="185" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E02 - Sombra da Garra
+#EXTINF:1314 tvg-name="Double Dragon S02E02 - Sombra da Garra" tvg-chno="120" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E02 - Sombra da Garra
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_f2ja8px3/flavorIds/1_b85aewq3,1_536xv6u9,1_nx9awwkr/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1305 tvg-name="Double Dragon S02E03 - Mordidas da Realidade Virtual" tvg-chno="186" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E03 - Mordidas da Realidade Virtual
+#EXTINF:1305 tvg-name="Double Dragon S02E03 - Mordidas da Realidade Virtual" tvg-chno="121" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E03 - Mordidas da Realidade Virtual
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_hmhfrypq/flavorIds/1_0mbiyz93,1_pog9rst5,1_wsvdubsj/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1303 tvg-name="Double Dragon S02E04 - Garra do Destino" tvg-chno="187" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E04 - Garra do Destino
+#EXTINF:1303 tvg-name="Double Dragon S02E04 - Garra do Destino" tvg-chno="122" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E04 - Garra do Destino
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_u20o6ejc/flavorIds/1_73ns0p5q,1_uzfze9gp,1_4h8rfv1i/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1307 tvg-name="Double Dragon S02E05 - Guerreiros da Rodovia Virtual" tvg-chno="188" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E05 - Guerreiros da Rodovia Virtual
+#EXTINF:1307 tvg-name="Double Dragon S02E05 - Guerreiros da Rodovia Virtual" tvg-chno="123" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E05 - Guerreiros da Rodovia Virtual
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_imm8ozm4/flavorIds/1_82qwrcov,1_kwzqu7a7,1_1cmxr2bp/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1307 tvg-name="Double Dragon S02E06 - Cidade Subterrânea" tvg-chno="189" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E06 - Cidade Subterrânea
+#EXTINF:1307 tvg-name="Double Dragon S02E06 - Cidade Subterrânea" tvg-chno="124" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E06 - Cidade Subterrânea
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_wv3ieatj/flavorIds/1_97wi98ov,1_qdmchdqz,1_tlivwm1v/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1306 tvg-name="Double Dragon S02E07 - O Espírito na Espada" tvg-chno="190" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E07 - O Espírito na Espada
+#EXTINF:1306 tvg-name="Double Dragon S02E07 - O Espírito na Espada" tvg-chno="125" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E07 - O Espírito na Espada
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_y7damajt/flavorIds/1_a72gs11b,1_9urfpjm0,1_3dkwbjxo/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1307 tvg-name="Double Dragon S02E08 - Engano Sombrio" tvg-chno="191" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E08 - Engano Sombrio
+#EXTINF:1307 tvg-name="Double Dragon S02E08 - Engano Sombrio" tvg-chno="126" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E08 - Engano Sombrio
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_dkq5q1uw/flavorIds/1_b9tcdp0y,1_fj2i69k5,1_rg694zpi/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1303 tvg-name="Double Dragon S02E09 - A Visão da Liberdade" tvg-chno="192" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E09 - A Visão da Liberdade
+#EXTINF:1303 tvg-name="Double Dragon S02E09 - A Visão da Liberdade" tvg-chno="127" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E09 - A Visão da Liberdade
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_wl654taj/flavorIds/1_faj9msz7,1_wzc4hq28,1_5d0cn1oy/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1303 tvg-name="Double Dragon S02E10 - Chegada dos Antigos" tvg-chno="193" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E10 - Chegada dos Antigos
+#EXTINF:1303 tvg-name="Double Dragon S02E10 - Chegada dos Antigos" tvg-chno="128" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E10 - Chegada dos Antigos
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_klzdjg5u/flavorIds/1_u09igwk8,1_gbckofju,1_uz4l0i71/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1307 tvg-name="Double Dragon S02E11 - O Retorno do Monstro das Sombras" tvg-chno="194" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E11 - O Retorno do Monstro das Sombras
+#EXTINF:1307 tvg-name="Double Dragon S02E11 - O Retorno do Monstro das Sombras" tvg-chno="129" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E11 - O Retorno do Monstro das Sombras
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_xvemlc8f/flavorIds/1_iclzpte4,1_eetsty5y,1_w9wj3278/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1312 tvg-name="Double Dragon S02E12 - Daj dos Dragões da Cidade Subterrânea" tvg-chno="195" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E12 - Daj dos Dragões da Cidade Subterrânea
+#EXTINF:1312 tvg-name="Double Dragon S02E12 - Daj dos Dragões da Cidade Subterrânea" tvg-chno="130" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E12 - Daj dos Dragões da Cidade Subterrânea
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_lff1f4lm/flavorIds/1_bhcp3ec6,1_gz61vg5j,1_daj8f8g2/format/applehttp/protocol/https/a.m3u8
-#EXTINF:1304 tvg-name="Double Dragon S02E13 - RPM" tvg-chno="196" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E13 - RPM
+#EXTINF:1304 tvg-name="Double Dragon S02E13 - RPM" tvg-chno="131" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s2_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S02E13 - RPM
 https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_eoupz49z/flavorIds/1_lcfbg8mh,1_30oo9du0,1_70jthyat/format/applehttp/protocol/https/a.m3u8
-#EXTINF:-1 tvg-name="Andrômeda" tvg-chno="197" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Andrômeda
+#EXTINF:-1 tvg-name="Andrômeda" tvg-chno="132" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Andrômeda
 https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884607
-#EXTINF:-1 tvg-name="CANAL S+" tvg-chno="198" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",CANAL S+
-https://srv3.zcast.com.br/canals7144/canals7144/playlist.m3u8
-#EXTINF:-1 tvg-name="Detetives Médicos" tvg-chno="199" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Detetives Médicos
+#EXTINF:-1 tvg-name="Detetives Médicos" tvg-chno="133" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Detetives Médicos
 https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884608
-#EXTINF:-1 tvg-name="FilmRise Séries Gratuitas" tvg-chno="200" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",FilmRise Séries Gratuitas
+#EXTINF:-1 tvg-name="FilmRise Séries Gratuitas" tvg-chno="134" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",FilmRise Séries Gratuitas
 https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884541
-#EXTINF:-1 tvg-name="Highway to Heaven" tvg-chno="201" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Highway to Heaven
+#EXTINF:-1 tvg-name="Highway to Heaven" tvg-chno="135" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Highway to Heaven
 https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884542
-#EXTINF:-1 tvg-name="Mr. Bean Live Action Ao Vivo" tvg-chno="202" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Mr. Bean Live Action Ao Vivo
-https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/720p-vtt/index.m3u8
-#EXTINF:-1 tvg-name="Séries Classic" tvg-chno="203" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Séries Classic
+#EXTINF:-1 tvg-name="Séries Classic" tvg-chno="136" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Séries Classic
 https://video10.logicahost.com.br/serieclassic/serieclassic/playlist.m3u8
-#EXTINF:-1 tvg-name="Sony One Emoções" tvg-chno="204" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Sony One Emoções
+#EXTINF:-1 tvg-name="Sony One Emoções" tvg-chno="137" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Sony One Emoções
 https://a100d86d23bf4aab8a2f5d0a97acc2c0.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-br_SonyOneEmocoes/playlist.m3u8
-#EXTINF:-1 tvg-name="TVI Portugal" tvg-chno="205" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",TVI Portugal
-https://bcknd.xttv.com.br/functions/v1/live/tvi.m3u8
-#EXTINF:-1 tvg-name="TV Séries" tvg-chno="206" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",TV Séries
-https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
-#EXTINF:-1 tvg-name="Z Nation" tvg-chno="207" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Z Nation
+#EXTINF:-1 tvg-name="Z Nation" tvg-chno="138" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Z Nation
 https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884609
-#EXTINF:-1 tvg-name="Z Nation em Português" tvg-chno="208" group-title="02 • HD • Séries ao vivo" tvg-quality="720p",Z Nation em Português
-https://d3rciv7av2te5a.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/master.m3u8?ads.xumo_channelId=88889478
-#EXTINF:143 tvg-name="Aeronautics at NASA Ames Research Center" tvg-chno="209" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Aeronautics at NASA Ames Research Center
-https://archive.org/download/AeronauticsAtNasaAmesResearchCenter/ARC-AeroAtAmes-720-h264.mp4
-#EXTINF:320 tvg-name="Aesop's Fable: Foiling the Fox (1950) (1950)" tvg-chno="210" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Aesop's Fable: Foiling the Fox (1950) (1950)
-https://archive.org/download/aesops-fable-foiling-the-fox-1950/Aesop%27s%20Fable%3A%20Foiling%20the%20Fox%20%281950%29.mp4
-#EXTINF:388 tvg-name="Aesop's Fable Happy Valley (1952) (1952)" tvg-chno="211" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Aesop's Fable Happy Valley (1952) (1952)
-https://archive.org/download/aesops-fable-happy-valley-1952/Aesop%27s%20Fable%3A%20Happy%20Valley%20%281952%29.mp4
-#EXTINF:390 tvg-name="Aesop's Fable: The First Flying Fish (1955) (1955)" tvg-chno="212" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Aesop's Fable: The First Flying Fish (1955) (1955)
-https://archive.org/download/aesops-fable-the-first-flying-fish-1955/Aesop%27s%20Fable%20The%20First%20Flying%20Fish%20%281955%29.mp4
-#EXTINF:389 tvg-name="Aesop's Fable: The Mosquito (1945) (1945)" tvg-chno="213" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Aesop's Fable: The Mosquito (1945) (1945)
-https://archive.org/download/aesops-fable-the-mosquito-1945/Aesop%27s%20Fable%20The%20Mosquito%20%281945%29.mp4
-#EXTINF:358 tvg-name="Aesop's Fable: The Tiger King ( 1960) (1960)" tvg-chno="214" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Aesop's Fable: The Tiger King ( 1960) (1960)
-https://archive.org/download/aesops-fable-the-tiger-king-1960/Aesop%27s%20Fable%20The%20Tiger%20King%20%281960%29.mp4
-#EXTINF:196 tvg-name="Aesop's Fable: The Watchdog (1945) (1945)" tvg-chno="215" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Aesop's Fable: The Watchdog (1945) (1945)
-https://archive.org/download/aesops-fable-the-watchdog-1945/Aesop%27s%20Fable%20The%20Watchdog%20%281945%29.mp4
-#EXTINF:137 tvg-name="afaceinthecrowd" tvg-chno="216" group-title="03 • SD • Filmes" tvg-quality="320p" content-type="video",afaceinthecrowd
-https://archive.org/download/afaceinthecrowd/www.tcm.com_mediaroom_video_207116_Face-in-the-Crowd-A-Original-Trailer-.html.mp4
-#EXTINF:3350 tvg-name="Affairs of Cappy Ricks (1937) (1937)" tvg-chno="217" group-title="03 • SD • Filmes" tvg-quality="360p" content-type="video",Affairs of Cappy Ricks (1937) (1937)
-https://archive.org/download/affairs-of-cappy-ricks-1937/Affairs%20of%20Cappy%20Ricks%20%281937%29.mp4
-#EXTINF:4194 tvg-name="AFRICAN AMERICANS IN WORLD WAR II: A LEGACY OF PATRIOTISM AND VALOR (1997)" tvg-chno="218" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",AFRICAN AMERICANS IN WORLD WAR II: A LEGACY OF PATRIOTISM AND VALOR (1997)
-https://archive.org/download/gov.dod.dimoc.504607/gov.dod.dimoc.504607_512kb.mp4
-#EXTINF:383 tvg-name="African Jungle Hunt (1957) (1957)" tvg-chno="219" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",African Jungle Hunt (1957) (1957)
-https://archive.org/download/african-jungle-hunt-1957_202412/African%20Jungle%20Hunt%20%281957%29.mp4
-#EXTINF:340 tvg-name="Africa Squawks (1939) (1939)" tvg-chno="220" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Africa Squawks (1939) (1939)
-https://archive.org/download/africa-squawks-1939/Africa%20Squawks%20%281939%29.mp4
-#EXTINF:230 tvg-name="Afternoon Class (2015)" tvg-chno="221" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Afternoon Class (2015)
-https://archive.org/download/afternoon_class/afternoon_class.mp4
-#EXTINF:129 tvg-name="After theThe San Francisco Earthquake 1906" tvg-chno="222" group-title="03 • SD • Filmes" tvg-quality="360p" content-type="video",After theThe San Francisco Earthquake 1906
-https://archive.org/download/AfterThetheSanFranciscoEarthquake1906/earthquake.mp4
-#EXTINF:3186 tvg-name="After the Victorians: The Decline of Britain in the World (2005)" tvg-chno="223" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",After the Victorians: The Decline of Britain in the World (2005)
-https://archive.org/download/AfterTheVictoriansTheDeclineOfBritainInTheWorld/2043-2005_11_08.mp4
-#EXTINF:179 tvg-name="Age Of Obscure Boubaku Jidai (2016)" tvg-chno="224" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Age Of Obscure Boubaku Jidai (2016)
+#EXTINF:5219 tvg-name="2 Or 3 Things I Know About Her ( 1967) (1967)" tvg-chno="139" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",2 Or 3 Things I Know About Her ( 1967) (1967)
+https://archive.org/download/2-or-3-things-i-know-about-her-1967/2%20or%203%20Things%20I%20Know%20About%20Her%20(1967).mp4
+#EXTINF:5941 tvg-name="Agenten kennen keine Tränen (1978) (1978)" tvg-chno="140" group-title="03 • SD • Filmes" tvg-quality="400p" content-type="video",Agenten kennen keine Tränen (1978) (1978)
+https://archive.org/download/agenten-kennen-keine-tranen-1978/Agenten%20kennen%20keine%20Tr%C3%A4nen%20%281978%29.mp4
+#EXTINF:179 tvg-name="Age Of Obscure Boubaku Jidai (2016)" tvg-chno="141" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Age Of Obscure Boubaku Jidai (2016)
 https://archive.org/download/age-of-obscure-boubaku-jidai/Age%20Of%20Obscure%20Boubaku%20Jidai.mp4
-#EXTINF:4381 tvg-name="Battleship Potemkin (1925)" tvg-chno="225" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Battleship Potemkin (1925)
-https://archive.org/download/BattleshipPotemkin/Battleship_Potemkin_512kb.mp4
-#EXTINF:3727 tvg-name="Boys of the City" tvg-chno="226" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Boys of the City
-https://archive.org/download/boys_of_the_city_ipod/boys_of_the_city.mp4
-#EXTINF:4503 tvg-name="Captain Scarlett (1953)" tvg-chno="227" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Captain Scarlett (1953)
-https://archive.org/download/CaptainScarlett/CaptainScarlett.mp4
-#EXTINF:1390 tvg-name="Charlie Chaplin's 'Charlie Shanghaied' (1915)" tvg-chno="228" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Charlie Shanghaied' (1915)
-https://archive.org/download/CC_1915_10_04_CharlieShanghaied/CC_1915_10_04_CharlieShanghaied_512kb.mp4
-#EXTINF:1103 tvg-name="Charlie Chaplin's 'Charolot Gargon De Theater' ( The Property Man) (1914)" tvg-chno="229" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Charolot Gargon De Theater' ( The Property Man) (1914)
-https://archive.org/download/CC_1914_08_01_CharolotGargonDeTheater/CC_1914_08_01_CharolotGargonDeTheater_512kb.mp4
-#EXTINF:538 tvg-name="Charlie Chaplin's 'Cruel Cruel Love' (1914)" tvg-chno="230" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Cruel Cruel Love' (1914)
-https://archive.org/download/CC_1914_03_26_CruelCruelLove/CC_1914_03_26_CruelCruelLove_512kb.mp4
-#EXTINF:742 tvg-name="Charlie Chaplin's 'Dough And Dynamite' (1914)" tvg-chno="231" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Dough And Dynamite' (1914)
-https://archive.org/download/CC_1914_10_26_DoughandDynamite/CC_1914_10_26_DoughandDynamite_512kb.mp4
-#EXTINF:696 tvg-name="Charlie Chaplin's 'Face On The Barroom Floor' (1914)" tvg-chno="232" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Face On The Barroom Floor' (1914)
-https://archive.org/download/CC_1914_08_10_FaceOnTheBarroomFloor/CC_1914_08_10_FaceOnTheBarroomFloor_512kb.mp4
-#EXTINF:804 tvg-name="Charlie Chaplin's 'His Favorite Pasttime' (1914)" tvg-chno="233" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'His Favorite Pasttime' (1914)
-https://archive.org/download/CC_1914_03_16_HisFavoritePasttime/CC_1914_03_16_HisFavoritePasttime_512kb.mp4
-#EXTINF:720 tvg-name="Charlie Chaplin's 'His Prehistoric Past' (1914)" tvg-chno="234" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'His Prehistoric Past' (1914)
-https://archive.org/download/CC_1914_12_07_HisPrehistoricpast/CC_1914_12_07_HisPrehistoricpast_512kb.mp4
-#EXTINF:956 tvg-name="Charlie Chaplin's 'His Trysting Place' (1914)" tvg-chno="235" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'His Trysting Place' (1914)
-https://archive.org/download/CC_1914_11_09_HisTrystingPlace/CC_1914_11_09_HisTrystingPlace_512kb.mp4
-#EXTINF:358 tvg-name="Charlie Chaplin's 'Kids Auto Race At Venice' (1914)" tvg-chno="236" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Kids Auto Race At Venice' (1914)
-https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4
-#EXTINF:809 tvg-name="Charlie Chaplin's 'Laffing Gas' aka Laughing Gas (1914)" tvg-chno="237" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Laffing Gas' aka Laughing Gas (1914)
-https://archive.org/download/CC_1914_07_09_LaffingGas/CC_1914_07_09_LaffingGas_512kb.mp4
-#EXTINF:574 tvg-name="Charlie Chaplin's 'Mabel's Busy Day' (1914)" tvg-chno="238" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Mabel's Busy Day' (1914)
-https://archive.org/download/CC_1914_06_13_MabelsBusyDay/CC_1914_06_13_MabelsBusyDay_512kb.mp4
-#EXTINF:622 tvg-name="Charlie Chaplin's 'Mabels Strange Predicament' (1914)" tvg-chno="239" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Mabels Strange Predicament' (1914)
-https://archive.org/download/CC_1914_02_09_MabelsStrangePredicament/CC_1914_02_09_MabelsStrangePredicament_512kb.mp4
-#EXTINF:531 tvg-name="Charlie Chaplin's 'Making A Living' (1914)" tvg-chno="240" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Making A Living' (1914)
-https://archive.org/download/CC_1914_02_02_MakingALiving/CC_1914_02_02_MakingALiving_512kb.mp4
-#EXTINF:687 tvg-name="Charlie Chaplin's 'Musical Tramps' (1914)" tvg-chno="241" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Musical Tramps' (1914)
-https://archive.org/download/CC_1914_11_07_MusicalTramps/CC_1914_11_07_MusicalTramps_512kb.mp4
-#EXTINF:1008 tvg-name="Charlie Chaplin's 'One A.M.' (1916)" tvg-chno="242" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'One A.M.' (1916)
-https://archive.org/download/CC_1916_08_07_One_A_M/CC_1916_08_07_One_A_M_512kb.mp4
-#EXTINF:879 tvg-name="Charlie Chaplin's 'Police' (1916)" tvg-chno="243" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Police' (1916)
-https://archive.org/download/CC_1916_05_27_Police/CC_1916_05_27_Police_512kb.mp4
-#EXTINF:1139 tvg-name="Charlie Chaplin's 'The Adventurer' (1917)" tvg-chno="244" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Adventurer' (1917)
-https://archive.org/download/CC_1917_10_22_TheAdventurer/CC_1917_10_22_TheAdventurer_512kb.mp4
-#EXTINF:1499 tvg-name="Charlie Chaplin's 'The Bank' (1915)" tvg-chno="245" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Charlie Chaplin's 'The Bank' (1915)
-https://archive.org/download/1915bank/1915bank.ia.mp4
-#EXTINF:652 tvg-name="Charlie Chaplin's 'The Bond' (1918)" tvg-chno="246" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Bond' (1918)
-https://archive.org/download/CC_1918_09_29_TheBond/CC_1918_09_29_TheBond_512kb.mp4
-#EXTINF:1210 tvg-name="Charlie Chaplin's 'The Count' (1916)" tvg-chno="247" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Count' (1916)
-https://archive.org/download/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount_512kb.mp4
-#EXTINF:1147 tvg-name="Charlie Chaplin's 'The Cure' (1917)" tvg-chno="248" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Cure' (1917)
+#EXTINF:874 tvg-name="Ahen-Tan (Opium Saga) (2000)" tvg-chno="142" group-title="03 • SD • Filmes" tvg-quality="360p" content-type="video",Ahen-Tan (Opium Saga) (2000)
+https://archive.org/download/ahen-tan-opium-saga/Ahen-tan%20%28Opium%20Saga%29.mp4
+#EXTINF:71 tvg-name="AI Animation (2025) (2025)" tvg-chno="143" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",AI Animation (2025) (2025)
+https://archive.org/download/ai-animation-2025/AI%20Animation%20%282025%29.mp4
+#EXTINF:421 tvg-name="Ain't Nature Grand 1931 Hugh Harman, Rudolf Ising" tvg-chno="144" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Ain't Nature Grand 1931 Hugh Harman, Rudolf Ising
+https://archive.org/download/AintNatureGrand1931HughHarmanRudolfIsing/Ain%27t%20Nature%20Grand%201931%20Hugh%20Harman%2C%20Rudolf%20Ising%20CC.mp4
+#EXTINF:410 tvg-name="Ain't Nature Grand! (1930) (1930)" tvg-chno="145" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Ain't Nature Grand! (1930) (1930)
+https://archive.org/download/aint-nature-grand-1931/Ain%27t%20Nature%20Grand%21%20%281930%29.ia.mp4
+#EXTINF:4982 tvg-name="Airborne (1962) (1962)" tvg-chno="146" group-title="03 • SD • Filmes" tvg-quality="224p" content-type="video",Airborne (1962) (1962)
+https://archive.org/download/airborne-1962/Airborne%20%281962%29.mp4
+#EXTINF:394 tvg-name="Airfield Safety Studies at NASA Ames Research Center" tvg-chno="147" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Airfield Safety Studies at NASA Ames Research Center
+https://archive.org/download/AirfieldSafetyStudiesAtNasaAmesResearchCenter/NASAAmes-Simlabs-720p.mp4
+#EXTINF:932 tvg-name="Air Force Now - The Uncommon Jones" tvg-chno="148" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Air Force Now - The Uncommon Jones
+https://archive.org/download/AirForceNowTheUncommonJones/AirForceNowTheUncommonJones.mp4
+#EXTINF:1759 tvg-name="Air Force Review (1950)" tvg-chno="149" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Air Force Review (1950)
+https://archive.org/download/AirForceReview/AirForceReview.mp4
+#EXTINF:714 tvg-name="Air Force Special Film Project 416,'Power of Decision' (1958)" tvg-chno="150" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Air Force Special Film Project 416,'Power of Decision' (1958)
+https://archive.org/download/AirForceSpecialFilmProject416powerOfDecision/VTS_01_1.mp4
+#EXTINF:1015 tvg-name="AIR FORCE STORY VOL 2, CHAP 2 - MEETING THE RED CHALLENGE (1959)" tvg-chno="151" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",AIR FORCE STORY VOL 2, CHAP 2 - MEETING THE RED CHALLENGE (1959)
+https://archive.org/download/gov.dod.dimoc.26138/gov.dod.dimoc.26138_512kb.mp4
+#EXTINF:486 tvg-name="Air Fright (1995) (1995)" tvg-chno="152" group-title="03 • SD • Filmes" tvg-quality="360p" content-type="video",Air Fright (1995) (1995)
+https://archive.org/download/air-fright-1995/Air%20Fright%20%281995%29.mp4
+#EXTINF:902 tvg-name="Air Outpost" tvg-chno="153" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Air Outpost
+https://archive.org/download/AirOutpost/Air%20Outpost.mp4
+#EXTINF:632 tvg-name="Airplane Trip By Jet, An (1960)" tvg-chno="154" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Airplane Trip By Jet, An (1960)
+https://archive.org/download/AnAirplaneTripByJet/AnAirplaneTripByJet.mp4
+#EXTINF:518 tvg-name="Airs (2005) (2005)" tvg-chno="155" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Airs (2005) (2005)
+https://archive.org/download/airs-2005/Airs%20%282005%29.mp4
+#EXTINF:3427 tvg-name="Arrest Bulldog Drummond (1939)" tvg-chno="156" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Arrest Bulldog Drummond (1939)
+https://archive.org/download/Arrest_Bulldog_Drummond/Arrest_Bulldog_Drummond_1939.mp4
+#EXTINF:3738 tvg-name="Attack of the Giant Leeches (1959)" tvg-chno="157" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Attack of the Giant Leeches (1959)
+https://archive.org/download/AttackOfTheGiantLeeches1959/AttackOfTheGiantLeeches.mp4
+#EXTINF:4734 tvg-name="Back Room Boy (1942)" tvg-chno="158" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Back Room Boy (1942)
+https://archive.org/download/back_room_boy_ipod/back_room_boy.mp4
+#EXTINF:3694 tvg-name="Behind Green Lights (1946)" tvg-chno="159" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Behind Green Lights (1946)
+https://archive.org/download/behind_green_lights_acm/behind_green_lights.mp4
+#EXTINF:3780 tvg-name="Billy the Kid in Santa Fe (1941)" tvg-chno="160" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Billy the Kid in Santa Fe (1941)
+https://archive.org/download/Billy_the_Kid_in_Santa_Fe_1941/Billy_the_Kid_in_Santa_Fe_1941.mp4
+#EXTINF:3892 tvg-name="Blonde Comet (1941)" tvg-chno="161" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Blonde Comet (1941)
+https://archive.org/download/BlondeComet/BlondeComet.mp4
+#EXTINF:5320 tvg-name="Captain Kidd (1945)" tvg-chno="162" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Captain Kidd (1945)
+https://archive.org/download/captain-kidd-1945_202609/CaptainKidd_512kb.mp4
+#EXTINF:4979 tvg-name="Carnival of Souls (1962)" tvg-chno="163" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Carnival of Souls (1962)
+https://archive.org/download/CarnivalofSouls/CarnivalOfSouls_512kb.mp4
+#EXTINF:3208 tvg-name="Carson City Kid (1940)" tvg-chno="164" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Carson City Kid (1940)
+https://archive.org/download/CarsonCityKid/CarsonCityKid.mp4
+#EXTINF:429 tvg-name="Charlie Chaplins 'A Film Johnnie' (1914)" tvg-chno="165" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplins 'A Film Johnnie' (1914)
+https://archive.org/download/CC_1914_03_02_FilmJohnny/CC_1914_03_02_FilmJohnny_512kb.mp4
+#EXTINF:1147 tvg-name="Charlie Chaplin's 'The Cure' (1917)" tvg-chno="166" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Cure' (1917)
 https://archive.org/download/CC_1917_04_16_TheCure/CC_1917_04_16_TheCure_512kb.mp4
-#EXTINF:1169 tvg-name="Charlie Chaplin's 'The Floorwalker' (1916)" tvg-chno="249" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Floorwalker' (1916)
+#EXTINF:587 tvg-name="Charlie Chaplin's 'The Fatal Mallet' (1914)" tvg-chno="167" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Fatal Mallet' (1914)
+https://archive.org/download/CC_1914_06_01_TheFatalMallet/CC_1914_06_01_TheFatalMallet_512kb.mp4
+#EXTINF:1169 tvg-name="Charlie Chaplin's 'The Floorwalker' (1916)" tvg-chno="168" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Floorwalker' (1916)
 https://archive.org/download/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4
-#EXTINF:1221 tvg-name="Charlie Chaplin's 'The Pawnshop' (1916)" tvg-chno="250" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Pawnshop' (1916)
+#EXTINF:810 tvg-name="Charlie Chaplin's 'The Good For Nothing' (1914)" tvg-chno="169" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Good For Nothing' (1914)
+https://archive.org/download/CC_1914_08_31_TheGoodforNothing/CC_1914_08_31_TheGoodforNothing_512kb.mp4
+#EXTINF:1200 tvg-name="Charlie Chaplin's 'The Immigrant' (1917)" tvg-chno="170" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Immigrant' (1917)
+https://archive.org/download/CC_1917_06_17_TheImmigrant/CC_1917_06_17_TheImmigrant_512kb.mp4
+#EXTINF:1438 tvg-name="Charlie Chaplin's 'The Knockout' (1914)" tvg-chno="171" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Knockout' (1914)
+https://archive.org/download/CC_1914_06_11_TheKnockout/CC_1914_06_11_TheKnockout_512kb.mp4
+#EXTINF:465 tvg-name="Charlie Chaplin's 'The Landladys Pet' aka The Star Boarder (1914)" tvg-chno="172" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Landladys Pet' aka The Star Boarder (1914)
+https://archive.org/download/CC_1914_04_04_TheLandladysPet/CC_1914_04_04_TheLandladysPet_512kb.mp4
+#EXTINF:551 tvg-name="Charlie Chaplin's 'The Masquerader' (1914)" tvg-chno="173" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Masquerader' (1914)
+https://archive.org/download/CC_1914_08_27_TheMasquerader/CC_1914_08_27_TheMasquerader_512kb.mp4
+#EXTINF:1221 tvg-name="Charlie Chaplin's 'The Pawnshop' (1916)" tvg-chno="174" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Pawnshop' (1916)
 https://archive.org/download/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop_512kb.mp4
-#EXTINF:1169 tvg-name="Charlie Chaplin's 'The Rink' (1916)" tvg-chno="251" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Rink' (1916)
+#EXTINF:1169 tvg-name="Charlie Chaplin's 'The Rink' (1916)" tvg-chno="175" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Rink' (1916)
 https://archive.org/download/CC_1916_12_04_TheRink/CC_1916_12_04_TheRink_512kb.mp4
-#EXTINF:1483 tvg-name="Charlie Chaplin's 'The Vagabond' (1916)" tvg-chno="252" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Charlie Chaplin's 'The Vagabond' (1916)
+#EXTINF:575 tvg-name="Charlie Chaplin's 'The Rounders' (1914)" tvg-chno="176" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'The Rounders' (1914)
+https://archive.org/download/CC_1914_09_07_TheRounders/CC_1914_09_07_TheRounders_512kb.mp4
+#EXTINF:1582 tvg-name="Charlie Chaplin's 'The Tramp' (1915)" tvg-chno="177" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Charlie Chaplin's 'The Tramp' (1915)
+https://archive.org/download/TheTramp1915/The-Tramp%20%281915%29.mp4
+#EXTINF:1483 tvg-name="Charlie Chaplin's 'The Vagabond' (1916)" tvg-chno="178" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Charlie Chaplin's 'The Vagabond' (1916)
 https://archive.org/download/CC_1916_07_10_TheVagabond/CC_1916_07_10_TheVagabond.mp4
-#EXTINF:4221 tvg-name="Death From a Distance (1935)" tvg-chno="253" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Death From a Distance (1935)
-https://archive.org/download/death_from_a_distance/death_from_a_distance.mp4
-#EXTINF:6529 tvg-name="Em Campo Minado (2024)" tvg-chno="254" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/kilo_two_bravo_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Em Campo Minado (2024)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_v0uewi6p/flavorIds/1_6vaupcje/format/applehttp/protocol/https/a.m3u8
-#EXTINF:3866 tvg-name="Escape By Night (1937)" tvg-chno="255" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Escape By Night (1937)
-https://archive.org/download/escape_by_night/escape_by_night.mp4
-#EXTINF:5343 tvg-name="FIRE OVER ENGLAND video quality upgrade" tvg-chno="256" group-title="03 • SD • Filmes" tvg-quality="540p" content-type="video",FIRE OVER ENGLAND video quality upgrade
-https://archive.org/download/FireOverEnglandVideoQualityUpgrade/FireOverEnglandVideoQualityUpgrade.mp4
-#EXTINF:3170 tvg-name="Hawk of Powder River (1948)" tvg-chno="257" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Hawk of Powder River (1948)
-https://archive.org/download/hawk_of_powder_river/hawk_of_powder_river.mp4
-#EXTINF:3673 tvg-name="HIGH SCHOOL BIG SHOT (1959)" tvg-chno="258" group-title="03 • SD • Filmes" tvg-quality="272p" content-type="video",HIGH SCHOOL BIG SHOT (1959)
-https://archive.org/download/HighSchoolBigShot/LogicalVolumeITitle2.mp4
-#EXTINF:5249 tvg-name="Jogos Psicológicos (2021)" tvg-chno="259" group-title="03 • SD • Filmes" tvg-quality="540p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/fib_the_truth_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Jogos Psicológicos (2021)
-https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_l6kbgk0q/flavorIds/1_ppmzzz7z,1_7esjfw3c/format/applehttp/protocol/https/a.m3u8
-#EXTINF:3490 tvg-name="Live Wire, The (1935)" tvg-chno="260" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Live Wire, The (1935)
-https://archive.org/download/live_wire/live_wire.mp4
-#EXTINF:7371 tvg-name="Meet John Doe (1941)" tvg-chno="261" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Meet John Doe (1941)
-https://archive.org/download/meet_john_doe/meet_john_doe_512kb.mp4
-#EXTINF:4231 tvg-name="Mr. Robinson Crusoe (1932)" tvg-chno="262" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Mr. Robinson Crusoe (1932)
-https://archive.org/download/mr_robinson_crusoe/video_512kb.mp4
-#EXTINF:4751 tvg-name="Nosferatu (1922)" tvg-chno="263" group-title="03 • SD • Filmes" tvg-quality="288p" content-type="video",Nosferatu (1922)
+#EXTINF:1643 tvg-name="Charlie Chaplin's Triple Trouble (1918)" tvg-chno="179" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's Triple Trouble (1918)
+https://archive.org/download/CC_1918_xx_xx_TripleTrouble/CC_1918_xx_xx_TripleTrouble_512kb.mp4
+#EXTINF:599 tvg-name="Charlie Chaplin's 'Twenty Minutes Of Love' (1914)" tvg-chno="180" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Charlie Chaplin's 'Twenty Minutes Of Love' (1914)
+https://archive.org/download/CC_1914_04_20_TwentyMinutesofLove/CC_1914_04_20_TwentyMinutesofLove_512kb.mp4
+#EXTINF:1219 tvg-name="Convict 13 (1920)" tvg-chno="181" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Convict 13 (1920)
+https://archive.org/download/Convict13/Convict_13_512kb.mp4
+#EXTINF:1084 tvg-name="Cops (1922)" tvg-chno="182" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Cops (1922)
+https://archive.org/download/Cops/cops_512kb.mp4
+#EXTINF:311 tvg-name="Création de la Serpentine (1908)" tvg-chno="183" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Création de la Serpentine (1908)
+https://archive.org/download/CrationDeLaSerpentine/SegundoDeChomnCrationDeLaSerpentine1908CreationOfTheSerpentine_512kb.mp4
+#EXTINF:1182 tvg-name="Dr. Pyckle And Mr. Pride (1925)" tvg-chno="184" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Dr. Pyckle And Mr. Pride (1925)
+https://archive.org/download/Dr_Pyckle_and_Mr_Pride.avi/Dr_Pyckle_and_Mr_pride_512kb.mp4
+#EXTINF:571 tvg-name="El Hotel Eléctrico (1908)" tvg-chno="185" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",El Hotel Eléctrico (1908)
+https://archive.org/download/ElHotelElectrico/SegundoDeChomn-ElHotelElectrico1905_512kb.mp4
+#EXTINF:4483 tvg-name="Horrors of Spider Island (1960)" tvg-chno="186" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Horrors of Spider Island (1960)
+https://archive.org/download/HorrorsOfSpiderIsland/HorrorsOfSpiderIslandPresentedByMoviePowder.mp4
+#EXTINF:3682 tvg-name="House Of Mystery 1934" tvg-chno="187" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",House Of Mystery 1934
+https://archive.org/download/HouseOfMystery1934/HouseOfMystery1934.mp4
+#EXTINF:4483 tvg-name="House on Haunted Hill (1959)" tvg-chno="188" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",House on Haunted Hill (1959)
+https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill_512kb.mp4
+#EXTINF:4323 tvg-name="Million Dollar Weekend (1948)" tvg-chno="189" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Million Dollar Weekend (1948)
+https://archive.org/download/Million_Dollar_Weekend_1948/Million_Dollar_Weekend_1948.mp4
+#EXTINF:4939 tvg-name="Mosquitos Assassinos (2024)" tvg-chno="190" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/killer_mosquitos_thumbnail_16x9_widescreen_br.jpg" content-type="video",Mosquitos Assassinos (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_w26saj72/flavorIds/1_3s5v0mke/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5753 tvg-name="Night of the Living Dead (1968)" tvg-chno="191" group-title="03 • SD • Filmes" tvg-quality="360p" content-type="video",Night of the Living Dead (1968)
+https://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead.mp4
+#EXTINF:3327 tvg-name="No Man's Range (1935)" tvg-chno="192" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",No Man's Range (1935)
+https://archive.org/download/NoMansRange/NoMansRange.mp4
+#EXTINF:4751 tvg-name="Nosferatu (1922)" tvg-chno="193" group-title="03 • SD • Filmes" tvg-quality="288p" content-type="video",Nosferatu (1922)
 https://archive.org/download/nosferatu-1922_202504/Nosferatu%20%281922%29.mp4
-#EXTINF:4325 tvg-name="Payoff, The (1942)" tvg-chno="264" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Payoff, The (1942)
-https://archive.org/download/payoff_ipod/payoff.mp4
-#EXTINF:7147 tvg-name="Penny Serenade (1941)" tvg-chno="265" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Penny Serenade (1941)
-https://archive.org/download/penny-serenade/penny_serenade.mp4
-#EXTINF:4312 tvg-name="Raiders of Old California (1957)" tvg-chno="266" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Raiders of Old California (1957)
-https://archive.org/download/raiders_of_old_california/raiders_of_old_california.mp4
-#EXTINF:4655 tvg-name="Scrooge (1935)" tvg-chno="267" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Scrooge (1935)
-https://archive.org/download/Scrooge_855/ScroogePresentedByMoviePowder.mp4
-#EXTINF:5233 tvg-name="Sisters of Death (1977)" tvg-chno="268" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Sisters of Death (1977)
-https://archive.org/download/SistersofDeath/SistersofDeath.mp4
-#EXTINF:3598 tvg-name="Ten Nights in a Barroom (1931)" tvg-chno="269" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Ten Nights in a Barroom (1931)
-https://archive.org/download/TenNightsinaBarroom/TenNightsinaBarroom.mp4
-#EXTINF:4268 tvg-name="The Brain that Wouldn't Die (1962)" tvg-chno="270" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",The Brain that Wouldn't Die (1962)
+#EXTINF:966 tvg-name="Popeye the Sailor meets Sinbad the Sailor (1936)" tvg-chno="194" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Popeye the Sailor meets Sinbad the Sailor (1936)
+https://archive.org/download/Popeye_meetsSinbadtheSailor/Popeye_meetsSinbadtheSailor_512kb.mp4
+#EXTINF:4169 tvg-name="Seven Sinners (1936)" tvg-chno="195" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Seven Sinners (1936)
+https://archive.org/download/Seven_Sinners_1936/Seven_Sinners_1936.mp4
+#EXTINF:4891 tvg-name="Sita_Sings_the_Blues (2008)" tvg-chno="196" group-title="03 • SD • Filmes" tvg-quality="360p" content-type="video",Sita_Sings_the_Blues (2008)
+https://archive.org/download/Sita_Sings_the_Blues_1080p_dirac_vorbis.ogg/Sita_Sings_the_Blues_1080p_dirac_vorbis.mp4
+#EXTINF:3319 tvg-name="Springtime in the Rockies (1937)" tvg-chno="197" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",Springtime in the Rockies (1937)
+https://archive.org/download/SpringtimeInTheRockies/SpringtimeInTheRockies.mp4
+#EXTINF:5128 tvg-name="Teenagers from Outer Space (1959)" tvg-chno="198" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",Teenagers from Outer Space (1959)
+https://archive.org/download/teenagers_from_outerspace/Teenagers_from_Outer_Space_512kb.mp4
+#EXTINF:4268 tvg-name="The Brain that Wouldn't Die (1962)" tvg-chno="199" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",The Brain that Wouldn't Die (1962)
 https://archive.org/download/the_brain_that_wouldnt_die/the_brain_that_wouldnt_die_512kb.mp4
-#EXTINF:4484 tvg-name="The Bride of Frankenstein. HD (1935)" tvg-chno="271" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/lp-473-pl_202403" content-type="video",The Bride of Frankenstein. HD (1935)
-https://archive.org/download/lp-473-pl_202403/LP473PL.mp4
-#EXTINF:4554 tvg-name="The City of the Dead (1960)" tvg-chno="272" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/HorrorHotel720p-1960" content-type="video",The City of the Dead (1960)
-https://archive.org/download/HorrorHotel720p-1960/HorrorHotel720p.mp4
-#EXTINF:4678 tvg-name="The City of the Dead (1960) HD Quality (1961)" tvg-chno="273" group-title="03 • SD • Filmes" tvg-quality="360p" tvg-logo="https://archive.org/services/img/HorrorHotel1960FullMovie" content-type="video",The City of the Dead (1960) HD Quality (1961)
-https://archive.org/download/HorrorHotel1960FullMovie/Horror%20Hotel%20%281960%20Full%20Movie%29.mp4
-#EXTINF:3789 tvg-name="The Corpse Vanishes (1942)" tvg-chno="274" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/TheCorpseVanishes" content-type="video",The Corpse Vanishes (1942)
-https://archive.org/download/TheCorpseVanishes/TheCorpseVanishes.mp4
-#EXTINF:4232 tvg-name="The Death Kiss (1932)" tvg-chno="275" group-title="03 • SD • Filmes" tvg-quality="360p" tvg-logo="https://archive.org/services/img/The_Death_Kiss" content-type="video",The Death Kiss (1932)
-https://archive.org/download/The_Death_Kiss/The_Death_Kiss.mp4
-#EXTINF:4093 tvg-name="The Devil Bat (1940)" tvg-chno="276" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/Devil_Bat_movie" content-type="video",The Devil Bat (1940)
-https://archive.org/download/Devil_Bat_movie/Devil_Bat.mp4
-#EXTINF:3086 tvg-name="The Devils Daughter (1939)" tvg-chno="277" group-title="03 • SD • Filmes" tvg-quality="360p" tvg-logo="https://archive.org/services/img/TheDevilsDaughter" content-type="video",The Devils Daughter (1939)
-https://archive.org/download/TheDevilsDaughter/TheDevilsDaughter.mp4
-#EXTINF:4337 tvg-name="The Iron Mask (1929)" tvg-chno="278" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",The Iron Mask (1929)
-https://archive.org/download/iron_mask/iron_mask_512kb.mp4
-#EXTINF:4085 tvg-name="The Lost World (1925)" tvg-chno="279" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",The Lost World (1925)
+#EXTINF:5416 tvg-name="The Capture (1950)" tvg-chno="200" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",The Capture (1950)
+https://archive.org/download/The_Capture_movie/Capture.mp4
+#EXTINF:3169 tvg-name="THE CASTLE OF DOOM (1934)" tvg-chno="201" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",THE CASTLE OF DOOM (1934)
+https://archive.org/download/TheCastleOfDoom1934/castledoom.mp4
+#EXTINF:4265 tvg-name="The Devil's Hand (1961)" tvg-chno="202" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/DevilsHand720p1962" content-type="video",The Devil's Hand (1961)
+https://archive.org/download/DevilsHand720p1962/devilshand720p.mp4
+#EXTINF:4250 tvg-name="The Devil´s Messenger (1961)" tvg-chno="203" group-title="03 • SD • Filmes" tvg-quality="360p" tvg-logo="https://archive.org/services/img/The_Devils_Messenger" content-type="video",The Devil´s Messenger (1961)
+https://archive.org/download/The_Devils_Messenger/The_Devils_Messenger.mp4
+#EXTINF:3902 tvg-name="The Drums of Jeopardy (1931)" tvg-chno="204" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/TheDrumsofJeopardy" content-type="video",The Drums of Jeopardy (1931)
+https://archive.org/download/TheDrumsofJeopardy/TheDrumsofJeopardy.mp4
+#EXTINF:5659 tvg-name="The Flesh and the Fiends (1960)" tvg-chno="205" group-title="03 • SD • Filmes" tvg-quality="352p" tvg-logo="https://archive.org/services/img/TheFleshandtheFiends1960" content-type="video",The Flesh and the Fiends (1960)
+https://archive.org/download/TheFleshandtheFiends1960/TheFleshandtheFiends1960.mp4
+#EXTINF:5707 tvg-name="The Ghost (1963)" tvg-chno="206" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/TheGhost720p" content-type="video",The Ghost (1963)
+https://archive.org/download/TheGhost720p/TheGhost720p.mp4
+#EXTINF:3333 tvg-name="The Ghost and the Guest (1943)" tvg-chno="207" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/TheGhostAndTheGuest" content-type="video",The Ghost and the Guest (1943)
+https://archive.org/download/TheGhostAndTheGuest/TheGhostAndTheGuest.mp4
+#EXTINF:4882 tvg-name="The Ghost Train (1941)" tvg-chno="208" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/TheGhostTrain" content-type="video",The Ghost Train (1941)
+https://archive.org/download/TheGhostTrain/TheGhostTrain.mp4
+#EXTINF:3806 tvg-name="The Ghost Walks (1934)" tvg-chno="209" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/The.Ghost.Walks" content-type="video",The Ghost Walks (1934)
+https://archive.org/download/The.Ghost.Walks/The_Ghost_Walks.mp4
+#EXTINF:4127 tvg-name="The Ghoul (1933)" tvg-chno="210" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/TheGhoul" content-type="video",The Ghoul (1933)
+https://archive.org/download/TheGhoul/TheGhoul_1933.mp4
+#EXTINF:1952 tvg-name="The Light Of Faith (1922)" tvg-chno="211" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",The Light Of Faith (1922)
+https://archive.org/download/The_Light_Of_Faith/LightOfFaith.mp4
+#EXTINF:4085 tvg-name="The Lost World (1925)" tvg-chno="212" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",The Lost World (1925)
 https://archive.org/download/lost_world/lost_world_512kb.mp4
-#EXTINF:5257 tvg-name="The Man on the Eiffel Tower (1950)" tvg-chno="280" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",The Man on the Eiffel Tower (1950)
-https://archive.org/download/The_Man_on_the_Eiffel_Tower/The_Man_on_the_Eiffel_Tower.mp4
-#EXTINF:6388 tvg-name="The Phantom of the Opera (1925)" tvg-chno="281" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",The Phantom of the Opera (1925)
-https://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4
-#EXTINF:3200 tvg-name="The Road to Hollywood (1947)" tvg-chno="282" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",The Road to Hollywood (1947)
-https://archive.org/download/RoadtoHollywood/RoadtoHollywood.mp4
-#EXTINF:4041 tvg-name="The Screaming Skull (1958)" tvg-chno="283" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",The Screaming Skull (1958)
+#EXTINF:3753 tvg-name="The Most Dangerous Game (1932)" tvg-chno="213" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",The Most Dangerous Game (1932)
+https://archive.org/download/TheMostDangerousGame/TheMostDangerousGame_512kb.mp4
+#EXTINF:4041 tvg-name="The Screaming Skull (1958)" tvg-chno="214" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",The Screaming Skull (1958)
 https://archive.org/download/TheScreamingSkull/TheScreamingSkull.mp4
-#EXTINF:3582 tvg-name="The Vampire Bat (1933)" tvg-chno="284" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",The Vampire Bat (1933)
+#EXTINF:4343 tvg-name="The Thirteenth Chair (1929)" tvg-chno="215" group-title="03 • SD • Filmes" tvg-quality="478p" content-type="video",The Thirteenth Chair (1929)
+https://archive.org/download/the-thirteenth-chair_1929/the-thirteenth-chair_1929.mp4
+#EXTINF:3582 tvg-name="The Vampire Bat (1933)" tvg-chno="216" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",The Vampire Bat (1933)
 https://archive.org/download/TheVampireBat/TheVampireBat_512kb.mp4
-#EXTINF:11859 tvg-name="THEY'RE BACK AT THE BIJOU! (double feature)" tvg-chno="285" group-title="03 • SD • Filmes" tvg-quality="480p" content-type="video",THEY'RE BACK AT THE BIJOU! (double feature)
-https://archive.org/download/THEYREBACKATTHEBIJOUdoubleFeature/THEY'RE%20BACK%20AT%20THE%20BIJOU%20(double%20feature).mp4
-#EXTINF:-1 tvg-name="Ação Total TV" tvg-chno="286" group-title="03 • SD • Filmes ao vivo" tvg-quality="480p",Ação Total TV
+#EXTINF:3919 tvg-name="White Zombie (1932)" tvg-chno="217" group-title="03 • SD • Filmes" tvg-quality="240p" content-type="video",White Zombie (1932)
+https://archive.org/download/white_zombie/white_zombie_512kb.mp4
+#EXTINF:4989 tvg-name="YOUNG AND INNOCENT unedited & video quality upgrade" tvg-chno="218" group-title="03 • SD • Filmes" tvg-quality="536p" content-type="video",YOUNG AND INNOCENT unedited & video quality upgrade
+https://archive.org/download/YoungAndInnocentUneditedVideoQualityUpgrade/YoungAndInnocentUneditedVideoQualityUpgrade.mp4
+#EXTINF:-1 tvg-name="Ação Total TV" tvg-chno="219" group-title="03 • SD • Filmes ao vivo" tvg-quality="480p",Ação Total TV
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa01e9e90f4e11dd3dee/bunnycontent_main.m3u8
-#EXTINF:-1 tvg-name="LAVRAS CE TV WEB" tvg-chno="287" group-title="03 • SD • Filmes ao vivo" tvg-quality="480p",LAVRAS CE TV WEB
-https://stmv1.srvif.com/lavrastv/lavrastv/playlist.m3u8
-#EXTINF:-1 tvg-name="ORIUNDI TV" tvg-chno="288" group-title="03 • SD • Filmes ao vivo" tvg-quality="360p",ORIUNDI TV
-https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
-#EXTINF:-1 tvg-name="RBTI MOVIES" tvg-chno="289" group-title="03 • SD • Filmes ao vivo" tvg-quality="540p",RBTI MOVIES
-https://tv.rbti.tv.br/rbti2/index.m3u8
-#EXTINF:-1 tvg-name="RETRÔ CARTOON" tvg-chno="290" group-title="03 • SD • Filmes ao vivo" tvg-quality="360p",RETRÔ CARTOON
-https://stmv2.srvif.com/rcartoon/rcartoon/playlist.m3u8
-#EXTINF:-1 tvg-name="Tvcei" tvg-chno="291" group-title="03 • SD • Filmes ao vivo" tvg-quality="480p",Tvcei
-https://stmv5.samcast.com.br/volmir9123/volmir9123/playlist.m3u8
-#EXTINF:-1 tvg-name="TV CIDADE BRASIL" tvg-chno="292" group-title="03 • SD • Filmes ao vivo" tvg-quality="480p",TV CIDADE BRASIL
-https://stmv2.samcast.com.br/tvcidadebrasil/tvcidadebrasil/playlist.m3u8
-#EXTINF:-1 tvg-name="TV CIDADE NOVA" tvg-chno="293" group-title="03 • SD • Filmes ao vivo" tvg-quality="272p",TV CIDADE NOVA
-https://stmv1.srvif.com/tvcn/tvcn/playlist.m3u8
-#EXTINF:-1 tvg-name="Tv Clássicos do Cinema" tvg-chno="294" group-title="03 • SD • Filmes ao vivo" tvg-quality="576p",Tv Clássicos do Cinema
-https://srv3.zcast.com.br/classicosdocinema/classicosdocinema/playlist.m3u8
-#EXTINF:-1 tvg-name="TV DIGITAL BIRIGUI" tvg-chno="295" group-title="03 • SD • Filmes ao vivo" tvg-quality="320p",TV DIGITAL BIRIGUI
-https://video03.logicahost.com.br/tvdigitalbirigui/tvdigitalbirigui/playlist.m3u8
-#EXTINF:-1 tvg-name="TV J.Sid" tvg-chno="296" group-title="03 • SD • Filmes ao vivo" tvg-quality="360p",TV J.Sid
-https://video05.logicahost.com.br/tvjsid/tvjsid/main_stream.m3u8
-#EXTINF:-1 tvg-name="Tv Miura" tvg-chno="297" group-title="03 • SD • Filmes ao vivo" tvg-quality="534p",Tv Miura
-https://strv.servidordosdeuses.com/tvmiura/tvmiura/playlist.m3u8
-#EXTINF:-1 tvg-name="TV VARGEM" tvg-chno="298" group-title="03 • SD • Filmes ao vivo" tvg-quality="360p",TV VARGEM
-https://video01.brascast.com/marilia2344/marilia2344/playlist.m3u8
-#EXTINF:-1 tvg-name="Tv Web Sul Bahia" tvg-chno="299" group-title="03 • SD • Filmes ao vivo" tvg-quality="360p",Tv Web Sul Bahia
-https://a.cdni.live/radiomultimidia/radiomultimidia/playlist.m3u8
-#EXTINF:5971 tvg-name="Angel and the Bad Man, The — Part 1" tvg-chno="300" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Angel and the Bad Man, The — Part 1
-https://archive.org/download/angel_and_the_bad_man_ipod/angel_and_the_badman.mp4
-#EXTINF:5971 tvg-name="Angel and the Bad Man, The — Part 2" tvg-chno="301" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Angel and the Bad Man, The — Part 2
-https://archive.org/download/angel_and_the_bad_man_ipod/video.mp4
-#EXTINF:4020 tvg-name="Death in the Air — Part 1" tvg-chno="302" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Death in the Air — Part 1
-https://archive.org/download/pilot_x/pilot_x.mp4
-#EXTINF:4017 tvg-name="Death in the Air — Part 2" tvg-chno="303" group-title="03 • SD • Séries" tvg-quality="240p" content-type="video",Death in the Air — Part 2
-https://archive.org/download/pilot_x/pilotx.mp4
-#EXTINF:4711 tvg-name="First Spaceship on Venus, The (Schweigende Stern, Der) — Part 1" tvg-chno="304" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",First Spaceship on Venus, The (Schweigende Stern, Der) — Part 1
-https://archive.org/download/the_first_spaceship_on_venus/First_Spaceship_on_Venus_ipod.mp4
-#EXTINF:4711 tvg-name="First Spaceship on Venus, The (Schweigende Stern, Der) — Part 2" tvg-chno="305" group-title="03 • SD • Séries" tvg-quality="608p" content-type="video",First Spaceship on Venus, The (Schweigende Stern, Der) — Part 2
-https://archive.org/download/the_first_spaceship_on_venus/First_Spaceship_on_Venus.mp4
-#EXTINF:3830 tvg-name="Home Town Story — Part 1" tvg-chno="306" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Home Town Story — Part 1
-https://archive.org/download/hometown_story/hometown_story.mp4
-#EXTINF:3658 tvg-name="Home Town Story — Part 2" tvg-chno="307" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Home Town Story — Part 2
-https://archive.org/download/hometown_story/hometownstory.mp4
-#EXTINF:3195 tvg-name="In Old Caliente — Part 1" tvg-chno="308" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",In Old Caliente — Part 1
-https://archive.org/download/in_old_caliente/in_old_caliente.mp4
-#EXTINF:3195 tvg-name="In Old Caliente — Part 2" tvg-chno="309" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",In Old Caliente — Part 2
-https://archive.org/download/in_old_caliente/M4V10003.mp4
-#EXTINF:5267 tvg-name="Ninja Death Trilogy — Part 4" tvg-chno="310" group-title="03 • SD • Séries" tvg-quality="360p" content-type="video",Ninja Death Trilogy — Part 4
-https://archive.org/download/NinjaDeathTrilogy/Ninja_Death_II.mp4
-#EXTINF:5086 tvg-name="Ninja Death Trilogy — Part 5" tvg-chno="311" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Ninja Death Trilogy — Part 5
-https://archive.org/download/NinjaDeathTrilogy/Ninja_Death_III-xvid.mp4
-#EXTINF:5086 tvg-name="Ninja Death Trilogy — Part 6" tvg-chno="312" group-title="03 • SD • Séries" tvg-quality="360p" content-type="video",Ninja Death Trilogy — Part 6
-https://archive.org/download/NinjaDeathTrilogy/Ninja_Death_III.mp4
-#EXTINF:6577 tvg-name="Santa Fe Trail--HD quality upgrade — Part 1" tvg-chno="313" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Santa Fe Trail--HD quality upgrade — Part 1
-https://archive.org/download/santafetrail_201602/santafemkv.mp4
-#EXTINF:6578 tvg-name="Santa Fe Trail--HD quality upgrade — Part 2" tvg-chno="314" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Santa Fe Trail--HD quality upgrade — Part 2
-https://archive.org/download/santafetrail_201602/santafetrail.mp4
-#EXTINF:6577 tvg-name="Santa Fe Trail--HD quality upgrade — Part 3" tvg-chno="315" group-title="03 • SD • Séries" tvg-quality="360p" content-type="video",Santa Fe Trail--HD quality upgrade — Part 3
-https://archive.org/download/santafetrail_201602/santafetrail720p.mp4
-#EXTINF:1398 tvg-name="Suspense: Portrait of Constance (1953)" tvg-chno="316" group-title="03 • SD • Séries" tvg-quality="304p" content-type="video",Suspense: Portrait of Constance (1953)
-https://archive.org/download/Suspense--Portrait_of_Constance/Suspense523_Portrait_of_Constance.mp4
-#EXTINF:1439 tvg-name="Suspense: The Brush-Off (1950)" tvg-chno="317" group-title="03 • SD • Séries" tvg-quality="304p" content-type="video",Suspense: The Brush-Off (1950)
-https://archive.org/download/Suspense--The_Brush-Off/Suspense--The_Brush-Off.mp4
-#EXTINF:1465 tvg-name="Suspense: The Far-Off House (1951)" tvg-chno="318" group-title="03 • SD • Séries" tvg-quality="304p" content-type="video",Suspense: The Far-Off House (1951)
-https://archive.org/download/Suspense--Far-Off_House/Suspense412_Far-Off_House.mp4
-#EXTINF:1378 tvg-name="Suspense: The Red Signal (1952)" tvg-chno="319" group-title="03 • SD • Séries" tvg-quality="304p" content-type="video",Suspense: The Red Signal (1952)
-https://archive.org/download/Suspense--The_Red_Signal/Suspense419_The_Red_Signal.mp4
-#EXTINF:1364 tvg-name="Suspense: The Spider (1952)" tvg-chno="320" group-title="03 • SD • Séries" tvg-quality="304p" content-type="video",Suspense: The Spider (1952)
-https://archive.org/download/Suspense--The_Spider/Suspense418_The_Spider.mp4
-#EXTINF:1582 tvg-name="Tales of Tomorrow: The Spider's Web (1953)" tvg-chno="321" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Tales of Tomorrow: The Spider's Web (1953)
-https://archive.org/download/Tales_of_Tomorrow--The_Spiders_Web/TalesOfTomorrow240_Spiders_Web.mp4
-#EXTINF:1264 tvg-name="Tales of Tomorrow: Youth on Tap (1952)" tvg-chno="322" group-title="03 • SD • Séries" tvg-quality="304p" content-type="video",Tales of Tomorrow: Youth on Tap (1952)
-https://archive.org/download/Tales_of_Tomorrow--Youth_on_Tap/TalesOfTomorrow204_Youth_on_Tap.mp4
-#EXTINF:1538 tvg-name="Tate (TV Series 1960)" tvg-chno="323" group-title="03 • SD • Séries" tvg-quality="360p" content-type="video",Tate (TV Series 1960)
-https://archive.org/download/tateseason1/Tate-s01e04-THE%20MARY%20HARDIN%20STORY.mp4
-#EXTINF:1528 tvg-name="Telephone Time: Novel Appeal (1957)" tvg-chno="324" group-title="03 • SD • Séries" tvg-quality="304p" content-type="video",Telephone Time: Novel Appeal (1957)
-https://archive.org/download/Telephone_Time--Novel_Appeal/TelephoneTime313_Novel_Appeal.mp4
-#EXTINF:1849 tvg-name="TFARORP S 1 E 3 (1976)" tvg-chno="325" group-title="03 • SD • Séries" tvg-quality="240p" content-type="video",TFARORP S 1 E 3 (1976)
-https://archive.org/download/tfarorps1e3/TFARORP%20S1-E7.mp4
-#EXTINF:1510 tvg-name="The Adventures Of Kit Carson Law Of The Frontier)" tvg-chno="326" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",The Adventures Of Kit Carson Law Of The Frontier)
-https://archive.org/download/TheAdventuresOfKitCarsonLawOfTheFrontier/The%20Adventures%20of%20Kit%20Carson%20-%20Law%20Of%20The%20Frontier%29.mp4
-#EXTINF:1507 tvg-name="The Adventures Of Kit Carson Pledge To Danger" tvg-chno="327" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",The Adventures Of Kit Carson Pledge To Danger
-https://archive.org/download/TheAdventuresOfKitCarsonPledgeToDanger/The%20Adventures%20of%20Kit%20Carson%20-%20Pledge%20To%20Danger.mp4
-#EXTINF:1581 tvg-name="The Adventures Of Long John Silver The Necklace" tvg-chno="328" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",The Adventures Of Long John Silver The Necklace
-https://archive.org/download/TheAdventuresOfLongJohnSilverTheNecklace/The%20Adventures%20Of%20Long%20John%20Silver%20-%20The%20Necklace.mp4
-#EXTINF:1745 tvg-name="The Adventures of Ozzie & Harriet" tvg-chno="329" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",The Adventures of Ozzie & Harriet
-https://archive.org/download/TheAdventuresOfOzzieHarriet_104/037_THE_PLAYS_THE_THING.ia.mp4
-#EXTINF:1492 tvg-name="The Beverly Hillbillies - S01E01: The Clampetts Strike Oil (1962)" tvg-chno="330" group-title="03 • SD • Séries" tvg-quality="384p" content-type="video",The Beverly Hillbillies - S01E01: The Clampetts Strike Oil (1962)
+#EXTINF:4812 tvg-name="Case of the Frightened Lady — Part 1" tvg-chno="220" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Case of the Frightened Lady — Part 1
+https://archive.org/download/Case_of_the_Frightened_Lady_1940/Case_of_the_Frightened_Lady_1940.mp4
+#EXTINF:4812 tvg-name="Case of the Frightened Lady — Part 2" tvg-chno="221" group-title="03 • SD • Séries" tvg-quality="240p" content-type="video",Case of the Frightened Lady — Part 2
+https://archive.org/download/Case_of_the_Frightened_Lady_1940/Case_of_the_Frightened_Lady_H264_512kb.mp4
+#EXTINF:4812 tvg-name="Case of the Frightened Lady — Part 3" tvg-chno="222" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Case of the Frightened Lady — Part 3
+https://archive.org/download/Case_of_the_Frightened_Lady_1940/Case_of_the_Frightened_Lady_H264.mp4
+#EXTINF:4352 tvg-name="Lost, Lonely, and Vicious — Part 1" tvg-chno="223" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Lost, Lonely, and Vicious — Part 1
+https://archive.org/download/Lost_Lonely_and_Vicious_1958/Lost_Lonely_and_Vicious_700kbps.mp4
+#EXTINF:4353 tvg-name="Lost, Lonely, and Vicious — Part 2" tvg-chno="224" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",Lost, Lonely, and Vicious — Part 2
+https://archive.org/download/Lost_Lonely_and_Vicious_1958/Lost_Lonely_and_Vicious.mp4
+#EXTINF:1619 tvg-name="Sherlock Holmes 1954 — Part 1" tvg-chno="225" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Sherlock Holmes 1954 — Part 1
+https://archive.org/download/Sherlock_Holmes_1954/S01.mp4
+#EXTINF:1623 tvg-name="Sherlock Holmes 1954 — Part 2" tvg-chno="226" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Sherlock Holmes 1954 — Part 2
+https://archive.org/download/Sherlock_Holmes_1954/S02.mp4
+#EXTINF:1601 tvg-name="Sherlock Holmes 1954 — Part 3" tvg-chno="227" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Sherlock Holmes 1954 — Part 3
+https://archive.org/download/Sherlock_Holmes_1954/S03.mp4
+#EXTINF:1622 tvg-name="Sherlock Holmes 1954 — Part 4" tvg-chno="228" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Sherlock Holmes 1954 — Part 4
+https://archive.org/download/Sherlock_Holmes_1954/S04.mp4
+#EXTINF:1618 tvg-name="Sherlock Holmes 1954 — Part 5" tvg-chno="229" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Sherlock Holmes 1954 — Part 5
+https://archive.org/download/Sherlock_Holmes_1954/S05.mp4
+#EXTINF:1558 tvg-name="Sherlock Holmes 1954 — Part 6" tvg-chno="230" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Sherlock Holmes 1954 — Part 6
+https://archive.org/download/Sherlock_Holmes_1954/S06.mp4
+#EXTINF:1621 tvg-name="Sherlock Holmes 1954 — Part 7" tvg-chno="231" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Sherlock Holmes 1954 — Part 7
+https://archive.org/download/Sherlock_Holmes_1954/S07.mp4
+#EXTINF:1602 tvg-name="Sherlock Holmes 1954 — Part 8" tvg-chno="232" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Sherlock Holmes 1954 — Part 8
+https://archive.org/download/Sherlock_Holmes_1954/S08.mp4
+#EXTINF:1559 tvg-name="Sherlock Holmes 1954 — Part 9" tvg-chno="233" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Sherlock Holmes 1954 — Part 9
+https://archive.org/download/Sherlock_Holmes_1954/S09.mp4
+#EXTINF:1601 tvg-name="Sherlock Holmes 1954 — Part 10" tvg-chno="234" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",Sherlock Holmes 1954 — Part 10
+https://archive.org/download/Sherlock_Holmes_1954/S10.mp4
+#EXTINF:1763 tvg-name="The Adventures of Ozzie & Harriet" tvg-chno="235" group-title="03 • SD • Séries" tvg-quality="320p" content-type="video",The Adventures of Ozzie & Harriet
+https://archive.org/download/TheAdventuresOfOzzieHarriet_1521/278R_WEEKEND_VACATION.ia.mp4
+#EXTINF:1492 tvg-name="The Beverly Hillbillies - S01E01: The Clampetts Strike Oil (1962)" tvg-chno="236" group-title="03 • SD • Séries" tvg-quality="384p" content-type="video",The Beverly Hillbillies - S01E01: The Clampetts Strike Oil (1962)
 https://archive.org/download/Beverly_Hillbillies_Ep01_The_Clampetts_Strike_Oil/BH01_The_Clampetts_Strike_Oil.mp4
-#EXTINF:6763 tvg-name="The Hands of Orlac (1924) — Part 1" tvg-chno="331" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",The Hands of Orlac (1924) — Part 1
-https://archive.org/download/TheHandsOfOrlac1924/Orlacs.hande.1924.wiene-flv-FlashVideoFormat.mp4
-#EXTINF:6763 tvg-name="The Hands of Orlac (1924) — Part 2" tvg-chno="332" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",The Hands of Orlac (1924) — Part 2
-https://archive.org/download/TheHandsOfOrlac1924/Orlacs.hande.1924.wiene-mkv-MatroskaVideo.mp4
-#EXTINF:6763 tvg-name="The Hands of Orlac (1924) — Part 3" tvg-chno="333" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",The Hands of Orlac (1924) — Part 3
-https://archive.org/download/TheHandsOfOrlac1924/Orlacs.hande.1924.wiene-mov-QuicktimeVideo.mp4
-#EXTINF:6763 tvg-name="The Hands of Orlac (1924) — Part 4" tvg-chno="334" group-title="03 • SD • Séries" tvg-quality="240p" content-type="video",The Hands of Orlac (1924) — Part 4
-https://archive.org/download/TheHandsOfOrlac1924/Orlacs.Hande.1924.Wiene.mp4
-#EXTINF:-1 tvg-name="Classique TV" tvg-chno="335" group-title="03 • SD • Séries ao vivo" tvg-quality="360p",Classique TV
+#EXTINF:4093 tvg-name="The Devil Bat — Part 1" tvg-chno="237" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",The Devil Bat — Part 1
+https://archive.org/download/Devil_Bat_movie/Devil_Bat_512x384.mp4
+#EXTINF:4093 tvg-name="The Devil Bat — Part 2" tvg-chno="238" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",The Devil Bat — Part 2
+https://archive.org/download/Devil_Bat_movie/Devil_Bat_1940.mp4
+#EXTINF:4093 tvg-name="The Devil Bat — Part 3" tvg-chno="239" group-title="03 • SD • Séries" tvg-quality="480p" content-type="video",The Devil Bat — Part 3
+https://archive.org/download/Devil_Bat_movie/Devil_Bat.mp4
+#EXTINF:3140 tvg-name="Why We Fight: Prelude to War — Part 1" tvg-chno="240" group-title="03 • SD • Séries" tvg-quality="540p" content-type="video",Why We Fight: Prelude to War — Part 1
+https://archive.org/download/wwf_prelude_to_war/prelude_to_war.mp4
+#EXTINF:2437 tvg-name="Why We Fight: Prelude to War — Part 2" tvg-chno="241" group-title="03 • SD • Séries" tvg-quality="540p" content-type="video",Why We Fight: Prelude to War — Part 2
+https://archive.org/download/wwf_prelude_to_war/The_Nazis_Strike.mp4
+#EXTINF:-1 tvg-name="Classique TV" tvg-chno="242" group-title="03 • SD • Séries ao vivo" tvg-quality="360p",Classique TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
-#EXTINF:-1 tvg-name="Tv Channel Network" tvg-chno="336" group-title="03 • SD • Séries ao vivo" tvg-quality="240p",Tv Channel Network
-https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8
+#EXTINF:-1 tvg-name="CSI Nova York" tvg-chno="243" group-title="03 • SD • Séries ao vivo" tvg-quality="480p",CSI Nova York
+https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/6aaff44baba16f4fd4fd83b1/bunnycontent_main.m3u8
+#EXTINF:-1 tvg-name="TV Séries" tvg-chno="244" group-title="03 • SD • Séries ao vivo" tvg-quality="360p",TV Séries
+https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
