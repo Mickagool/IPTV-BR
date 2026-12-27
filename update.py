@@ -270,8 +270,8 @@ def config(txt):
 def category(title, group, origin='', url=''):
     t=norm(title)
     g=norm(group)
-    if origin=='extra_movies':return '04 • Filmes'
-    if origin in ('extra_series','extra_series_pt'):return '05 • Séries'
+    if origin.startswith('extra_movies'):return '04 • Filmes'
+    if origin.startswith('extra_series'):return '05 • Séries'
     if origin in ('pe','surubim') or 'pernambuco' in g:
         return '02 • Pernambuco'
     if any(t.startswith(k) for k in ('globo','sbt','record','band','redetv','tvcultura','tvbrasil','gazeta')):
@@ -321,7 +321,7 @@ def expand(items,catalogs):
             if added>=2000:break
             seen.add(url);added+=1
             chosen.append(dict(name=text_field(title),group=category(title,grp,origin,url),src=origin,
-                               url=url,ref=title,vod=urlsplit(url).path.lower().endswith('.mp4') or (origin in ('publicdomain','extra_movies','extra_series','extra_series_pt') and urlsplit(url).path.lower().endswith('.m3u8'))))
+                               url=url,ref=title,vod=urlsplit(url).path.lower().endswith('.mp4') or ((origin=='publicdomain' or origin.startswith(('extra_movies','extra_series'))) and urlsplit(url).path.lower().endswith('.m3u8'))))
     return chosen
 
 def discover_vod(items):
