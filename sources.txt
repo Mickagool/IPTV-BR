@@ -708,3 +708,24 @@ https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/series.m3u
 
 #@ LISTA | extra_series_pt | Séries clássicas PT
 https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/main/catalog/pt/series_classicas_de_tv_dominio_publico.m3u8
+
+#@ LISTA | extra_movies_legal | LegalFree filmes
+https://biskyt.github.io/legalFreeIPTVplaylist/movies.m3u
+
+#@ LISTA | extra_series_legal | LegalFree séries
+https://biskyt.github.io/legalFreeIPTVplaylist/series.m3u
+
+#@ LISTA | extra_movies_nexus | Nexus filmes
+https://dearbulut.github.io/iptv/playlists/vod/movies.m3u
+
+#@ LISTA | extra_series_nexus | Nexus séries
+https://dearbulut.github.io/iptv/playlists/vod/series.m3u
+
+#@ LISTA | extra_movies_nexonic | Nexonic filmes
+https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/movies.m3u
+
+#@ LISTA | extra_series_nexonic | Nexonic séries
+https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/series.m3u
+
+#@ LISTA | extra_runtime | Runtime Brasil
+https://raw.githubusercontent.com/josemtocco/m3u-fast-br/main/playlists/runtime-tv.m3u
