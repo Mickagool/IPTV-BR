@@ -3675,3 +3675,339 @@ https://gist.githubusercontent.com/theindius/1659e0832e1dab60a0f12ee73c0451de/ra
 https://gist.githubusercontent.com/tricolorpaulista/aab8e2f3e7d146752ac81870f26f4722/raw/Cinema.m3u
 #EXTINF:-1 tvg-name="WellisonFreitas (listavip.m3u)" tvg-chno="1838" group-title="Listas externas",WellisonFreitas (listavip.m3u)
 https://gist.githubusercontent.com/WellisonFreitas/2837881f9d27b1d68844a3a3959108a5/raw/listavip.m3u
+# Seleção automática com amostra de mídia
+#EXTINF:-1 tvg-name="Adrenalina Pura TV Halloween" tvg-chno="1839" group-title="03 • Filmes ao vivo" tvg-quality="1080p",Adrenalina Pura TV Halloween
+https://amg00740-sofa-amg00740c15-tcl-us-8747.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Bora Filmes" tvg-chno="1840" group-title="03 • Filmes ao vivo" tvg-quality="1080p",Bora Filmes
+https://origin-fast.b-cdn.net/BORAFILMES_FAST/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
+#EXTINF:-1 tvg-name="CANAL BSTV" tvg-chno="1841" group-title="03 • Filmes ao vivo" tvg-quality="720p",CANAL BSTV
+https://br5093.streamingdevideo.com.br/bstv/bstv/playlist.m3u8
+#EXTINF:-1 tvg-name="COMEDY CLUB" tvg-chno="1842" group-title="03 • Filmes ao vivo" tvg-quality="720p",COMEDY CLUB
+https://video11.logicahost.com.br/comedyclub/comedyclub/playlist.m3u8
+#EXTINF:-1 tvg-name="Crime e Investigação" tvg-chno="1843" group-title="03 • Filmes ao vivo" tvg-quality="720p",Crime e Investigação
+https://d3rciv7av2te5a.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/master.m3u8?ads.xumo_channelId=88889430
+#EXTINF:-1 tvg-name="Entretendo" tvg-chno="1844" group-title="03 • Filmes ao vivo" tvg-quality="1080p",Entretendo
+https://origin-fast.b-cdn.net/ENTRETENDO_FAST/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
+#EXTINF:-1 tvg-name="Film Action" tvg-chno="1845" group-title="03 • Filmes ao vivo" tvg-quality="1080p",Film Action
+https://origin-fast.b-cdn.net/FILM_ACTION/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
+#EXTINF:-1 tvg-name="Film Emotion" tvg-chno="1846" group-title="03 • Filmes ao vivo" tvg-quality="1080p",Film Emotion
+https://origin-fast.b-cdn.net/FILM_EMOTION/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
+#EXTINF:-1 tvg-name="Film Family" tvg-chno="1847" group-title="03 • Filmes ao vivo" tvg-quality="1080p",Film Family
+https://origin-fast.b-cdn.net/FILM_FAMILY/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
+#EXTINF:-1 tvg-name="Film Plus • Família" tvg-chno="1848" group-title="03 • Filmes ao vivo" tvg-quality="1080p",Film Plus • Família
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ad9587541ca94b08aefe8b63f11537fa/playlist.m3u8
+#EXTINF:-1 tvg-name="Film Plus Family SSAI" tvg-chno="1849" group-title="03 • Filmes ao vivo" tvg-quality="1080p",Film Plus Family SSAI
+https://ssai.nxtv.com.br/c/film-family/v00000001000000001231a4c94614e203/playlist.m3u8?app_id=1&app_name=soplay&user_Id=1078638
+#EXTINF:-1 tvg-name="LAVRAS CE TV WEB" tvg-chno="1850" group-title="03 • Filmes ao vivo" tvg-quality="720p",LAVRAS CE TV WEB
+https://stmv1.srvif.com/lavrastv/lavrastv/playlist.m3u8
+#EXTINF:-1 tvg-name="MOVIESPHERE BRAZIL" tvg-chno="1851" group-title="03 • Filmes ao vivo" tvg-quality="1080p",MOVIESPHERE BRAZIL
+https://amg00353-amg00353c29-plex-us-3205.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00353-lionsgatetvfast-moviespherebrazil-plexus/playlist.m3u8
+#EXTINF:-1 tvg-name="NOW 80'S" tvg-chno="1852" group-title="03 • Filmes ao vivo" tvg-quality="720p",NOW 80'S
+https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8
+#EXTINF:-1 tvg-name="ORIUNDI TV" tvg-chno="1853" group-title="03 • Filmes ao vivo" tvg-quality="360p",ORIUNDI TV
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
+#EXTINF:-1 tvg-name="OS DETETIVES" tvg-chno="1854" group-title="03 • Filmes ao vivo" tvg-quality="720p",OS DETETIVES
+https://video11.logicahost.com.br/detetives/detetives/playlist.m3u8
+#EXTINF:-1 tvg-name="RBTI MOVIES" tvg-chno="1855" group-title="03 • Filmes ao vivo" tvg-quality="540p",RBTI MOVIES
+https://tv.rbti.tv.br/rbti2/index.m3u8
+#EXTINF:-1 tvg-name="Rede Mundo TV – SP" tvg-chno="1856" group-title="03 • Filmes ao vivo" tvg-quality="720p",Rede Mundo TV – SP
+https://video03.logicahost.com.br/redemundotvsat/redemundotvsat/playlist.m3u8
+#EXTINF:-1 tvg-name="SoPlay Movies" tvg-chno="1857" group-title="03 • Filmes ao vivo" tvg-quality="720p",SoPlay Movies
+https://origin-fast.b-cdn.net/SOPLAY_MOVIES/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
+#EXTINF:-1 tvg-name="SoPlay Policial" tvg-chno="1858" group-title="03 • Filmes ao vivo" tvg-quality="720p",SoPlay Policial
+https://origin-fast.b-cdn.net/SOPLAY_POLICIAL/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
+#EXTINF:-1 tvg-name="SoPlay Western" tvg-chno="1859" group-title="03 • Filmes ao vivo" tvg-quality="720p",SoPlay Western
+https://origin-fast.b-cdn.net/SOPLAY_WESTERN/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
+#EXTINF:-1 tvg-name="todas em espanhol" tvg-chno="1860" group-title="03 • Filmes ao vivo" tvg-quality="1080p",todas em espanhol
+https://amc-amcespanol-1-us.plex.wurl.tv/4300.m3u8
+#EXTINF:-1 tvg-name="TV Carioca Internacional" tvg-chno="1861" group-title="03 • Filmes ao vivo" tvg-quality="720p",TV Carioca Internacional
+https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/main_stream.m3u8
+#EXTINF:-1 tvg-name="Tvcei" tvg-chno="1862" group-title="03 • Filmes ao vivo" tvg-quality="480p",Tvcei
+https://stmv5.samcast.com.br/volmir9123/volmir9123/playlist.m3u8
+#EXTINF:-1 tvg-name="TV CIDADE BRASIL" tvg-chno="1863" group-title="03 • Filmes ao vivo" tvg-quality="348p",TV CIDADE BRASIL
+https://stmv2.samcast.com.br/tvcidadebrasil/tvcidadebrasil/playlist.m3u8
+#EXTINF:-1 tvg-name="TV CIDADE NOVA" tvg-chno="1864" group-title="03 • Filmes ao vivo" tvg-quality="320p",TV CIDADE NOVA
+https://stmv1.srvif.com/tvcn/tvcn/playlist.m3u8
+#EXTINF:-1 tvg-name="TV CinePlay" tvg-chno="1865" group-title="03 • Filmes ao vivo" tvg-quality="720p",TV CinePlay
+https://painel.cineplaytv.help/live/live.m3u8
+#EXTINF:-1 tvg-name="TV CNB AMERICAN" tvg-chno="1866" group-title="03 • Filmes ao vivo" tvg-quality="720p",TV CNB AMERICAN
+https://5cf4a2c2512a2.streamlock.net/tvcnbamerican/tvcnbamerican/playlist.m3u8
+#EXTINF:-1 tvg-name="TV CNB ORLANDO" tvg-chno="1867" group-title="03 • Filmes ao vivo" tvg-quality="720p",TV CNB ORLANDO
+https://5cf4a2c2512a2.streamlock.net/tvcnb/tvcnb/playlist.m3u8
+#EXTINF:-1 tvg-name="TVC Pará" tvg-chno="1868" group-title="03 • Filmes ao vivo" tvg-quality="720p",TVC Pará
+https://srt01.logicahost.com.br/tvcbelem/index.m3u8
+#EXTINF:-1 tvg-name="TV DA QUEBRADA" tvg-chno="1869" group-title="03 • Filmes ao vivo" tvg-quality="720p",TV DA QUEBRADA
+https://cdn-tiva-stmv2-samcast-com-br.soultv.com.br/davi2252/davi2252/playlist.m3u8
+#EXTINF:-1 tvg-name="TV J.SID" tvg-chno="1870" group-title="03 • Filmes ao vivo" tvg-quality="360p",TV J.SID
+https://video05.logicahost.com.br/tvjsid/tvjsid/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Megacine" tvg-chno="1871" group-title="03 • Filmes ao vivo" tvg-quality="1080p",TV Megacine
+https://cnn.hostlagarto.com/megacinetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Tv Miura" tvg-chno="1872" group-title="03 • Filmes ao vivo" tvg-quality="576p",Tv Miura
+https://strv.servidordosdeuses.com/tvmiura/tvmiura/playlist.m3u8
+#EXTINF:-1 tvg-name="TV MZ" tvg-chno="1873" group-title="03 • Filmes ao vivo" tvg-quality="720p",TV MZ
+https://stmv4.voxtvhd.com.br/tvmz/tvmz/playlist.m3u8
+#EXTINF:-1 tvg-name="TVNA filmes" tvg-chno="1874" group-title="03 • Filmes ao vivo" tvg-quality="720p",TVNA filmes
+https://stmv6.voxtvhd.com.br/tvnafilmes/tvnafilmes/playlist.m3u8
+#EXTINF:-1 tvg-name="TV One" tvg-chno="1875" group-title="03 • Filmes ao vivo" tvg-quality="720p",TV One
+https://video02.logicahost.com.br/tvone/tvone/main_stream.m3u8
+#EXTINF:-1 tvg-name="TV SANTA" tvg-chno="1876" group-title="03 • Filmes ao vivo" tvg-quality="1080p",TV SANTA
+https://video04.logicahost.com.br/tvsanta/tvsanta/playlist.m3u8
+#EXTINF:-1 tvg-name="TV VARGEM" tvg-chno="1877" group-title="03 • Filmes ao vivo" tvg-quality="360p",TV VARGEM
+https://video01.brascast.com/marilia2344/marilia2344/playlist.m3u8
+#EXTINF:-1 tvg-name="Tv Web Sul Bahia" tvg-chno="1878" group-title="03 • Filmes ao vivo" tvg-quality="360p",Tv Web Sul Bahia
+https://a.cdni.live/radiomultimidia/radiomultimidia/playlist.m3u8
+#EXTINF:-1 tvg-name="VAMBORA CHANNEL" tvg-chno="1879" group-title="03 • Filmes ao vivo" tvg-quality="720p",VAMBORA CHANNEL
+https://video07.logicahost.com.br/vamborachannel/vamborachannel/playlist.m3u8
+#EXTINF:-1 tvg-name="VIA MORENA" tvg-chno="1880" group-title="03 • Filmes ao vivo" tvg-quality="720p",VIA MORENA
+https://video01.logicahost.com.br/viamorena01/viamorena01/playlist.m3u8
+#EXTINF:-1 tvg-name="Vivax" tvg-chno="1881" group-title="03 • Filmes ao vivo" tvg-quality="720p",Vivax
+https://cdn-tiva-video11-logicahost-com-br.soultv.com.br/redevivaxtv/redevivaxtv/playlist.m3u8
+#EXTINF:-1 tvg-name="Western Bound" tvg-chno="1882" group-title="03 • Filmes ao vivo" tvg-quality="1080p",Western Bound
+https://origin-fast.b-cdn.net/WESTERN_BOUND/index.m3u8?app_id=1&app_name=soplay&user_Id=1078638
+#EXTINF:-1 tvg-name="CANAL S+" tvg-chno="1883" group-title="04 • Séries e novelas ao vivo" tvg-quality="480p",CANAL S+
+https://srv3.zcast.com.br/canals7144/canals7144/playlist.m3u8
+#EXTINF:-1 tvg-name="Mr. Bean Live Action Ao Vivo" tvg-chno="1884" group-title="04 • Séries e novelas ao vivo" tvg-quality="720p",Mr. Bean Live Action Ao Vivo
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/720p-vtt/index.m3u8
+#EXTINF:-1 tvg-name="Tlnovelas Latin America" tvg-chno="1885" group-title="04 • Séries e novelas ao vivo" tvg-quality="1080p",Tlnovelas Latin America
+https://streaming.onnethn.com/TELENOVELAS/index.m3u8
+#EXTINF:-1 tvg-name="Todo Novelas ao vivo" tvg-chno="1886" group-title="04 • Séries e novelas ao vivo" tvg-quality="1080p",Todo Novelas ao vivo
+https://dtsszjrztq9ti.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/c72f0932-db44-4e2b-b586-b6d42ee8063a/3.m3u8
+#EXTINF:-1 tvg-name="TVI Portugal" tvg-chno="1887" group-title="04 • Séries e novelas ao vivo" tvg-quality="720p",TVI Portugal
+https://bcknd.xttv.com.br/functions/v1/live/tvi.m3u8
+#EXTINF:-1 tvg-name="Z Nation em Português" tvg-chno="1888" group-title="04 • Séries e novelas ao vivo" tvg-quality="720p",Z Nation em Português
+https://d3rciv7av2te5a.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/master.m3u8?ads.xumo_channelId=88889478
+#EXTINF:4926 tvg-name="40 Days in the Jungle (2024)" tvg-chno="1889" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/40_days_in_the_jungle_thumbnail_16x9_widescreen_bpor_v2.jpg" content-type="video",40 Days in the Jungle (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_3t44vy68/flavorIds/1_2l56wckn,1_jenkz86d,1_mi464xsk/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6948 tvg-name="A Aranha Negra" tvg-chno="1890" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_black_spider_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Aranha Negra
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_9y4pr2z6/flavorIds/1_esj4ny4f,1_y0dn8ymf,1_r2nbbstf/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5581 tvg-name="A Barraca do Medo (2025)" tvg-chno="1891" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/arbor_demon_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Barraca do Medo (2025)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_im1pevbi/flavorIds/1_29fti74b,1_vfmum7d4,1_6zmm4q27/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5202 tvg-name="Abismos (2021)" tvg-chno="1892" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/abismos_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Abismos (2021)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_85ztqefm/flavorIds/1_zx5j0h84,1_h3ha0ti0,1_aihuihfg/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6561 tvg-name="A Estrada 47 (2024)" tvg-chno="1893" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/estrada_47_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Estrada 47 (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_0028nn22/flavorIds/1_chpzt83h,1_z9pixte4,1_n8nm3808,1_rigo5v7v/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6489 tvg-name="A Garota dos Seus Sonhos" tvg-chno="1894" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/met_a_girl_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Garota dos Seus Sonhos
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_l5cgcsxg/flavorIds/1_qijgwerw,1_k1uhy0rs,1_7qc4tvwv/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6844 tvg-name="A Geração do Mal" tvg-chno="1895" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/generation_of_evil_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Geração do Mal
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_1v8s4i8m/flavorIds/1_b3jzgf7e,1_f9jgikde,1_ujv9vdgs/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6938 tvg-name="A Infância de Um Líder (2016)" tvg-chno="1896" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_childhood_of_a_leader_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Infância de Um Líder (2016)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_xp155w9u/flavorIds/1_hfqd9dp1,1_l64m5iic,1_vfq03drp/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6015 tvg-name="A Jovem Bruxa" tvg-chno="1897" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/wildwitch_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Jovem Bruxa
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_hc1gza3z/flavorIds/1_9zgmfia2,1_fgqti0tu,1_5jp4848s/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6259 tvg-name="Amor Incompleto (2024)" tvg-chno="1898" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/t11_incomplete_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Incompleto (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_szaplir1/flavorIds/1_54lv2uhn,1_17a9ozfd,1_4y1o0lrh/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5632 tvg-name="Amor Sem Limites (2019)" tvg-chno="1899" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/heavy_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Sem Limites (2019)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_e1615hvy/flavorIds/1_and6j0c0,1_u8rk4uh0,1_uqf0tbyv/format/applehttp/protocol/https/a.m3u8
+#EXTINF:7105 tvg-name="A Sombra De Stalin (2019)" tvg-chno="1900" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/mr_jones_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Sombra De Stalin (2019)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_q4ufuzls/flavorIds/1_6j67obqe,1_66bpms6n,1_krkbogom/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2375 tvg-name="As Origens do Universo" tvg-chno="1901" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/origins_of_the_universe_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Origens do Universo
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_2d1xpgw9/flavorIds/1_89gh9ocg,1_uqg76v8p,1_xnmwwhje/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6962 tvg-name="Avalanche: Desastre Na Montanha (2019)" tvg-chno="1902" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_climbers_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Avalanche: Desastre Na Montanha (2019)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_h8jj9vd7/flavorIds/1_nlzaek09,1_v5ui1ek1,1_6g2hqrpx/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6072 tvg-name="Barrabás (2013)" tvg-chno="1903" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/barrabas_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Barrabás (2013)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_kr5vbniv/flavorIds/1_cnr5msx6,1_qiyw717m,1_t46hlrte/format/applehttp/protocol/https/a.m3u8
+#EXTINF:7102 tvg-name="Carol (2015)" tvg-chno="1904" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/carol_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Carol (2015)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_oya9flpy/flavorIds/1_e9mtl4o7,1_j2stlbqo,1_4vqn3n9n/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6835 tvg-name="Cartas para Deus (2024)" tvg-chno="1905" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/letters_to_god_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Cartas para Deus (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_cprzbaim/flavorIds/1_p7ev45bt,1_xlsna5qc,1_vw1uzc9y,1_os9s5ug6/format/applehttp/protocol/https/a.m3u8
+#EXTINF:7525 tvg-name="Conspiração e Poder (2024)" tvg-chno="1906" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/truth_thumbnail_16x9_widescreen_bpor_0.jpg" content-type="video",Conspiração e Poder (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ddak5qcq/flavorIds/1_4za7wnkf,1_opq6zcs4,1_tg59hbrj/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5201 tvg-name="Construindo Um Lar (2024)" tvg-chno="1907" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/christmas_comes_home_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Construindo Um Lar (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_6p2076fo/flavorIds/1_6y0odfvo,1_jl5defg6,1_iq1yfy01,1_li6frrtf/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5447 tvg-name="Criado Igual (2024)" tvg-chno="1908" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/created_equal_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Criado Igual (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_pa57txc7/flavorIds/1_icjhy5wc,1_5fskmfzm,1_gzzsv5km/format/applehttp/protocol/https/a.m3u8
+#EXTINF:6257 tvg-name="De Coração Partido (2024)" tvg-chno="1909" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/like_dandelion_dust_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",De Coração Partido (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_yyigahjy/flavorIds/1_4ptjlx39,1_tlq3n0hk,1_lrpuk4mk/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5712 tvg-name="Deixados para Trás II: Comando Tribulação (2024)" tvg-chno="1910" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/left_behind_2_thumbnail_16x9_widescreen_br.jpg" content-type="video",Deixados para Trás II: Comando Tribulação (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_3hmkhp2r/flavorIds/1_5fitt6np,1_i9cfvtft,1_xf49vul9,1_7xifgazb/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5723 tvg-name="Deixados para Trás III: Mundo em Guerra (2024)" tvg-chno="1911" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/left_behind_3_thumbnail_16x9_widescreen_br_v2.jpg" content-type="video",Deixados para Trás III: Mundo em Guerra (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_0d9s5nn2/flavorIds/1_2a6a2h8a,1_11jeoemx,1_v2n81fo8,1_ynsxtd3i/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5990 tvg-name="Deixados para Trás: O filme (2024)" tvg-chno="1912" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/left_behind_thumbnail_16x9_widescreen_br_v2.jpg" content-type="video",Deixados para Trás: O filme (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_efjsjd1x/flavorIds/1_zap2fpld,1_ubiu9neq,1_szcd03z8,1_sdpdapcf/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5118 tvg-name="De Repente O Amor Acontece (2024)" tvg-chno="1913" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/chocolate_covered_christmas_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",De Repente O Amor Acontece (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_g0j9f2vh/flavorIds/1_k7t4nz2x,1_83ktfmga,1_13x9jz20,1_dbpu69sy/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5703 tvg-name="Desafiando a Vida (2024)" tvg-chno="1914" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/challenger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Desafiando a Vida (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_6bufaxe4/flavorIds/1_7e7x4t3y,1_4phqxde4,1_ykz1yacl/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5820 tvg-name="Desejos Passageiros (2020)" tvg-chno="1915" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/lost_girls_and_love_hotels_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Desejos Passageiros (2020)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_n1iki9kb/flavorIds/1_pm5lnec9,1_8lutzwk9,1_9l60keyu/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5457 tvg-name="Encontrando o Amor em Nebraska (2024)" tvg-chno="1916" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/love_finds_you_in_valentine_thumbnail_16x9_widescreen_br.jpg" content-type="video",Encontrando o Amor em Nebraska (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_gvk8tl48/flavorIds/1_ofz51bh7,1_z5phnmb5,1_4udp29x1,1_z8dh4z56/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5408 tvg-name="Entre o Amor e a Fama (2024)" tvg-chno="1917" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/runaway_romance_thumbnail_16x9_widescreen_br.jpg" content-type="video",Entre o Amor e a Fama (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_zljanaq7/flavorIds/1_0g0k2wsu,1_4c81tqko,1_d3781732,1_pm4uudbn/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5125 tvg-name="Epiphany: Amor e Perdão (2024)" tvg-chno="1918" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/epiphany_thumbnail_16x9_widescreen_br.jpg" content-type="video",Epiphany: Amor e Perdão (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_zltjdad1/flavorIds/1_n7k8qkse,1_32v11ti9,1_2j8v361c,1_fjoi4h0m/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5210 tvg-name="Estuários (2016)" tvg-chno="1919" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/esteros_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Estuários (2016)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_laecv289/flavorIds/1_pjy68l6f,1_ql4g580u,1_rkwxq3pg/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5244 tvg-name="Hector (2024)" tvg-chno="1920" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/hector_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Hector (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_07c21wdf/flavorIds/1_465hasn9,1_95ugl6qo,1_k40bxfn5,1_iqbsop9r/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5337 tvg-name="Heritage Falls (2016)" tvg-chno="1921" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/heritage_falls_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Heritage Falls (2016)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_bte0o8wq/flavorIds/1_7v4afs9c,1_xnbf9epj,1_7rqr2j9k/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5290 tvg-name="Hora de Recomeçar (2024)" tvg-chno="1922" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/changing_saddles_thumbnail_16x9_widescreen_br.jpg" content-type="video",Hora de Recomeçar (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_qk6oe13v/flavorIds/1_5d8r2sr1,1_bcintbdj,1_hewf2oqx,1_ti0dp6jl/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5185 tvg-name="Inteligência Artificial - Ascensão das Máquinas (2019)" tvg-chno="1923" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/i_rising_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Inteligência Artificial - Ascensão das Máquinas (2019)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_76zqzum0/flavorIds/1_ej057sro,1_x7g9omea,1_1vdez3ls/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5469 tvg-name="Invasão Final (2021)" tvg-chno="1924" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/invasion_final_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Invasão Final (2021)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_oc4w65lz/flavorIds/1_5ao5iy6z,1_71sptic9,1_rdxf9z81/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5134 tvg-name="Not My Life (2011)" tvg-chno="1925" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/not_my_life_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Not My Life (2011)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_k3yb7dco/flavorIds/1_efbmrzej,1_59bg9koy,1_3rgc1zmp/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5045 tvg-name="O Carnaval Campeão (2024)" tvg-chno="1926" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/carnaval_campeao_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Carnaval Campeão (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_3yu8i0cn/flavorIds/1_z6tglclt,1_6dsurp3s,1_mdokfapg,1_n8pw7r79/format/applehttp/protocol/https/a.m3u8
+#EXTINF:5519 tvg-name="Ouro Nazista na Argentina (2024)" tvg-chno="1927" group-title="02 • HD • Filmes" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/nazi_gold_in_argentina_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Ouro Nazista na Argentina (2024)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_qknf5a0x/flavorIds/1_714dr5ll,1_ho8th2tl,1_4ri4juz1/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2683 tvg-name="Acorrentada S01E01" tvg-chno="1928" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/acorralada_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Acorrentada S01E01
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_krwntpz3/flavorIds/1_z8ia4f9x,1_fezvwr4i,1_5bp62g8e/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2821 tvg-name="Acorrentada S01E02" tvg-chno="1929" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/acorralada_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Acorrentada S01E02
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_10a677nb/flavorIds/1_5q4n1jrd,1_8fmug2pr,1_sbegighu/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2597 tvg-name="Acorrentada S01E65" tvg-chno="1930" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/acorralada_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Acorrentada S01E65
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ux46k5ss/flavorIds/1_bkoxm3qk,1_lapmdl4v,1_h2bkwyxa/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2743 tvg-name="Acorrentada S01E66" tvg-chno="1931" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/acorralada_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Acorrentada S01E66
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ij2k6kss/flavorIds/1_kqr41xrh,1_hi0kvzpo,1_cj4wyiw3/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2661 tvg-name="Acorrentada S01E67" tvg-chno="1932" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/acorralada_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Acorrentada S01E67
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_gdgkt8ka/flavorIds/1_q6eebo4n,1_bxpkuqkh,1_z955e7i6/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2733 tvg-name="Acorrentada S01E68" tvg-chno="1933" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/acorralada_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Acorrentada S01E68
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_bt76d7r7/flavorIds/1_nhrraji2,1_ika3vhbx,1_bbuty5e3/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2701 tvg-name="Acorrentada S01E69" tvg-chno="1934" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/acorralada_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Acorrentada S01E69
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ozucq0nz/flavorIds/1_r09zln4s,1_xc51vasf,1_ps5eaxss/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2696 tvg-name="Acorrentada S01E70" tvg-chno="1935" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/acorralada_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Acorrentada S01E70
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_veetypph/flavorIds/1_mpixizvz,1_jyvvw7pi,1_k3gg8epy/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2738 tvg-name="Acorrentada S01E71" tvg-chno="1936" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/acorralada_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Acorrentada S01E71
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_5vbj0kxz/flavorIds/1_651ov9w9,1_gq2dppz1,1_93p6wjvs/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2738 tvg-name="Alma Indomável S01E01" tvg-chno="1937" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/alma_indomable_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Alma Indomável S01E01
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_gs4hfxh5/flavorIds/1_6rnf8v0x,1_yyzey2zv,1_kfqwg8dg/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2699 tvg-name="Alma Indomável S01E02" tvg-chno="1938" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/alma_indomable_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Alma Indomável S01E02
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_pjtu932s/flavorIds/1_vx51l9aa,1_6kq3mvke,1_ytmstvft/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2814 tvg-name="Alma Indomável S01E67" tvg-chno="1939" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/alma_indomable_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Alma Indomável S01E67
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_6arnk9yi/flavorIds/1_5i9rx415,1_goli5afk,1_teok437m/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2648 tvg-name="Alma Indomável S01E68" tvg-chno="1940" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/alma_indomable_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Alma Indomável S01E68
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_b5qe51x8/flavorIds/1_ejp9mcmn,1_vvc1t0u6,1_0359jhxo/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2555 tvg-name="Alma Indomável S01E69" tvg-chno="1941" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/alma_indomable_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Alma Indomável S01E69
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ecatnkkl/flavorIds/1_60yjtn4k,1_w7keq7mh,1_sxbpfaev/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2602 tvg-name="Alma Indomável S01E70" tvg-chno="1942" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/alma_indomable_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Alma Indomável S01E70
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_wrp7odhh/flavorIds/1_z5ay2ji9,1_i21ybsay,1_bqelsipf/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2625 tvg-name="Alma Indomável S01E71" tvg-chno="1943" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/alma_indomable_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Alma Indomável S01E71
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_q7nn2c9u/flavorIds/1_jbrwceks,1_i3gtavxq,1_o2glv37t/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2748 tvg-name="Alma Indomável S01E72" tvg-chno="1944" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/alma_indomable_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Alma Indomável S01E72
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_alq7g6qd/flavorIds/1_j7i0rq6q,1_746rtbmv,1_stjpwxyb/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2646 tvg-name="Alma Indomável S01E73" tvg-chno="1945" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/alma_indomable_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Alma Indomável S01E73
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_gi8btzs4/flavorIds/1_i5salhoz,1_7pr2vriy,1_kn7uegle/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="América Artesanal S01E01 - Carteiras de Couro Guitarras e Sapatos" tvg-chno="1946" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/handcrafted_america_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",América Artesanal S01E01 - Carteiras de Couro Guitarras e Sapatos
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_07u2qepe/flavorIds/1_b6cehd5s,1_dqh9g7wu,1_1gum5yeu/format/applehttp/protocol/https/a.m3u8
+#EXTINF:3102 tvg-name="Amor Secreto S01E01" tvg-chno="1947" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E01
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ypcy9pwb/flavorIds/1_3yyktatp,1_5nx4z25f,1_wxyc5ch0/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2686 tvg-name="Amor Secreto S01E66" tvg-chno="1948" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E66
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_2rlr0lyn/flavorIds/1_u3avtofq,1_8nvfr1vf,1_k1wwxey9/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2565 tvg-name="Amor Secreto S01E67" tvg-chno="1949" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E67
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_6jxpyl1s/flavorIds/1_8wwklx1h,1_2nh5ofxh,1_t9qa7w8a/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2716 tvg-name="Amor Secreto S01E68" tvg-chno="1950" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E68
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_q6l6nkzb/flavorIds/1_nuoo4cpy,1_ht92skzd,1_58twxen8/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2697 tvg-name="Amor Secreto S01E69" tvg-chno="1951" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E69
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_itb0uknb/flavorIds/1_ml036sbr,1_d2iv1mcw,1_7ogm8ma4/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2587 tvg-name="Amor Secreto S01E70" tvg-chno="1952" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E70
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_mf18mrci/flavorIds/1_or7u6o2c,1_550sljx2,1_5s3uzkfm/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2673 tvg-name="Amor Secreto S01E71" tvg-chno="1953" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/amor_secreto_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Amor Secreto S01E71
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_vk4f7n9w/flavorIds/1_w3oztykv,1_j43kqnz4,1_rwzxuk8v/format/applehttp/protocol/https/a.m3u8
+#EXTINF:3007 tvg-name="A Mulher Perfeita S01E01" tvg-chno="1954" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/la_mujer_perfecta_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Mulher Perfeita S01E01
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_fvw3ax3g/flavorIds/1_bbyaurv6,1_nz3et34o,1_jb5i2393/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2691 tvg-name="A Mulher Perfeita S01E02" tvg-chno="1955" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/la_mujer_perfecta_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Mulher Perfeita S01E02
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_teqvbkb5/flavorIds/1_t4bjchlq,1_pd8iiyrm,1_y294ijfj/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2918 tvg-name="A Mulher Perfeita S01E65" tvg-chno="1956" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/la_mujer_perfecta_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Mulher Perfeita S01E65
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_r3y72czm/flavorIds/1_zzhzrjmc,1_o0s4te2l,1_vso8oq3m/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2781 tvg-name="A Mulher Perfeita S01E66" tvg-chno="1957" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/la_mujer_perfecta_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Mulher Perfeita S01E66
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_pq14zg91/flavorIds/1_4ngyqabv,1_kquj222u,1_atw2ipps/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2683 tvg-name="A Mulher Perfeita S01E67" tvg-chno="1958" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/la_mujer_perfecta_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Mulher Perfeita S01E67
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_kkwhv6u0/flavorIds/1_tcqe45rn,1_gonxgyf3,1_3t5do7eu/format/applehttp/protocol/https/a.m3u8
+#EXTINF:3022 tvg-name="A Mulher Perfeita S01E68" tvg-chno="1959" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/la_mujer_perfecta_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Mulher Perfeita S01E68
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_8x6s56m0/flavorIds/1_lq8ymo2m,1_cocde6p7,1_yopb05jt/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2897 tvg-name="A Mulher Perfeita S01E69" tvg-chno="1960" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/la_mujer_perfecta_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Mulher Perfeita S01E69
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_zj74rpzn/flavorIds/1_7e78xu2o,1_2htvjtgh,1_f6ng93k8/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2881 tvg-name="A Mulher Perfeita S01E70" tvg-chno="1961" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/la_mujer_perfecta_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Mulher Perfeita S01E70
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_bgx2nrzu/flavorIds/1_bm663c2k,1_botnxpww,1_qoxj52j5/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2872 tvg-name="A Mulher Perfeita S01E71" tvg-chno="1962" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/la_mujer_perfecta_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",A Mulher Perfeita S01E71
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ztnksfkb/flavorIds/1_o7wifmxx,1_78ew7h8p,1_aall6edh/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="As Grandes Histórias de Jim Bridger S01E01 - Eles Me Mataram" tvg-chno="1963" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_tall_tales_of_jim_bridger_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",As Grandes Histórias de Jim Bridger S01E01 - Eles Me Mataram
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_8epgq3ty/flavorIds/1_ujf540se,1_0vf99ww4,1_h22nh9wv/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2735 tvg-name="Blue Ridge: A Série S01E01 - Piloto" tvg-chno="1964" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/blue_ridge_the_series_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Blue Ridge: A Série S01E01 - Piloto
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_3kxg7sep/flavorIds/1_3b0ltraw,1_kiz7g7so,1_8jijxha9/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1431 tvg-name="Buscando Buskers - Carolina Zingler" tvg-chno="1965" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/buscando_buskers_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Buscando Buskers - Carolina Zingler
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_xyt380k6/flavorIds/1_9ccpccrm,1_z09jx1yk,1_xubcr28e/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1296 tvg-name="Devorando a América S01E01 - Georgia" tvg-chno="1966" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/state_plate_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Devorando a América S01E01 - Georgia
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_6scjiftr/flavorIds/1_agctccb8,1_dnnlfaqx,1_qlhux5h7/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1319 tvg-name="Double Dragon S01E01 - A Queda da Sombra" tvg-chno="1967" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/double_dragon_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Double Dragon S01E01 - A Queda da Sombra
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_jvydfez5/flavorIds/1_1tsqo6vw,1_25eijq2d,1_lzg0svb1/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2586 tvg-name="Elkhorn S01E01 - O Novato" tvg-chno="1968" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/elkhorn_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Elkhorn S01E01 - O Novato
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_40k1122h/flavorIds/1_kociqrck,1_fpymjj94,1_fjvlk1gq/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2943 tvg-name="Gata Selvagem S01E01" tvg-chno="1969" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://cfvod.kaltura.com/p/513551/sp/51355100/thumbnail/entry_id/1_4eomy2t9/version/0/vid_sec/981/width/366/height/206/type/3/a.jpg" content-type="video",Gata Selvagem S01E01
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_4eomy2t9/flavorIds/1_5h8qga7m,1_46lw7vp2,1_seakod8p/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2674 tvg-name="Gata Selvagem S01E65" tvg-chno="1970" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://cfvod.kaltura.com/p/513551/sp/51355100/thumbnail/entry_id/1_rjxb96gv/version/0/vid_sec/892/width/366/height/206/type/3/a.jpg" content-type="video",Gata Selvagem S01E65
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_rjxb96gv/flavorIds/1_cgo0xgrx,1_ybzj9yuz,1_oshndfsm/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2641 tvg-name="Gata Selvagem S01E66" tvg-chno="1971" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://cfvod.kaltura.com/p/513551/sp/51355100/thumbnail/entry_id/1_4peqy8c0/version/0/vid_sec/881/width/366/height/206/type/3/a.jpg" content-type="video",Gata Selvagem S01E66
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_4peqy8c0/flavorIds/1_ms6teuzv,1_7q24opuo,1_5ctj4mmj/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2682 tvg-name="Gata Selvagem S01E67" tvg-chno="1972" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://cfvod.kaltura.com/p/513551/sp/51355100/thumbnail/entry_id/1_9so4i9gx/version/0/vid_sec/894/width/366/height/206/type/3/a.jpg" content-type="video",Gata Selvagem S01E67
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_9so4i9gx/flavorIds/1_3cduzl1y,1_d9g5r2de,1_nwwscpx0/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2668 tvg-name="Gata Selvagem S01E68" tvg-chno="1973" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://cfvod.kaltura.com/p/513551/sp/51355100/thumbnail/entry_id/1_9ino17sn/version/0/vid_sec/890/width/366/height/206/type/3/a.jpg" content-type="video",Gata Selvagem S01E68
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_9ino17sn/flavorIds/1_fawj1jgo,1_v0lbtwfr,1_fxad5pit/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2667 tvg-name="Gata Selvagem S01E69" tvg-chno="1974" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://cfvod.kaltura.com/p/513551/sp/51355100/thumbnail/entry_id/1_rb927ht8/version/0/vid_sec/889/width/366/height/206/type/3/a.jpg" content-type="video",Gata Selvagem S01E69
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_rb927ht8/flavorIds/1_p49dd9o4,1_xfwmlceg,1_lsayubn1/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2732 tvg-name="Gata Selvagem S01E70" tvg-chno="1975" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://cfvod.kaltura.com/p/513551/sp/51355100/thumbnail/entry_id/1_9hocy5k5/version/0/vid_sec/911/width/366/height/206/type/3/a.jpg" content-type="video",Gata Selvagem S01E70
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_9hocy5k5/flavorIds/1_9wnt9art,1_rvu6fxtm,1_skrwakci/format/applehttp/protocol/https/a.m3u8
+#EXTINF:3842 tvg-name="Jacob's Cross S01E01" tvg-chno="1976" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/jacobs_cross_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Jacob's Cross S01E01
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_yj2ub8xh/flavorIds/1_v8mivrsj,1_gzx27f0g,1_hcvo5yaj/format/applehttp/protocol/https/a.m3u8
+#EXTINF:3194 tvg-name="O Amor Está Por Aí S01E01" tvg-chno="1977" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/voltea_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Amor Está Por Aí S01E01
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_nfugtyta/flavorIds/1_thu9qxs1,1_v35jar4p,1_6bn7qgq8/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2751 tvg-name="O Amor Está Por Aí S01E65" tvg-chno="1978" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/voltea_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Amor Está Por Aí S01E65
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_bdrinh0r/flavorIds/1_4wf0umw8,1_iw3dfgm9,1_u9bqqga3/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2771 tvg-name="O Amor Está Por Aí S01E66" tvg-chno="1979" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/voltea_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Amor Está Por Aí S01E66
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_1tyam18q/flavorIds/1_osm24fm7,1_1vq7o3ri,1_8qtp3972/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2725 tvg-name="O Amor Está Por Aí S01E67" tvg-chno="1980" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/voltea_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Amor Está Por Aí S01E67
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_oc6gfsoh/flavorIds/1_kz4foltg,1_m8jai1x4,1_obere14u/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2725 tvg-name="O Amor Está Por Aí S01E68" tvg-chno="1981" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/voltea_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Amor Está Por Aí S01E68
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_pawtfpf6/flavorIds/1_yzl7dj4e,1_cyvti22o,1_00vd94k4/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2759 tvg-name="O Amor Está Por Aí S01E69" tvg-chno="1982" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/voltea_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Amor Está Por Aí S01E69
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_xfc4ezi2/flavorIds/1_gyoye9sq,1_qd9w1ici,1_gggtgjan/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2777 tvg-name="O Amor Está Por Aí S01E70" tvg-chno="1983" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/voltea_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Amor Está Por Aí S01E70
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ks0p9xkw/flavorIds/1_t5gbtnt9,1_nxyao028,1_uu7kj12h/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2586 tvg-name="O Jeito Cowboy: Alabama S01E01 - Bubba Cody e Booger" tvg-chno="1984" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img3.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/the_cowboy_way_alabama_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",O Jeito Cowboy: Alabama S01E01 - Bubba Cody e Booger
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_t514mw4d/flavorIds/1_jsvujkyl,1_qzubc5n5,1_yum9jsun/format/applehttp/protocol/https/a.m3u8
+#EXTINF:3471 tvg-name="Para Te Ver Melhor S01E01" tvg-chno="1985" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/para_verte_mejor_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Para Te Ver Melhor S01E01
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_mk4n444h/flavorIds/1_bb1wylzk,1_ydjamoj6,1_31uhjgod/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2725 tvg-name="Para Te Ver Melhor S01E65" tvg-chno="1986" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/para_verte_mejor_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Para Te Ver Melhor S01E65
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_yr9ajoub/flavorIds/1_7h9zu5hd,1_a82ikrqf,1_d0mthp33/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2845 tvg-name="Para Te Ver Melhor S01E66" tvg-chno="1987" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/para_verte_mejor_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Para Te Ver Melhor S01E66
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_wfghi5y2/flavorIds/1_ux1xefru,1_r1767et9,1_anczseeu/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2868 tvg-name="Para Te Ver Melhor S01E67" tvg-chno="1988" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/para_verte_mejor_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Para Te Ver Melhor S01E67
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ohzza2fd/flavorIds/1_h6j4rai8,1_y5xitrl1,1_tty238a6/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2583 tvg-name="Para Te Ver Melhor S01E68" tvg-chno="1989" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/para_verte_mejor_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Para Te Ver Melhor S01E68
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_g6q3wz8b/flavorIds/1_llkb2t9z,1_gujcpivc,1_a88fjb60/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2869 tvg-name="Para Te Ver Melhor S01E69" tvg-chno="1990" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/para_verte_mejor_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Para Te Ver Melhor S01E69
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_w87i3nuy/flavorIds/1_m7k7k5a0,1_1t26e0qs,1_ae2fvkrj/format/applehttp/protocol/https/a.m3u8
+#EXTINF:2767 tvg-name="Para Te Ver Melhor S01E70" tvg-chno="1991" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/para_verte_mejor_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Para Te Ver Melhor S01E70
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_ff75am47/flavorIds/1_heueaxc4,1_lh3mnov4,1_c14wsir5/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1478 tvg-name="Pintando 7 com Gaspar S01E01" tvg-chno="1992" group-title="02 • HD • Séries" tvg-quality="720p" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/pintando_7_com_gaspar_s1_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Pintando 7 com Gaspar S01E01
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_nr44wwaz/flavorIds/1_thne8q7w,1_2h2awgu8,1_ankbo4il/format/applehttp/protocol/https/a.m3u8
+#EXTINF:3870 tvg-name="Clearing the Range (1931)" tvg-chno="1993" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/ClearingtheRange" content-type="video",Clearing the Range (1931)
+https://archive.org/download/ClearingtheRange/ClearingtheRange.mp4
+#EXTINF:3399 tvg-name="Code of the Cactus (1939)" tvg-chno="1994" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/code_of_the_cactus" content-type="video",Code of the Cactus (1939)
+https://archive.org/download/code_of_the_cactus/code_of_the_cactus.mp4
+#EXTINF:3364 tvg-name="Colorado (1940)" tvg-chno="1995" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/Colorado_" content-type="video",Colorado (1940)
+https://archive.org/download/Colorado_/Colorado.mp4
+#EXTINF:4008 tvg-name="Colorado Sundown (1952)" tvg-chno="1996" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/ColoradoSundown" content-type="video",Colorado Sundown (1952)
+https://archive.org/download/ColoradoSundown/ColoradoSundown.mp4
+#EXTINF:3188 tvg-name="Come on Cowboys (1937)" tvg-chno="1997" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/ComeOnCowboys" content-type="video",Come on Cowboys (1937)
+https://archive.org/download/ComeOnCowboys/ComeOnCowboys.mp4
+#EXTINF:3086 tvg-name="Cowboy and the Senorita (1944)" tvg-chno="1998" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/CowboyAndTheSenorita" content-type="video",Cowboy and the Senorita (1944)
+https://archive.org/download/CowboyAndTheSenorita/CowboyAndTheSenorita.mp4
+#EXTINF:3760 tvg-name="Cowboy Counsellor (1932)" tvg-chno="1999" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/cowboy_counsellor" content-type="video",Cowboy Counsellor (1932)
+https://archive.org/download/cowboy_counsellor/cowboy_counsellor.mp4
+#EXTINF:3231 tvg-name="Cowboy from Sundown (1940)" tvg-chno="2000" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/Cowboy_from_Sundown" content-type="video",Cowboy from Sundown (1940)
+https://archive.org/download/Cowboy_from_Sundown/Cowboy_from_Sundown_1940.mp4
+#EXTINF:3268 tvg-name="Cowboy Holiday (1935)" tvg-chno="2001" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/cowboy_holiday" content-type="video",Cowboy Holiday (1935)
+https://archive.org/download/cowboy_holiday/cowboy_holiday.mp4
+#EXTINF:3184 tvg-name="Days of Jesse James (1939)" tvg-chno="2002" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/DaysOfJesseJames" content-type="video",Days of Jesse James (1939)
+https://archive.org/download/DaysOfJesseJames/DaysOfJesseJames.mp4
+#EXTINF:3735 tvg-name="Down the Wyoming Trail (1939)" tvg-chno="2003" group-title="03 • SD • Filmes" tvg-quality="480p" tvg-logo="https://archive.org/services/img/DowntheWyomingTrail" content-type="video",Down the Wyoming Trail (1939)
+https://archive.org/download/DowntheWyomingTrail/DowntheWyomingTrail.mp4
+#EXTINF:4969 tvg-name="Infidelidade (2019)" tvg-chno="2004" group-title="03 • SD • Filmes" tvg-quality="540p" tvg-logo="https://img2.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/an_affair_to_die_for_thumbnail_16x9_widescreen_bpor.jpg" content-type="video",Infidelidade (2019)
+https://cfvod.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_05ys5bbi/flavorIds/1_qdwhv04n,1_gamic3nf/format/applehttp/protocol/https/a.m3u8
+#EXTINF:1604 tvg-name="Cisco Kid S01E01 - Cisco Kid" tvg-chno="2005" group-title="03 • SD • Séries" tvg-quality="432p" tvg-logo="https://archive.org/services/img/cisco-kid-s-01-e-08-convict-story" content-type="video",Cisco Kid S01E01 - Cisco Kid
+https://archive.org/download/cisco-kid-s-01-e-08-convict-story/Cisco%20Kid_S01E08_Convict%20Story.ia.mp4
+# Fim da seleção automática
