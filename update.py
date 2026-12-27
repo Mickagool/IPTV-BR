@@ -257,6 +257,34 @@ def config(txt):
     if meta:raise ValueError('Última marcação sem URL')
     return sources,items
 
+def category(title, group, origin='', url=''):
+    t=norm(title)
+    g=norm(group)
+    if origin in ('pe','surubim') or 'pernambuco' in g:
+        return '02 • Pernambuco'
+    if any(t.startswith(k) for k in ('globo','sbt','record','band','redetv','tvcultura','tvbrasil','gazeta')):
+        return '01 • TV aberta'
+    for keys,label in [
+        (('anime','animacao','cartoon','kids','infantil'),'06 • Animes e infantil'),
+        (('movie','filme','cinema'),'04 • Filmes'),
+        (('series','serie','sitcom'),'05 • Séries'),
+        (('sport','esporte'),'07 • Esportes'),
+        (('news','noticia','jornalismo'),'08 • Notícias'),
+        (('document','nature','educa'),'09 • Documentários e educação'),
+        (('music','musica'),'10 • Música'),
+        (('relig','faith'),'11 • Religiosos'),
+        (('general','regional','local','aberta'),'03 • TV regional')]:
+        if any(k in g for k in keys):return label
+    return '12 • Entretenimento e outros'
+
+def channel_order(x):
+    t=norm(x['name'])
+    g=x['group']
+    if not x.get('vod') and any(t.startswith(k) for k in ('globo','sbt','record','band','redetv','tvcultura','tvbrasil')):
+        rank=next(i for i,k in enumerate(('globo','sbt','record','band','redetv','tvcultura','tvbrasil')) if t.startswith(k))
+        return (0,rank,t)
+    return (1,g,t)
+
 def expand(items,catalogs):
     """Aceita mudanças de caminho no mesmo host e conserva os links testados como reserva."""
     rows=defaultdict(list)
@@ -274,13 +302,13 @@ def expand(items,catalogs):
             seen.add(item['url']);chosen.append(item)
     # Fontes extras são opcionais e entram somente se adicionadas pelo dono do arquivo.
     for origin,listed in catalogs.items():
-        if not origin.startswith('extra'):continue
+        if not (origin.startswith('extra') or origin in {'plutobr','pe','surubim','plutoalt','publicdomain','iptvcom','iptvlegal','rw1986'}):continue
         added=0
         for title,url,grp in listed:
             if url in seen or not title:continue
-            if added>=100:break
+            if added>=2000:break
             seen.add(url);added+=1
-            chosen.append(dict(name=text_field(title),group='Extras • '+text_field(grp or 'TV'),src=origin,
+            chosen.append(dict(name=text_field(title),group=category(title,grp,origin,url),src=origin,
                                url=url,ref=title,vod=urlsplit(url).path.lower().endswith('.mp4')))
     return chosen
 
@@ -326,7 +354,7 @@ def select(rows):
         key=(bool(x.get('vod')),norm(x['name']))
         if not key[1] or x['url'] in seen or key in names:continue
         out.append(x);seen.add(x['url']);names.add(key)
-    return sorted(out,key=lambda x:x['group'])
+    return sorted(out,key=channel_order)
 
 def write_safe(path,data):
     tmp=path.with_suffix(path.suffix+'.tmp')
