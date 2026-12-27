@@ -729,3 +729,27 @@ https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/series.m3u
 
 #@ LISTA | extra_runtime | Runtime Brasil
 https://raw.githubusercontent.com/josemtocco/m3u-fast-br/main/playlists/runtime-tv.m3u
+
+# Cinema e séries sob demanda. A ordem define a preferência em caso de cópias.
+#@ LISTA | vod_runtime | Runtime Brasil • novidades
+https://raw.githubusercontent.com/josemtocco/runtime-vod-m3u/main/playlists/runtime_vod.m3u
+#@ LISTA | vod_runtime_alt | Runtime Brasil • segunda seleção
+https://raw.githubusercontent.com/josemtocco/runtime-vod-m3u-Oreate/main/playlists/runtime_vod.m3u
+#@ LISTA | vod_runtime_br | Runtime Brasil • acervo de filmes, séries e novelas (pasta Playlists)
+https://raw.githubusercontent.com/josemtocco/runtime-vod-m3u/main/Playlists/runtime_vod.m3u
+#@ LISTA | vod_pluto | Pluto TV Brasil • catálogo comunitário de filmes por gênero
+https://raw.githubusercontent.com/josemtocco/plutovod/main/playlist/pluto-br-filmes.m3u
+#@ LISTA | vod_classicos | Cinema e séries clássicas • Internet Archive
+https://raw.githubusercontent.com/julioCarv/lista-iptv-brasil-gratuita/main/lista_filmes_series.m3u
+#@ LISTA | vod_mundo_filmes | Cinema de acervo • IPTV Mundial
+https://raw.githubusercontent.com/0uand/iptv-mundial/main/vod/filmes.m3u
+#@ LISTA | vod_mundo_series | Séries clássicas • IPTV Mundial
+https://raw.githubusercontent.com/0uand/iptv-mundial/main/vod/series.m3u
+#@ LISTA | vod_mundo_animacao | Animação clássica • IPTV Mundial
+https://raw.githubusercontent.com/0uand/iptv-mundial/main/vod/desenhos.m3u
+
+# Canais contínuos de cinema e séries. Só entram depois da dupla checagem.
+#@ LISTA | cine_runtime | Runtime • canais confirmados
+https://raw.githubusercontent.com/josemtocco/runtimetv/main/lista_confirmada.m3u
+#@ LISTA | cine_tvplus | TV Plus • seleção de filmes e séries
+https://raw.githubusercontent.com/josemtocco/TV-Plus/main/lista_ssiptv.m3u

@@ -49,7 +49,8 @@ def attr(s,k):
     m=re.search(r'(?:^|[:,\s])'+re.escape(k)+r'=(?:"([^"]*)"|([^,\s]*))',s,re.I)
     return (m.group(1) or m.group(2) or '') if m else ''
 def manifest(u):
-    b,u,_=fetch(u)
+    b,u,_=fetch(u,4_000_001)
+    if len(b)>4_000_000:raise ValueError('manifesto HLS muito grande')
     s=b.decode('utf-8-sig','replace').strip()
     if not s.startswith('#EXTM3U') or '#EXT-X-' not in s: raise ValueError("resposta sem HLS")
     if re.search(r'#EXT-X-(?:SESSION-)?KEY:(?!METHOD=NONE)',s):
@@ -65,7 +66,7 @@ def choose(url):
             res=attr(l,'RESOLUTION')
             if not res and not re.search('avc|hev|hvc|vp09|av01',attr(l,'CODECS')) and attr(l,'CODECS'):continue
             ht=int(res.split('x')[-1]) if 'x' in res else 480
-            variants.append((abs(ht-1080),int(attr(l,'BANDWIDTH') or 0),j))
+            variants.append((abs(ht-1080),-int(attr(l,'BANDWIDTH') or 0),j))
         if not variants:return url,lines,aud
         _,_,j=min(variants)
         group=attr(lines[j],'AUDIO')
@@ -135,13 +136,18 @@ def test(one):
 def vod(url):
     if urlsplit(url).path.lower().endswith('.m3u8'):
         base,lines,aud=choose(url)
-        data,secs=part(base,lines,1048576,offset=0,allow_vod=True)
+        # Evita analisar só a tela preta inicial de um longa.
+        count=sum(1 for l in lines if l.startswith('#EXTINF:'))
+        offset=count//4
+        data,secs=part(base,lines,1048576,offset=offset,allow_vod=True)
         info=inspect_media(data)
         if not info['audio'] and aud:
             a,l=manifest(aud)
-            info['audio']=inspect_media(part(a,l,262144,offset=0,allow_vod=True)[0],True)
+            audio_pos=sum(1 for line in l if line.startswith('#EXTINF:'))//4
+            info['audio']=inspect_media(part(a,l,262144,offset=audio_pos,allow_vod=True)[0],True)
         if not info['audio']:raise ValueError('áudio não detectado')
         info['duration']=int(sum(float(l.split(':',1)[1].split(',')[0]) for l in lines if l.startswith('#EXTINF:')))
+        if info['duration']<60:raise ValueError('vídeo sob demanda muito curto')
         return info
     """Lê só o índice e um trecho inicial do MP4, inclusive quando o índice fica no fim."""
     import tempfile
@@ -201,7 +207,15 @@ def norm(s):
 
 def clear_url(u):
     # Ignora parâmetros de publicidade que ainda sejam modelos não preenchidos.
-    u=html.unescape(u).strip()
+    u=html.unescape(u).strip().split('#',1)[0]
+    # Alguns catálogos trazem espaços, acentos ou fragmentos para o próprio aplicativo.
+    try:
+        p=urlsplit(u)
+        if not p.hostname or p.username is not None or p.password is not None:return ''
+        if re.search(r'[\x00-\x1f\\|]',u):return ''
+        u=quote(u,safe=":/?&=,+@!$'()*-._~%;[]{}")
+    except ValueError:
+        return ''
     if '?' in u:
         base,qs=u.split('?',1)
         if re.search(r'\[|\{|%7b|%5b',qs,re.I):
@@ -211,7 +225,7 @@ def clear_url(u):
     if not u.startswith('https://') or re.search(r'[\x00-\x20\\|]',u) or not re.search(r'(?i)[.](m3u8|mp4)(?:\?|$)',u):return ''
     return u
 
-def catalog_entries(data,base):
+def catalog_details(data,base):
     if not data.lstrip().startswith('#EXTM3U') or re.search(r'^#EXT-X-(?:TARGETDURATION|STREAM-INF|MEDIA-SEQUENCE)',data,re.M):
         raise ValueError('esperava catálogo M3U de canais')
     meta=''
@@ -222,21 +236,30 @@ def catalog_entries(data,base):
         elif meta and l and not l.startswith('#'):
             m=re.match(r'^#EXTINF:(?:[^",]|"[^"]*")*,(.*)',meta)
             group=attr(meta,'group-title')
-            meta=''
+            original,meta=meta,''
             if not m: continue
-            u=clear_url(urljoin(base,l))
-            if u:yield m[1].strip(),u,group
+            try:
+                u=clear_url(urljoin(base,l))
+            except ValueError:
+                continue
+            if u: yield m[1].strip(),u,group,original
+
+def catalog_entries(data,base):
+    for title,url,group,_ in catalog_details(data,base):
+        yield title,url,group
 
 def load_catalog(pair):
     label,url=pair
     try:
         b,base,_=fetch(url,80_000_001)
         if len(b)>80_000_000:raise ValueError('catálogo grande demais')
-        rows=list(catalog_entries(b.decode('utf-8-sig','replace'),base))
+        read=catalog_details if label.startswith(('vod_', 'cine_')) else catalog_entries
+        rows=list(read(b.decode('utf-8-sig','replace'),base))
         print(f'{label} • {len(rows)} endereços compatíveis antes da seleção')
         return label,rows
     except Exception as e:
-        print(f'{label} • indisponível ({type(e).__name__})')
+        reason=f'HTTP {e.code}' if isinstance(e,HTTPError) else type(e).__name__
+        print(f'{label} • indisponível ({reason})')
         return label,[]
 
 def config(txt):
@@ -350,13 +373,17 @@ def discover_vod(items):
         fresh.append(dict(vod=True,name=name,group=group,url=url,ref=u,src='tvca'))
     return fresh
 
-def render(rows):
+def render(rows,start=1):
     lines=['#EXTM3U']
-    for n,item in enumerate(rows,1):
+    for n,item in enumerate(rows,start):
         title=text_field(item['name'])
         grp=text_field(item['group'])
         dur=int(item.get('duration',0) or 0) if item.get('vod') else -1
-        lines.extend([f'#EXTINF:{dur} tvg-name="{title}" tvg-chno="{n}" group-title="{grp}",{title}',item['url']])
+        tail=''
+        if item.get('height'):tail+=f' tvg-quality="{item["height"]}p"'
+        if item.get('logo'):tail+=f' tvg-logo="{item["logo"]}"'
+        if item.get('vod'):tail+=' content-type="video"'
+        lines.extend([f'#EXTINF:{dur} tvg-name="{title}" tvg-chno="{n}" group-title="{grp}"{tail},{title}',item['url']])
     return '\n'.join(lines)+'\n'
 
 def select(rows):
@@ -415,6 +442,12 @@ def check_set(items,workers):
     for x in movies:
         if x['ok']:good.append(x)
         else:fails[x['error']]+=1
+    for origin in sorted({v['src'] for v in videos if v['src'].startswith('vod_')}):
+        tested=[v for v in movies if v['src']==origin]
+        passed=[v for v in tested if v['ok']]
+        heights=Counter(v.get('height',0) for v in passed)
+        errors=Counter(v.get('error') for v in tested if not v['ok'])
+        print(f'{origin} • mídia {len(passed)}/{len(tested)}, alturas {dict(heights)}, falhas {dict(errors)}')
     print(f'TV com duas amostras válidas • {len(good)-sum(x["ok"] for x in movies)}/{len(streams)}')
     print(f'Vídeos sob demanda • {sum(x["ok"] for x in movies)}/{len(movies)}')
     for k,v in fails.most_common():print('  ',k,v)
@@ -431,21 +464,48 @@ def main():
     print(f'{len(sources)} catálogos, {len(items)} endereços na seleção, incluindo reservas.')
     if o.check_config:return
     if not all(shutil.which(x) for x in ('ffmpeg','ffprobe')):raise SystemExit('Instale ffmpeg com ffprobe.')
-    with concurrent.futures.ThreadPoolExecutor(4) as pool:
+    import cinema
+    slot=int(time.time()//21600)
+    with concurrent.futures.ThreadPoolExecutor(6) as pool:
         catalogs=dict(pool.map(load_catalog,sources.items()))
-    choices=expand(items,catalogs)
+    index=cinema.build(ROOT,catalogs,items)
+    standard={k:v for k,v in catalogs.items() if not k.startswith(('vod_', 'cine_'))}
+    choices=expand(items,standard)
+    # A curadoria fixa é conferida integralmente. Fontes muito grandes são
+    # percorridas em rodízio para não estourar o tempo limite do agendador.
+    fixed={v['src'] for v in items} | {'pe','surubim'}
+    priority=[v for v in choices if v['src'] in fixed]
+    external=defaultdict(list)
+    for v in choices:
+        if v['src'] not in fixed:external[v['src']].append(v)
+    priority.extend(cinema.live_candidates(catalogs))
+    priority.extend(cinema.sample(index,slot))
+    for group in external.values():
+        priority.extend(cinema.rotation(group,slot,20))
+    if not o.limit and any(x['src']=='tvca' for x in items):
+        priority.extend(discover_vod(priority))
+    choices=list({x['url']:x for x in reversed(priority)}.values())[::-1]
     if o.limit:choices=choices[:max(1,o.limit)]
-    elif any(x['src']=='tvca' for x in items):
-        choices.extend(discover_vod(choices))
     rows=check_set(choices,min(max(o.workers,1),16))
     print(f'Seleção sem duplicatas • {len(rows)}')
     if o.dry_run or o.limit:
         print('Teste concluído. Nenhuma alteração no arquivo.');return
+    cinema.save_indexes(ROOT,index)
+    if not rows:raise SystemExit('Sem amostras válidas. Listas anteriores preservadas.')
+    verified=cinema.checked(rows)
+    if verified:
+        write_safe(ROOT/'testados.m3u',render(verified))
+        print(f'testados.m3u • {len(verified)} com áudio e vídeo, {sum(v["height"]>=720 for v in verified)} em HD ou superior')
     dest=ROOT/'playlist.m3u'
     old=dest.read_text(encoding='utf-8-sig') if dest.exists() else ''
-    if not accept(rows,old):
-        raise SystemExit('Queda grande na disponibilidade. Versão anterior preservada. Confira restrições regionais e a rede do executor.')
-    write_safe(dest,render(rows))
+    if accept(rows,old) and not old:
+        write_safe(dest,render(rows))
+    elif old:
+        # Não substituir a programação inteira por uma amostra rotativa.
+        fixed_rows=[v for v in rows if v['src'] in fixed or v['src'].startswith('cine_')]
+        merged=cinema.extend_main(old,fixed_rows+verified)
+        if merged.count('#EXTINF:')>=old.count('#EXTINF:')*.75:
+            write_safe(dest,merged)
     print('Atualizado',dest.name)
 
 if __name__=='__main__':main()

@@ -8,6 +8,8 @@ name: Atualizar IPTV
     paths:
       - sources.txt
       - update.py
+      - cinema.py
+      - test_cinema.py
       - .github/workflows/update.yml
 
 permissions:
@@ -32,12 +34,14 @@ jobs:
       - name: Conferir fontes e atualizar
         run: |
           python3 update.py --check-config
-          python3 -u update.py
-      - name: Publicar somente a lista principal
+          python3 -m unittest -v test_cinema
+          python3 -u update.py --workers 12
+      - name: Publicar as listas de TV e vídeo
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- playlist.m3u
+          git add -- playlist.m3u filmes.m3u series.m3u
+          if test -f testados.m3u; then git add -- testados.m3u; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Atualizar seleção brasileira'
             git push origin HEAD:main
