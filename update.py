@@ -65,7 +65,7 @@ def choose(url):
             res=attr(l,'RESOLUTION')
             if not res and not re.search('avc|hev|hvc|vp09|av01',attr(l,'CODECS')) and attr(l,'CODECS'):continue
             ht=int(res.split('x')[-1]) if 'x' in res else 480
-            variants.append((abs(ht-480),int(attr(l,'BANDWIDTH') or 0),j))
+            variants.append((abs(ht-1080),int(attr(l,'BANDWIDTH') or 0),j))
         if not variants:return url,lines,aud
         _,_,j=min(variants)
         group=attr(lines[j],'AUDIO')
@@ -76,8 +76,8 @@ def choose(url):
                 aud=urljoin(url,attr(tr,'URI'))
         url=urljoin(url, next(x for x in lines[j+1:] if not x.startswith('#')))
     raise ValueError('muitas variantes')
-def part(base,lines,size,offset=-2):
-    if '#EXT-X-ENDLIST' in lines: raise ValueError('transmissão encerrada')
+def part(base,lines,size,offset=-2,allow_vod=False):
+    if '#EXT-X-ENDLIST' in lines and not allow_vod: raise ValueError('transmissão encerrada')
     if any(x.startswith('#EXT-X-BYTERANGE:') for x in lines):raise ValueError('HLS por intervalos')
     segs=[x for x in lines if not x.startswith('#')]
     if len(segs)<1 or not any(l.startswith('#EXTINF:') for l in lines):raise ValueError('sem segmentos')
@@ -133,6 +133,16 @@ def test(one):
     return dict(one,**info)
 
 def vod(url):
+    if urlsplit(url).path.lower().endswith('.m3u8'):
+        base,lines,aud=choose(url)
+        data,secs=part(base,lines,1048576,offset=0,allow_vod=True)
+        info=inspect_media(data)
+        if not info['audio'] and aud:
+            a,l=manifest(aud)
+            info['audio']=inspect_media(part(a,l,262144,offset=0,allow_vod=True)[0],True)
+        if not info['audio']:raise ValueError('áudio não detectado')
+        info['duration']=int(sum(float(l.split(':',1)[1].split(',')[0]) for l in lines if l.startswith('#EXTINF:')))
+        return info
     """Lê só o índice e um trecho inicial do MP4, inclusive quando o índice fica no fim."""
     import tempfile
     n=700_000 if urlsplit(url).hostname=="media.bcc.org.br" else 1_600_000
@@ -197,7 +207,7 @@ def clear_url(u):
         if re.search(r'\[|\{|%7b|%5b',qs,re.I):
             keep=[a for a in qs.split('&') if a and not re.search(r'\[|\{|%7b|%5b',a,re.I) and not a.endswith('=')]
             u=base+('?'+'&'.join(keep) if keep else '')
-    if re.search(r'(?i)(?:[?&](?:token|jwt|session|auth|signature|key|username|password|access_token|expires|hdnea|hdnts|x-amz-[^=]*)=|://[^/]+@|/cl/|jmp2\.uk|pluto\.tv|\.plutotv\.|[{}\[\]])',u):return ''
+    if re.search(r'(?i)(?:[?&](?:token|jwt|session|auth|signature|key|username|password|access_token|expires|hdnea|hdnts|x-amz-[^=]*)=|://[^/]+@|/cl/|jmp2\.uk|[{}\[\]])',u):return ''
     if not u.startswith('https://') or re.search(r'[\x00-\x20\\|]',u) or not re.search(r'(?i)[.](m3u8|mp4)(?:\?|$)',u):return ''
     return u
 
@@ -220,8 +230,8 @@ def catalog_entries(data,base):
 def load_catalog(pair):
     label,url=pair
     try:
-        b,base,_=fetch(url,4_000_001)
-        if len(b)>4_000_000:raise ValueError('catálogo grande demais')
+        b,base,_=fetch(url,80_000_001)
+        if len(b)>80_000_000:raise ValueError('catálogo grande demais')
         rows=list(catalog_entries(b.decode('utf-8-sig','replace'),base))
         print(f'{label} • {len(rows)} endereços compatíveis antes da seleção')
         return label,rows
@@ -309,7 +319,7 @@ def expand(items,catalogs):
             if added>=2000:break
             seen.add(url);added+=1
             chosen.append(dict(name=text_field(title),group=category(title,grp,origin,url),src=origin,
-                               url=url,ref=title,vod=urlsplit(url).path.lower().endswith('.mp4')))
+                               url=url,ref=title,vod=urlsplit(url).path.lower().endswith('.mp4') or (origin=='publicdomain' and urlsplit(url).path.lower().endswith('.m3u8'))))
     return chosen
 
 def discover_vod(items):
@@ -376,7 +386,7 @@ def confirmed(a,b):
 def recheck_movie(x):
     # O vídeo completo já foi amostrado na curadoria. Nas rodadas de manutenção,
     # testa os primeiros bytes e o suporte a busca, sem baixar outra vez todo o índice.
-    if not x.get('duration'):return test(x)
+    if not x.get('duration') or urlsplit(x['url']).path.lower().endswith('.m3u8'):return test(x)
     try:
         data,_,cr=fetch(x['url'],16384,'0-16383')
         if data[4:8]==b'ftyp' and cr.startswith('bytes 0-') and int(cr.split('/')[-1])>100000:
