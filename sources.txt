@@ -676,3 +676,26 @@ https://imagem.camara.gov.br/internet/midias/TV/2014/04/tvcadocumentario20140419
 #@ VOD | 16 • VOD • Documentários | Índios: 500 anos de Resistência | tvca | https://www.camara.leg.br/tv/documentarios/160442-indios-500-anos-de-resistencia | 1450
 https://imagem.camara.gov.br/internet/midias/TV/2005/04/tvcadocumentario20050419_indio_500anos_resistencia.mp4
 
+#@ LISTA | plutobr | Pluto TV Brasil
+https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_br.m3u
+
+#@ LISTA | pe | Pernambuco
+https://iptv-org.github.io/iptv/subdivisions/br-pe.m3u
+
+#@ LISTA | surubim | Surubim
+https://iptv-org.github.io/iptv/cities/brsrb.m3u
+
+#@ LISTA | plutoalt | Pluto BR alternativa
+https://raw.githubusercontent.com/BuddyChewChew/pluto/refs/heads/main/pluto_br.m3u
+
+#@ LISTA | publicdomain | Public Domain PT
+https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/main/catalog/pt/public_domain_master_pt.m3u8
+
+#@ LISTA | iptvcom | IPTV-com Brasil
+https://github.com/iptv-com/iptv/raw/refs/heads/main/lists/brazil.m3u
+
+#@ LISTA | iptvlegal | IPTV Legal
+https://tv.meuted.io/iptvlegal.m3u
+
+#@ LISTA | rw1986 | RW1986 IPTV
+https://github.com/RW1986/IPTV/raw/main/lineup.m3u8
