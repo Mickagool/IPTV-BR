@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-chno="1" tvg-id="RedeGlobo.br@SD" tvg-logo="https://i.imgur.com/O02TF2r.png" group-title="TV Aberta" tvg-name="Rede Globo (1080p)",Rede Globo (1080p)
 https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
-#EXTINF:-1 tvg-chno="2" tvg-id="SBTNacional.br@SD" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="TV Aberta" tvg-name="SBT Nacional (1080p)",SBT Nacional (1080p)
+#EXTINF:-1 tvg-chno="2" tvg-name="SBT" tvg-logo="https://logodownload.org/wp-content/uploads/2013/12/sbt-logo.png" tvg-id="SBTNacional.br" tvg-country="BR" group-title="TV Aberta",SBT
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 #EXTINF:-1 tvg-chno="3" tvg-id="Record.br@SD" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="TV Aberta" tvg-name="Record (720p)",Record (720p)
 http://170.84.165.204/Record_HD/index.m3u8
@@ -319,7 +319,7 @@ http://186.219.52.187/rede_familia/index.m3u8
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 tvg-chno="160" tvg-logo="https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvodia.png" group-title="TV Reservas" tvg-name="RedeTV! O Dia (PI)",RedeTV! O Dia (PI)
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
-#EXTINF:-1 tvg-chno="161" tvg-name="SBT" tvg-logo="https://logodownload.org/wp-content/uploads/2013/12/sbt-logo.png" tvg-id="SBTNacional.br" tvg-country="BR" group-title="TV Reservas",SBT
+#EXTINF:-1 tvg-chno="161" tvg-id="SBTNacional.br@SD" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="TV Reservas" tvg-name="SBT Nacional (1080p)",SBT Nacional (1080p)
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 #EXTINF:-1 tvg-chno="162" tvg-logo="https://raw.githubusercontent.com/mariosanthos/arquivos/main/sbt.png" group-title="TV Reservas" tvg-name="SBT (MA)",SBT (MA)
 https://stream.amsolution.net.br:8443/live/66db1cf131d45/index.m3u8
